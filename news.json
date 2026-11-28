@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:23:11Z",
+ "updated": "2026-11-28T22:34:52Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,12 +16,111 @@
  ],
  "items": [
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
-   "title": "Kimmich verliert die Nerven, Bayern wichtige Punkte",
-   "link": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
+   "id": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
+   "title": "Union trennt sich von Trainer Lustrinelli, Heldt muss zum Saisonende gehen",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
    "source": "Sportschau",
-   "published": "2026-11-28T16:22:38Z",
-   "teaser": "Joshua Kimmich verliert die Nerven und sieht die Rote Karte, der FC Bayern verliert im Spiel beim Hamburger SV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
+   "published": "2026-11-28T22:16:23Z",
+   "teaser": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligst trennt sich mit sofortiger Wirkung von seinem Cheftrainer. Einen Nachfolger will der Verein zeitnah präsentieren. Geschäftsführer Heldt …",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/das-sind-die-bundesliga-trainer-der-saison-2026-27-902978/slideshow",
+   "title": "Das sind die Bundesliga-Trainer der Saison 2026/27",
+   "link": "https://www.kicker.de/das-sind-die-bundesliga-trainer-der-saison-2026-27-902978/slideshow",
+   "source": "kicker",
+   "published": "2026-11-28T21:45:00Z",
+   "teaser": "Wer steht bei den 18 Bundesligisten in der Saison 2026/27 an der Seitenlinie? Eine Übersicht - samt Vertragslaufzeiten ...",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wagner-lobt-buelter-hoffe-dass-das-knotenloeser-sind-1276043/video",
+   "title": "Wagner lobt Bülter: \"Hoffe, dass das Knotenlöser sind\"",
+   "link": "https://www.kicker.de/wagner-lobt-buelter-hoffe-dass-das-knotenloeser-sind-1276043/video",
+   "source": "kicker",
+   "published": "2026-11-28T21:43:18Z",
+   "teaser": "Köln-Coach René Wagner spricht nach dem Kantersieg gegen Elversberg über den Dreierpack von Marius Bülter und lobt den Angreifer für seine harte Arbeit.",
+   "clubs": [
+    65,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/union-trennt-sich-von-lustrinelli-hoffmann-wird-sportdirektor-heldt-geht-im-sommer-1274599/artikel",
+   "title": "Union trennt sich von Lustrinelli - Hoffmann wird Sportdirektor, Heldt geht im Sommer",
+   "link": "https://www.kicker.de/union-trennt-sich-von-lustrinelli-hoffmann-wird-sportdirektor-heldt-geht-im-sommer-1274599/artikel",
+   "source": "kicker",
+   "published": "2026-11-28T21:42:13Z",
+   "teaser": "Mauro Lustrinelli ist nicht mehr Trainer von Union Berlin. Die Köpenicker reagieren damit auf die sportliche Misere nach nur einen Sieg aus elf Spielen. Auch für Horst Heldt geht es im Sommer nicht weiter.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
+   "title": "VfB Stuttgart und Eintracht Frankfurt liefern hochklassiges Match",
+   "link": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
+   "source": "Sportschau",
+   "published": "2026-11-28T21:38:11Z",
+   "teaser": "Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt im Südwest-Derby der Bundesliga aber nicht.",
+   "clubs": [
+    16,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/stiller-und-demirovic-wissen-dem-vfb-fehlt-das-gewisse-etwas-1276005/artikel",
+   "title": "Stiller und Demirovic wissen: Dem VfB \"fehlt das gewisse Etwas\"",
+   "link": "https://www.kicker.de/stiller-und-demirovic-wissen-dem-vfb-fehlt-das-gewisse-etwas-1276005/artikel",
+   "source": "kicker",
+   "published": "2026-11-28T20:37:00Z",
+   "teaser": "Der VfB Stuttgart kommt nicht vom Fleck. Die ersehnten Erfolgserlebnisse bleiben aus. Auch dieses Mal beim 2:2 gegen Eintracht Frankfurt, als zwei Führungen verspielt wurden. Das ärgerte auch die Beteiligten.",
+   "clubs": [
+    16,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kettemann-ueber-marino-keine-ahnung-wie-es-ihm-gerade-gehen-muss-1276017/video",
+   "title": "Kettemann über Marino: \"Keine Ahnung, wie es ihm gerade gehen muss\"",
+   "link": "https://www.kicker.de/kettemann-ueber-marino-keine-ahnung-wie-es-ihm-gerade-gehen-muss-1276017/video",
+   "source": "kicker",
+   "published": "2026-11-28T20:25:32Z",
+   "teaser": "Paderborns Trainer Ralf Kettemann rühmt seinen Stürmer Stefano Marino nach dessen Hattrick im historischen Sieg gegen Schalke in höchsten Tönen. Auch Altstar Sven Michel bekommt vom Trainer warme Worte.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/muslic-die-mannschaft-zerstoert-im-eiltempo-das-was-wir-uns-erarbeitet-haben-1276004/video",
+   "title": "Muslic: \"Die Mannschaft zerstört im Eiltempo das, was wir uns erarbeitet haben\"",
+   "link": "https://www.kicker.de/muslic-die-mannschaft-zerstoert-im-eiltempo-das-was-wir-uns-erarbeitet-haben-1276004/video",
+   "source": "kicker",
+   "published": "2026-11-28T19:46:07Z",
+   "teaser": "Nach der Klatsche gegen Paderborn findet Schalke-Trainer Miron Muslic deutliche Worte. Er schäme sich für die Leistung seiner Mannschaft und kritisiert seine Führungsspieler hart.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/unglaublich-bemerkenswert-vuskovics-anteile-am-0-0-in-hamburg-1275995/video",
+   "title": "\"Unglaublich bemerkenswert\": Vuskovics Anteile am 0:0 in Hamburg",
+   "link": "https://www.kicker.de/unglaublich-bemerkenswert-vuskovics-anteile-am-0-0-in-hamburg-1275995/video",
+   "source": "kicker",
+   "published": "2026-11-28T19:25:05Z",
+   "teaser": "Nach dem 0:0 des HSV gegen Bayern waren vor allem zwei Namen Gesprächsthema: Auf Seiten der Münchner Joshua Kimmich nach dessen Roter Karte, bei den Hamburger Mario Vuskovic nach dessen Comeback. Aus Hamburg berichten die beiden …",
    "clubs": [
     40,
     100
@@ -29,15 +128,182 @@
    "transfer": false
   },
   {
+   "id": "https://www.kicker.de/mindestens-bis-weihnachten-koelner-torfestival-beschert-wagner-ruhe-1275993/video",
+   "title": "\"Mindestens bis Weihnachten\": Kölner Torfestival beschert Wagner Ruhe",
+   "link": "https://www.kicker.de/mindestens-bis-weihnachten-koelner-torfestival-beschert-wagner-ruhe-1275993/video",
+   "source": "kicker",
+   "published": "2026-11-28T19:08:08Z",
+   "teaser": "Der zuletzt häufiger in der Kritik stehende René Wagner wird nach dem Kölner Torfestival gegen Elversberg wohl erst einmal ganz in Ruhe weiterarbeiten können, \"mindestens bis Weihnachten\", prognostiziert kicker-Reporter Jim Decker.",
+   "clubs": [
+    65,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nicht-bundesligatauglich-muslic-nimmt-die-spieler-in-die-pflicht-und-macht-eine-ausnahme-1275959/artikel",
+   "title": "\"Nicht bundesligatauglich\": Muslic nimmt die Spieler in die Pflicht und macht eine Ausnahme",
+   "link": "https://www.kicker.de/nicht-bundesligatauglich-muslic-nimmt-die-spieler-in-die-pflicht-und-macht-eine-ausnahme-1275959/artikel",
+   "source": "kicker",
+   "published": "2026-11-28T18:49:06Z",
+   "teaser": "Schalke 04 ist mit 1:8 beim SC Paderborn unter die Räder gekommen. Eine historische Niederlage, die Trainer Miron Muslic zu deutlichen Worten bewegte. Er nahm die Verantwortung auf sich, kritisierte aber auch seine Spieler deutlich.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/polzin-lobt-vuskovic-so-aufgetreten-wie-ich-es-von-ihm-erwartet-habe-1275980/video",
+   "title": "Polzin lobt Vuskovic: \"So aufgetreten, wie ich es von ihm erwartet habe\"",
+   "link": "https://www.kicker.de/polzin-lobt-vuskovic-so-aufgetreten-wie-ich-es-von-ihm-erwartet-habe-1275980/video",
+   "source": "kicker",
+   "published": "2026-11-28T18:34:07Z",
+   "teaser": "Nach dem 0:0 gegen FC Bayern stand beim HSV vor allem Mario Vuskovic mit seinem Comeback im Mittelpunkt. Trainer Merlin Polzin lobte dessen Leistung bei der Rückkehr.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/erster-koelner-dreierpacker-seit-modeste-buelter-weiss-das-alles-einzuschaetzen-1275924/artikel",
+   "title": "Erster Kölner Dreierpacker seit Modeste: Bülter \"weiß das alles einzuschätzen\"",
+   "link": "https://www.kicker.de/erster-koelner-dreierpacker-seit-modeste-buelter-weiss-das-alles-einzuschaetzen-1275924/artikel",
+   "source": "kicker",
+   "published": "2026-11-28T18:23:05Z",
+   "teaser": "Der Knoten ist geplatzt - und wie! Mit seinem ersten Bundesliga-Dreierpack hat Marius Bülter sein Torkonto in der laufenden Saison eröffnet. In völlige Ekstase verfiel er nach der Topleistung gegen die SV Elversberg aber nicht.",
+   "clubs": [
+    65,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kompany-blockt-frage-ab-das-ist-nicht-mal-lustig-come-on-1275975/video",
+   "title": "Kompany blockt Frage ab: \"Das ist nicht mal lustig, come on\"",
+   "link": "https://www.kicker.de/kompany-blockt-frage-ab-das-ist-nicht-mal-lustig-come-on-1275975/video",
+   "source": "kicker",
+   "published": "2026-11-28T18:21:10Z",
+   "teaser": "Vincent Kompany spricht nach dem Unentschieden gegen den HSV über den Platzverweis gegen Joshua Kimmich und den Umgang mit der aktuellen Situation des FC Bayern.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/b-elf-gegen-b-elf-vuskovics-rueckkehr-und-ein-erkaempfter-hsv-punkt-1275970/video",
+   "title": "\"B-Elf gegen B-Elf\": Vuskovics Rückkehr und ein erkämpfter HSV-Punkt",
+   "link": "https://www.kicker.de/b-elf-gegen-b-elf-vuskovics-rueckkehr-und-ein-erkaempfter-hsv-punkt-1275970/video",
+   "source": "kicker",
+   "published": "2026-11-28T18:03:48Z",
+   "teaser": "Der HSV hat sich einen Punkt gegen den FC Bayern München erkämpft, nachdem beide Teams \"personell gerupft\" antreten mussten, wie kicker-Reporter Sebastian Wolff analysiert. Im Zentrum der Hamburger Aufmerksamkeit stand dabei natürlich …",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
+   "title": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\"",
+   "link": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
+   "source": "Sportschau",
+   "published": "2026-11-28T17:59:49Z",
+   "teaser": "Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ich-weiss-nicht-was-los-war-kimmichs-rote-karte-ueberstrahlt-alles-1275963/video",
+   "title": "\"Ich weiß nicht, was los war\": Kimmichs Rote Karte überstrahlt alles",
+   "link": "https://www.kicker.de/ich-weiss-nicht-was-los-war-kimmichs-rote-karte-ueberstrahlt-alles-1275963/video",
+   "source": "kicker",
+   "published": "2026-11-28T17:50:58Z",
+   "teaser": "Wegen einer Tätlichkeit ist Joshua Kimmich beim Auswärtsspiel in Hamburg vom Platz geflogen. Auch wenn er das Pokalspiel gegen die Hertha bestreiten darf, schwächt er sein Team damit weiter, analysiert kicker-Reporter Mario Krischel.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kettemann-nach-8-1-ueber-schalke-ich-hatte-erste-ahnungen-so-nach-zehn-minuten-1275929/artikel",
+   "title": "Kettemann nach 8:1 über Schalke: \"Ich hatte erste Ahnungen so nach zehn Minuten\"",
+   "link": "https://www.kicker.de/kettemann-nach-8-1-ueber-schalke-ich-hatte-erste-ahnungen-so-nach-zehn-minuten-1275929/artikel",
+   "source": "kicker",
+   "published": "2026-11-28T17:42:32Z",
+   "teaser": "Der SC Paderborn hat beim 8:1 gegen Schalke 04 den höchsten Bundesliga-Sieg der Vereinsgeschichte gefeiert. Ralf Kettemann verriet nach dem Spiel, dass er schon früh ein gutes Gefühl hatte.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kimmich-zeigt-sich-reumuetig-voellig-unentschuldbar-1275933/artikel",
+   "title": "Kimmich zeigt sich reumütig: \"Völlig unentschuldbar\"",
+   "link": "https://www.kicker.de/kimmich-zeigt-sich-reumuetig-voellig-unentschuldbar-1275933/artikel",
+   "source": "kicker",
+   "published": "2026-11-28T17:41:38Z",
+   "teaser": "Beim Spiel beim Hamburger SV (0:0) kassierte Bayern-Kapitän Joshua Kimmich kurz vor der Halbzeit nach einer Tätlichkeit eine Rote Karte, die nun die Personalsituation beim FCB weiter verschlimmert. Anschließend zeigte er sich reumütig.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
+   "title": "Mainz gewinnt Krisenduell gegen Union",
+   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
+   "source": "Sportschau",
+   "published": "2026-11-28T17:16:45Z",
+   "teaser": "Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
+   "clubs": [
+    81,
+    80
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-   "title": "Bundesliga: Köln feiert Tor-Party gegen Elversberg",
+   "title": "Entfesselte Kölner feiern Tor-Party gegen Elversberg",
    "link": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
    "source": "Sportschau",
-   "published": "2026-11-28T16:20:59Z",
+   "published": "2026-11-28T17:06:28Z",
    "teaser": "Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
    "clubs": [
     65,
     198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/stuttgart-muss-bis-jahresende-auf-senkrechtstarter-spalt-verzichten-1275923/artikel",
+   "title": "Stuttgart muss bis Jahresende auf Senkrechtstarter Spalt verzichten",
+   "link": "https://www.kicker.de/stuttgart-muss-bis-jahresende-auf-senkrechtstarter-spalt-verzichten-1275923/artikel",
+   "source": "kicker",
+   "published": "2026-11-28T16:58:11Z",
+   "teaser": "Der VfB Stuttgart hat weiter mit Verletzungspech zu kämpfen. So müssen die Schwaben bis Jahresende auf Yanik Spalt verzichten.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-desastroes-acht-gegentore-in-paderborn-100.html",
+   "title": "Bundesliga: 1:8 - Schalke geht bei Paderborn unter",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-desastroes-acht-gegentore-in-paderborn-100.html",
+   "source": "Sportschau",
+   "published": "2026-11-28T16:52:00Z",
+   "teaser": "Der FC Schalke 04 taumelt schweren Zeiten entgegen. Beim SC Paderborn erlebten die Königsblauen einen der schwärzesten Tage ihrer Bundesliga-Geschichte.",
+   "clubs": [
+    9,
+    31
    ],
    "transfer": false
   },
@@ -2235,266 +2501,6 @@
    "clubs": [
     81,
     95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-beklagt-ein-altbekanntes-vfb-problem-1273874/artikel",
-   "title": "Hoeneß beklagt ein altbekanntes VfB-Problem",
-   "link": "https://www.kicker.de/hoeness-beklagt-ein-altbekanntes-vfb-problem-1273874/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T14:04:32Z",
-   "teaser": "Mit dem 0:0 auf Schalke lässt Stuttgart den Kontakt zu den internationalen Plätzen wieder ein wenig abreißen - und zeigt ein bekanntes Bild.",
-   "clubs": [
-    16,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-unzufrieden-bei-aller-liebe-1273881/video",
-   "title": "Hoeneß unzufrieden: \"Bei aller Liebe ...\"",
-   "link": "https://www.kicker.de/hoeness-unzufrieden-bei-aller-liebe-1273881/video",
-   "source": "kicker",
-   "published": "2026-11-22T13:55:29Z",
-   "teaser": "Der VfB Stuttgart kam auf Schalke nicht über ein 0:0 hinaus und muss in der Tabelle abreißen lassen. Trainer Sebastian Hoeneß war entsprechend angefressen.",
-   "clubs": [
-    16,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/musiala-brach-am-montag-erneut-zusammen-1273875/artikel",
-   "title": "Musiala brach am Montag erneut zusammen",
-   "link": "https://www.kicker.de/musiala-brach-am-montag-erneut-zusammen-1273875/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T13:31:15Z",
-   "teaser": "Bei Jamal Musiala kam es am vergangenen Montag zu einer erneuten Absence. Sein Comeback hatte er gegen den 1. FC Köln dennoch feiern können.",
-   "clubs": [
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/live-trainer-baum-sieht-rot-fellhauer-kommt-drum-herum-augsburg-nutzt-zwei-ecken-1272759/artikel",
-   "title": "LIVE! Trainer Baum sieht Rot, Fellhauer kommt drum herum - Augsburg nutzt zwei Ecken",
-   "link": "https://www.kicker.de/live-trainer-baum-sieht-rot-fellhauer-kommt-drum-herum-augsburg-nutzt-zwei-ecken-1272759/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T13:28:49Z",
-   "teaser": "Bei Augsburg und Mainz lief es zuletzt nicht rund. Beide Teams eröffnen den Bundesliga-Sonntag und planen die Kehrtwende einzuleiten.",
-   "clubs": [
-    81,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-wieder-absence-bei-musiala-starke-kritik-an-umgang-des-fcb-102.html",
-   "title": "Wieder Absence bei Musiala - starke Kritik an Umgang des FCB",
-   "link": "https://www.sportschau.de/regional/br/br-wieder-absence-bei-musiala-starke-kritik-an-umgang-des-fcb-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T13:16:54Z",
-   "teaser": "Der Umgang des FC Bayern mit Jamal Musialas gesundheitlichen Problemen sorgt für immer mehr Kritik. Neben internationalen Stars meldet sich auch die Spielergewerkschaft FIFPRO zu Wort.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/effenberg-attackiert-bayern-bosse-das-ist-unfassbar-1273850/artikel",
-   "title": "Effenberg attackiert Bayern-Bosse: \"Das ist unfassbar\"",
-   "link": "https://www.kicker.de/effenberg-attackiert-bayern-bosse-das-ist-unfassbar-1273850/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T12:20:57Z",
-   "teaser": "Die Bosse des FC Bayern stehen weiter schwer in der Kritik. Stefan Effenberg hält deren Verhalten im Fall Jamal Musiala für \"katastrophal\". Und auch international gibt es ein Echo.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-aus-schalke-04-wird-schalke-00-100.html",
-   "title": "Bundesliga: Schalkes Torblockade geht auch gegen Stuttgart weiter",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-aus-schalke-04-wird-schalke-00-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T11:56:25Z",
-   "teaser": "Schalkes Torblockade hat Bestand. Auch gegen Stuttgart gelingt das erste Heimtor nicht. Der Grund ist die große Abschlussschwäche.",
-   "clubs": [
-    16,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ilzer-ueber-kabak-platzverweis-da-ist-ihm-ein-bloedsinn-passiert-1273842/video",
-   "title": "Ilzer über Kabak-Platzverweis: \"Da ist ihm ein Blödsinn passiert\"",
-   "link": "https://www.kicker.de/ilzer-ueber-kabak-platzverweis-da-ist-ihm-ein-bloedsinn-passiert-1273842/video",
-   "source": "kicker",
-   "published": "2026-11-22T11:48:51Z",
-   "teaser": "Die TSG Hoffenheim verliert mit 0:1 gegen Eintracht Frankfurt. Für Christian Ilzer schmerzt die Rote Karte und die damit verbundene Sperre von Ozan Kabak fast genauso wie die Niederlage selbst.",
-   "clubs": [
-    91,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193789/werder-bremen_hamburger-sv/liveticker",
-   "title": "Ab 17.30 Uhr live - Nordderby zum Spieltags-Abschluss",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193789/werder-bremen_hamburger-sv/liveticker",
-   "source": "Sportschau",
-   "published": "2026-11-22T11:20:34Z",
-   "teaser": "In der Bundesliga steigt am späten Sonntagnachmittag das brisante Nordderby zwischen Werder Bremen und dem Hamburger SV.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetter-lobt-elferkiller-atubolu-schwer-beeindruckend-1273831/video",
-   "title": "Hütter lobt Elferkiller Atubolu: \"Schwer beeindruckend\"",
-   "link": "https://www.kicker.de/huetter-lobt-elferkiller-atubolu-schwer-beeindruckend-1273831/video",
-   "source": "kicker",
-   "published": "2026-11-22T11:03:03Z",
-   "teaser": "Noah Atubolu parierte gegen Andrej Kramaric den siebten von elf geschossenen Elfmetern, eine bisher unerreichte Quote in der Bundesliga. Doch Trainer Adi Hütter schätzt noch weitere Qualitäten des SGE-Keepers.",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schlafmuetze-moreira-als-matchwinner-ein-so-gutes-gefuehl-1273599/artikel",
-   "title": "\"Schlafmütze\" Moreira als Matchwinner: \"Ein so gutes Gefühl\"",
-   "link": "https://www.kicker.de/schlafmuetze-moreira-als-matchwinner-ein-so-gutes-gefuehl-1273599/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T10:40:15Z",
-   "teaser": "In seinem zehnten Bundesliga-Spiel gelangen ihm seine ersten beiden Tore für die Leverkusener. Die Erleichterung bei Afonso Moreira war dementsprechend groß.",
-   "clubs": [
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kettemann-sieht-ein-kaninchen-vor-der-schlange-goetze-plan-geht-nicht-auf-1273806/artikel",
-   "title": "Kettemann sieht ein \"Kaninchen vor der Schlange\" - Götze-Plan geht nicht auf",
-   "link": "https://www.kicker.de/kettemann-sieht-ein-kaninchen-vor-der-schlange-goetze-plan-geht-nicht-auf-1273806/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T10:39:11Z",
-   "teaser": "Beim 0:4 in Leverkusen ist der SC Paderborn 07 erstmals in dieser Saison komplett unterlegen. Trainer Ralf Kettemann allerdings warnt trotz scharfer Kritik davor, nun alles schlechtzureden. Zumal ein richtungweisendes Spiel wartet.",
-   "clubs": [
-    6,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-analyse-eintracht-frankfurt-besteht-reifepruefung-gegen-hoffenheim-100.html",
-   "title": "Eintracht Frankfurt besteht die Reifeprüfung",
-   "link": "https://www.sportschau.de/regional/hr/hr-analyse-eintracht-frankfurt-besteht-reifepruefung-gegen-hoffenheim-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T10:34:57Z",
-   "teaser": "Gegen Hoffenheim bleibt Eintracht Frankfurt in den entscheidenden Momenten cool und fährt, auch dank Keeper Noah Atubolu, einen Heimsieg ein.",
-   "clubs": [
-    91,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetter-so-ein-spiel-haetten-wir-vor-zwei-monaten-nicht-auf-unsere-seite-gezogen-1273804/video",
-   "title": "Hütter: \"So ein Spiel hätten wir vor zwei Monaten nicht auf unsere Seite gezogen\"",
-   "link": "https://www.kicker.de/huetter-so-ein-spiel-haetten-wir-vor-zwei-monaten-nicht-auf-unsere-seite-gezogen-1273804/video",
-   "source": "kicker",
-   "published": "2026-11-22T09:45:11Z",
-   "teaser": "Adi Hütter zeigte sich nach dem 1:0 gegen Hoffenheim zufrieden. Der Eintracht-Trainer lobte den Charakter und die Mentalität seiner Mannschaft und sieht eine gute Entwicklung in den letzten Wochen.",
-   "clubs": [
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/olise-einfach-abgemeldet-sosa-glaenzt-mit-einer-100-prozent-quote-1273431/artikel",
-   "title": "Olise einfach abgemeldet: Sosa glänzt mit einer 100-Prozent-Quote",
-   "link": "https://www.kicker.de/olise-einfach-abgemeldet-sosa-glaenzt-mit-einer-100-prozent-quote-1273431/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T09:16:18Z",
-   "teaser": "Es war eine undankbare Aufgabe, die Borna Sosa am Freitagabend in München zu bewältigen hatte. Dass der 1. FC Köln einen Punkt gegen den FC Bayern ergattern konnte, lag aber auch an der Klasse-Leistung des Linksverteidigers.",
-   "clubs": [
-    40,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/ndr/fussball-bundesliga-nordderby-werder-bremen-hsv-hamburg-analyse,nordderby-220.html",
-   "title": "Nordderby-Analyse: Warum Werder Bremen Favorit ist und der HSV Chancen hat",
-   "link": "https://www.sportschau.de/regional/ndr/fussball-bundesliga-nordderby-werder-bremen-hsv-hamburg-analyse,nordderby-220.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T09:04:00Z",
-   "teaser": "Der SVW spielt bislang eine starke Saison und wirkt deutlich gefestigter als der Nordrivale aus Hamburg. Wie die Analyse zeigt, sind aber auch die Bremer verwundbar.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ist-das-bayern-vorgehen-bei-musiala-richtig-1273782/artikel",
-   "title": "Ist das Bayern-Vorgehen bei Musiala richtig?",
-   "link": "https://www.kicker.de/ist-das-bayern-vorgehen-bei-musiala-richtig-1273782/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T08:57:23Z",
-   "teaser": "Die Bosse des FC Bayern haben eine Debatte um Jamal Musiala losgetreten. Wie bewertest du das Vorgehen? Hier geht es zu unserer Umfrage.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/man-unterschaetzt-das-schlotterbeck-erklaert-dortmunds-traege-erste-haelfte-1273570/artikel",
-   "title": "\"Man unterschätzt das\": Schlotterbeck erklärt Dortmunds träge erste Hälfte",
-   "link": "https://www.kicker.de/man-unterschaetzt-das-schlotterbeck-erklaert-dortmunds-traege-erste-haelfte-1273570/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T08:14:43Z",
-   "teaser": "Der BVB hat am Samstag einen knappen 1:0-Sieg in Mönchengladbach eingefahren. Warum es im ersten Durchgang nicht rund lief, erklärte nach der Begegnung Nico Schlotterbeck.",
-   "clubs": [
-    7,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dreierpack-von-voronin-als-hertha-von-der-meisterschaft-traeumte-1272685/video",
-   "title": "Dreierpack von Voronin: Als Hertha von der Meisterschaft träumte",
-   "link": "https://www.kicker.de/dreierpack-von-voronin-als-hertha-von-der-meisterschaft-traeumte-1272685/video",
-   "source": "kicker",
-   "published": "2026-11-22T07:23:36Z",
-   "teaser": "Im März 2009 führte Andrey Voronin Hertha mit einem Dreierpack zum Sieg in Cottbus. Für einige Wochen konnten die Fans der Alten Dame tatsächlich vom Titel träumen.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/vuskovic-und-stage-traumhaft-alle-nordderby-tore-aus-der-saison-2025-26-1273239/video",
-   "title": "Vuskovic und Stage traumhaft: Alle Nordderby-Tore aus der Saison 2025/26",
-   "link": "https://www.kicker.de/vuskovic-und-stage-traumhaft-alle-nordderby-tore-aus-der-saison-2025-26-1273239/video",
-   "source": "kicker",
-   "published": "2026-11-22T07:22:30Z",
-   "teaser": "Die Nordderbys der Saison 2025/26 boten echtes Spektakel, besonders die Treffer von Luka Vuskovic im Hinspiel und Jens Stage im Rückspiel waren echte Highlights. Alle Tore gibt es hier im Video.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-werder-bremen-gegen-den-hsv-live-im-tv-und-stream-1272618/artikel",
-   "title": "Wer überträgt Werder Bremen gegen den HSV live im TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-werder-bremen-gegen-den-hsv-live-im-tv-und-stream-1272618/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T06:30:00Z",
-   "teaser": "Am Sonntag treffen Werder Bremen und der HSV im 111. Nordderby aufeinander. Wo ihr die spannungsgeladene Partie live verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    134,
-    100
    ],
    "transfer": false
   }
