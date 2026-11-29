@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:34:52Z",
+ "updated": "2026-11-29T03:13:59Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,29 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-in-voller-laenge,sportschau-am-samstag-re-live-2811-100.html",
+   "title": "Die Sportschau am Samstag in voller Länge",
+   "link": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-in-voller-laenge,sportschau-am-samstag-re-live-2811-100.html",
+   "source": "Sportschau",
+   "published": "2026-11-28T23:00:00Z",
+   "teaser": "Sehen Sie hier die Sportschau am Samstag mit den Highlights der Bundesliga, der 2. Bundesliga und einem Update zum Fall Musiala.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-dem-spiel-noch-optimstisch-lustrinellis-letzte-worte-als-union-trainer-1276060/video",
+   "title": "Nach dem Spiel noch optimstisch: Lustrinellis letzte Worte als Union-Trainer",
+   "link": "https://www.kicker.de/nach-dem-spiel-noch-optimstisch-lustrinellis-letzte-worte-als-union-trainer-1276060/video",
+   "source": "kicker",
+   "published": "2026-11-28T22:57:28Z",
+   "teaser": "Nach dem verpatzten Kellerduell gegen Mainz ist für Mauro Lustrinelli Schluss bei Union Berlin. Im Anschluss an die Partie war der Trainer zunächst noch zuversichtlich, das Ruder bei den Eisernen zu wenden.",
+   "clubs": [
+    81,
+    80
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
    "title": "Union trennt sich von Trainer Lustrinelli, Heldt muss zum Saisonende gehen",
@@ -56,7 +79,7 @@
    "link": "https://www.kicker.de/union-trennt-sich-von-lustrinelli-hoffmann-wird-sportdirektor-heldt-geht-im-sommer-1274599/artikel",
    "source": "kicker",
    "published": "2026-11-28T21:42:13Z",
-   "teaser": "Mauro Lustrinelli ist nicht mehr Trainer von Union Berlin. Die Köpenicker reagieren damit auf die sportliche Misere nach nur einen Sieg aus elf Spielen. Auch für Horst Heldt geht es im Sommer nicht weiter.",
+   "teaser": "Mauro Lustrinelli ist nicht mehr Trainer von Union Berlin. Die Köpenicker reagieren damit auf die sportliche Misere nach nur einem Sieg aus elf Spielen. Auch für Horst Heldt geht es im Sommer nicht weiter.",
    "clubs": [
     80
    ],
@@ -2474,33 +2497,6 @@
    "teaser": "Abermals blieb dem Schalker Publikum ein Torjubel verwehrt. Trainer Miron Muslic will dennoch positiv hervorheben, dass man mit der neuen Umstellung nach Umschaltphasen die meisten Torschüsse der Liga habe.",
    "clubs": [
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/karius-reagiert-erstmals-auf-bayern-geruechte-1273884/artikel",
-   "title": "Karius reagiert erstmals auf Bayern-Gerüchte",
-   "link": "https://www.kicker.de/karius-reagiert-erstmals-auf-bayern-geruechte-1273884/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T14:19:44Z",
-   "teaser": "Läuft da was zwischen dem FC Bayern und Schalkes Torwart Loris Karius? Auf kicker-Nachfrage reagierte der Keeper nach dem 0:0 gegen den VfB Stuttgart erstmals auf das Gerücht.",
-   "clubs": [
-    40,
-    16,
-    9
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-1-fsv-mainz-05,audiostream-fc-augsburg-gegen-1-fsv-mainz-05-108.html",
-   "title": "Live hören: FC Augsburg gegen 1. FSV Mainz 05 - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-1-fsv-mainz-05,audiostream-fc-augsburg-gegen-1-fsv-mainz-05-108.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T14:15:00Z",
-   "teaser": "10. Spieltag: Anpfiff des Spiels ist am 22.11.2026 um 15:30 Uhr. 1. FSV Mainz 05 spielt in Augsburg.",
-   "clubs": [
-    81,
-    95
    ],
    "transfer": false
   }
