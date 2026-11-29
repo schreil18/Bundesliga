@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:29:37Z",
+ "updated": "2026-11-29T20:50:53Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,217 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/rieder-nach-kantersieg-es-war-kein-gutes-spiel-von-uns-1276321/artikel",
+   "title": "Rieder nach Kantersieg: \"Es war kein gutes Spiel von uns\"",
+   "link": "https://www.kicker.de/rieder-nach-kantersieg-es-war-kein-gutes-spiel-von-uns-1276321/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T20:35:10Z",
+   "teaser": "Es war der höchste Bundesliga-Sieg seit dem 6:0 vor mehr als zweieinhalb Jahren in Darmstadt, doch nach dem 4:0 in Sinsheim schlugen sie beim FC Augsburg sehr selbstkritische Töne an.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
+   "title": "Beherztes Leverkusen zieht dem BVB den Stecker",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T20:27:23Z",
+   "teaser": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Liga-Niederlage zugefügt und die Euphoriebremse getreten.",
+   "clubs": [
+    7,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/aergerlich-frust-und-stolz-bei-schuster-und-co-1276260/artikel",
+   "title": "\"Ärgerlich\": Frust und Stolz bei Schuster und Co.",
+   "link": "https://www.kicker.de/aergerlich-frust-und-stolz-bei-schuster-und-co-1276260/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T19:51:38Z",
+   "teaser": "Nach dem späten Leipziger Ausgleich dominiert bei Matthias Ginter die Enttäuschung, Freiburgs Trainer Julian Schuster hebt aber auch die positiven Erkenntnisse hervor. Lernen lässt sich vor allem aus den Schlüsselmomenten.",
+   "clubs": [
+    1635,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/demichelis-unentschieden-war-ein-sieg-der-moral-1276333/video",
+   "title": "Demichelis: \"Unentschieden war ein Sieg der Moral\"",
+   "link": "https://www.kicker.de/demichelis-unentschieden-war-ein-sieg-der-moral-1276333/video",
+   "source": "kicker",
+   "published": "2026-11-29T19:47:25Z",
+   "teaser": "Martin Demichelis war zufrieden mit dem 2:2-Remis in Freiburg und insbesondere mit der Aufholjagd nach dem Zwei-Tore-Rückstand.",
+   "clubs": [
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+   "title": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T19:38:31Z",
+   "teaser": "1899 Hoffenheim vergibt in den ersten Minuten gegen Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Bundesliga-Krösus.",
+   "clubs": [
+    175,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schuster-widerspricht-demichelis-fuehlt-sich-nicht-wie-ein-verdienter-punkt-fuer-leipzig-an-1276327/video",
+   "title": "Schuster widerspricht Demichelis: \"Fühlt sich nicht wie ein verdienter Punkt für Leipzig an\"",
+   "link": "https://www.kicker.de/schuster-widerspricht-demichelis-fuehlt-sich-nicht-wie-ein-verdienter-punkt-fuer-leipzig-an-1276327/video",
+   "source": "kicker",
+   "published": "2026-11-29T19:35:23Z",
+   "teaser": "Julian Schuster widersprach nach dem 2:2 gegen Leipzig seinem Kollegen Martin Demichelis und meinte, man hätte sich eigentlich drei Punkte verdient. Die Leistung sei dennoch ein wichtiger Entwicklungsschritt gewesen.",
+   "clubs": [
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kann-gut-antizipieren-gluecksmomente-fuer-baumgartner-und-henrichs-1276281/artikel",
+   "title": "\"Kann gut antizipieren\": Glücksmomente für Baumgartner und Henrichs",
+   "link": "https://www.kicker.de/kann-gut-antizipieren-gluecksmomente-fuer-baumgartner-und-henrichs-1276281/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T19:30:00Z",
+   "teaser": "Zwei Rückkehrer setzen die Leipziger Akzente beim 2:2 in Freiburg. Christoph Baumgartner liefert seit seinem Comeback wie am Fließband, Benjamin Henrichs erhält sogar Lob vom Gegner.",
+   "clubs": [
+    1635,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kalenderjahr-gelaufen-andrich-faellt-wochenlang-aus-1276275/artikel",
+   "title": "Kalenderjahr gelaufen: Andrich fällt wochenlang aus",
+   "link": "https://www.kicker.de/kalenderjahr-gelaufen-andrich-faellt-wochenlang-aus-1276275/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T17:48:49Z",
+   "teaser": "Das Kalenderjahr 2026 ist für Robert Andrich vorzeitig gelaufen. Der Mittelfeldspieler hat sich beim Europa-League-Spiel der Leverkusener in Zagreb eine Muskelverletzung zugezogen.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/stehen-unter-zugzwang-vfb-trainer-hoeness-auf-der-suche-nach-einer-stabilen-achse-1276209/artikel",
+   "title": "\"Stehen unter Zugzwang\": VfB-Trainer Hoeneß auf der Suche nach einer stabilen Achse",
+   "link": "https://www.kicker.de/stehen-unter-zugzwang-vfb-trainer-hoeness-auf-der-suche-nach-einer-stabilen-achse-1276209/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T17:04:25Z",
+   "teaser": "Neue Gesichter oder eine andere Taktik. Stuttgart verschenkt immer wieder Punkte und ist auf der Suche nach Spielern, die für die nötige Stabilität sorgen können.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+   "title": "Leipzigs Baumgartner schießt Freiburg von der Spitze",
+   "link": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T16:53:46Z",
+   "teaser": "Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
+   "clubs": [
+    7,
+    1635,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/baumann-jetzt-dritter-die-rekordkeeper-der-bundesliga-1058214/slideshow",
+   "title": "Baumann jetzt Dritter: Die Rekordkeeper der Bundesliga",
+   "link": "https://www.kicker.de/baumann-jetzt-dritter-die-rekordkeeper-der-bundesliga-1058214/slideshow",
+   "source": "kicker",
+   "published": "2026-11-29T16:30:00Z",
+   "teaser": "In der Bundesliga knackten bereits 15 Torhüter die 400-Spiele-Marke. Am Sonntag sprang Oliver Baumann aufs Treppchen der Rekordhalter. Dort ist Manuel Neuer nicht mehr weit von der Spitze entfernt.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/alarmierende-ansage-von-zingler-an-union-team-nach-lustrinelli-aus-1276199/video",
+   "title": "\"Alarmierende\" Ansage von Zingler an Union-Team nach Lustrinelli-Aus",
+   "link": "https://www.kicker.de/alarmierende-ansage-von-zingler-an-union-team-nach-lustrinelli-aus-1276199/video",
+   "source": "kicker",
+   "published": "2026-11-29T15:05:14Z",
+   "teaser": "Nach der Last-Minute-Niederlage gegen Mainz samt großen sportlichen Beben mit Trainer-Entlassung ist die Stimmung bei Union Berlin gerade am Tiefpunkt. Nun könnte mit Jess Thorup ein alter Bekannter aus der Bundesliga übernehmen. Aus …",
+   "clubs": [
+    81,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
+   "title": "Kein Ende der Verletzungen beim FC Bayern: Auch Laimer fällt aus",
+   "link": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T14:59:17Z",
+   "teaser": "Die Verletztenliste beim FC Bayern ist ohnehin schon prominent. Nach dem Gastspiel in Hamburg kommt der nächste Nationalspieler dazu: Konrad Laimer.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276164/artikel",
+   "title": "Der gesuchte Pragmatiker: Thorup soll Lustrinelli bei Union beerben",
+   "link": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276164/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T14:20:31Z",
+   "teaser": "Nach der Trennung von Mauro Lustrinelli am späten Samstagabend verdichten sich die Anzeichen, dass Union Berlin die Trainer-Personalie schnell geklärt hat. Der vom kicker als Favorit der Verantwortlichen ausgemachte Jess Thorup steht kurz …",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoffe-du-vergisst-das-nicht-kettemanns-bemerkenswerte-botschaft-an-muslic-1276165/video",
+   "title": "\"Hoffe, du vergisst das nicht\": Kettemanns bemerkenswerte Botschaft an Muslic",
+   "link": "https://www.kicker.de/hoffe-du-vergisst-das-nicht-kettemanns-bemerkenswerte-botschaft-an-muslic-1276165/video",
+   "source": "kicker",
+   "published": "2026-11-29T13:14:53Z",
+   "teaser": "Mit einem desolaten Auftritt ging der FC Schalke 04 beim Mitaufsteiger aus Paderborn mit 1:8 unter. Nach Abpfiff richtet Ralf Kettemann bemerkenswerte Worte an seinen Trainerkollegen Miron Muslic und appelliert, nicht zu vergessen, was …",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zingler-wenn-wir-so-weiter-fussball-spielen-werden-wir-sang-und-klanglos-absteigen-1276163/artikel",
+   "title": "Zingler: \"Wenn wir so weiter Fußball spielen, werden wir sang- und klanglos absteigen\"",
+   "link": "https://www.kicker.de/zingler-wenn-wir-so-weiter-fussball-spielen-werden-wir-sang-und-klanglos-absteigen-1276163/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T13:11:09Z",
+   "teaser": "Einmal mehr befinden sich die Eisernen auf der Suche nach einem neuen Chefcoach. Ein Trainer, der theoretisch in das Anforderungsprofil passen könnte, wäre Jess Thorup.",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoeness-ueber-kimmich-jeder-darf-mal-einen-fehler-machen-1276162/artikel",
+   "title": "Hoeneß über Kimmich: \"Jeder darf mal einen Fehler machen\"",
+   "link": "https://www.kicker.de/hoeness-ueber-kimmich-jeder-darf-mal-einen-fehler-machen-1276162/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T12:30:31Z",
+   "teaser": "Die Tabellenführung futsch, eine Verletzungsmisere wie selten und jetzt auch noch ein Platzverweis für Joshua Kimmich. Unruhige Tage beim FC Bayern, zu denen sich Ehrenpräsident Uli Hoeneß sowohl milde als auch angriffslustig äußert.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/dinkci-ohne-die-jungs-haette-ich-wahrscheinlich-schon-ein-burnout-1276112/artikel",
    "title": "Dinkci: \"Ohne die Jungs hätte ich wahrscheinlich schon ein Burnout\"",
@@ -2275,227 +2486,6 @@
    "clubs": [
     6,
     31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/union-bricht-gegen-leipzig-nach-der-pause-ein,video-bundesliga-union-berlin-leipzig-zusammenfassung-100.html",
-   "title": "Union bricht gegen Leipzig nach der Pause ein",
-   "link": "https://www.sportschau.de/fussball/bundesliga/union-bricht-gegen-leipzig-nach-der-pause-ein,video-bundesliga-union-berlin-leipzig-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:20Z",
-   "teaser": "RB Leipzig feiert einen deutlichen 5:1-Erfolg gegen Union Berlin. Die Köpenicker halten zunächst gut dagegen, doch nach der Pause dreht Leipzig auf und erzielt vier weitere Treffer.",
-   "clubs": [
-    1635,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/koeln-feiert-ueberraschungspunkt-in-muenchen,video-bundesliga-bayern-muenchen-koeln-zusammenfassung-100.html",
-   "title": "Köln feiert Überraschungspunkt in München",
-   "link": "https://www.sportschau.de/fussball/bundesliga/koeln-feiert-ueberraschungspunkt-in-muenchen,video-bundesliga-bayern-muenchen-koeln-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:18Z",
-   "teaser": "Ein personell geschwächter FC Bayern strauchelt zu Hause und kommt gegen den 1. FC Köln nicht über ein 1:1 hinaus. Der Rekordmeister verliert nicht nur zwei Punkte, sondern auch weitere Leistungsträger.",
-   "clubs": [
-    40,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bayer-leverkusen-schiesst-paderborn-ab-100.html",
-   "title": "Bayer Leverkusen schießt Paderborn ab",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bayer-leverkusen-schiesst-paderborn-ab-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:16Z",
-   "teaser": "Bayer 04 Leverkusen hat gegen den SC Paderborn einen deutlichen Heimsieg in der Fußball-Bundesliga verbucht.",
-   "clubs": [
-    6,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/freiburg-siegt-in-elversberg-und-bleibt-oben-dran,spielbericht-sv-elversberg-sc-freiburg-100.html",
-   "title": "Freiburg siegt in Elversberg und bleibt oben dran",
-   "link": "https://www.sportschau.de/fussball/bundesliga/freiburg-siegt-in-elversberg-und-bleibt-oben-dran,spielbericht-sv-elversberg-sc-freiburg-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:15Z",
-   "teaser": "Der SC Freiburg hat in der Fußball-Bundesliga einen Sieg bei der SV Elversberg eingefahren und ist als Tabellendritter weiter oben mit dabei.",
-   "clubs": [
-    112,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/leipzigs-offensive-rollt-auch-bei-union-berlin,spielbericht-union-berlin-rb-leipzig-104.html",
-   "title": "Leipzigs Offensive rollt auch bei Union Berlin",
-   "link": "https://www.sportschau.de/fussball/bundesliga/leipzigs-offensive-rollt-auch-bei-union-berlin,spielbericht-union-berlin-rb-leipzig-104.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:13Z",
-   "teaser": "RB Leipzig macht bei Union Berlin genauso weiter wie vor der Länderspielpause und fährt den nächsten hohen Sieg ein.",
-   "clubs": [
-    1635,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/famoser-atubolu-rettet-eintracht-jubilaeumssieg,spielbericht-eintracht-frankfurt-tsg-hoffenheim-106.html",
-   "title": "Atubolu rettet Frankfurt gegen Hoffenheim den Jubiläumssieg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/famoser-atubolu-rettet-eintracht-jubilaeumssieg,spielbericht-eintracht-frankfurt-tsg-hoffenheim-106.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:12Z",
-   "teaser": "Eine hochklassige erste Halbzeit reichte Eintracht Frankfurt zu einem besonderen Sieg gegen die TSG Hoffenheim. Überragend war SGE-Torwart Noah Atubolu.",
-   "clubs": [
-    91,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/wie-verhext-schalke-trifft-zu-hause-tor-nicht,spielbericht-schalke-04-vfb-stuttgart-100.html",
-   "title": "Wie verhext: Schalke trifft auch gegen Stuttgart zu Hause das Tor nicht",
-   "link": "https://www.sportschau.de/fussball/bundesliga/wie-verhext-schalke-trifft-zu-hause-tor-nicht,spielbericht-schalke-04-vfb-stuttgart-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:11Z",
-   "teaser": "Schalke 04 bleibt zu Hause torlos und hat so nach einem eigentlich starken Auftritt gegen den Champions-League-Teilnehmer VfB Stuttgart einen Bundesliga-Negativrekord eingestellt.",
-   "clubs": [
-    16,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/augsburger-befreiungsschlag-verschaerft-mainzer-krise,spielbericht-fc-augsburg-mainz-05-100.html",
-   "title": "Augsburger Befreiungsschlag verschärft Krise von Mainz 05",
-   "link": "https://www.sportschau.de/fussball/bundesliga/augsburger-befreiungsschlag-verschaerft-mainzer-krise,spielbericht-fc-augsburg-mainz-05-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:09Z",
-   "teaser": "Der FC Augsburg hat in der Bundesliga trotz einer Roten Karte erstmals seit dem 2. Spieltag wieder gewonnen und damit die Krise des 1. FSV Mainz 05 weiter verschärft.",
-   "clubs": [
-    81,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-holt-sich-in-moenchengladbach-die-tabellenfuehrung-100.html",
-   "title": "BVB springt gegen Gladbach an die Spitze der Bundesliga-Tabelle",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-holt-sich-in-moenchengladbach-die-tabellenfuehrung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:08Z",
-   "teaser": "Der BVB gewinnt 1:0 in Gladbach und übernimmt Platz eins. Dem starken Torhüter Daniel Batz unterläuft der entscheidende Fehler und Felix Nmecha trifft erneut.",
-   "clubs": [
-    7,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/koeln-ueberrascht-in-muenchen-kane-und-olise-verletzt-ausgewechselt,spielbericht-bayern-muenchen-koeln-102.html",
-   "title": "Bei Remis gegen Köln: Bayerns Kane und Olise verletzt ausgewechselt",
-   "link": "https://www.sportschau.de/fussball/bundesliga/koeln-ueberrascht-in-muenchen-kane-und-olise-verletzt-ausgewechselt,spielbericht-bayern-muenchen-koeln-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:07Z",
-   "teaser": "Dicke Überraschung am Freitagabend: Mit einer couragierten Leistung hat der 1. FC Köln beim FC Bayern ein Remis erkämpft. Bayerns Starspieler Kane und Olise mussten früh verletzt raus. Den Ballon d'Or-Gewinner traf es schwer.",
-   "clubs": [
-    40,
-    65
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/bremen-haemmert-hsv-im-nordderby-weg,spielbericht-werder-bremen-hamburger-sv-104.html",
-   "title": "Werder Bremen hämmert den HSV im Nordderby weg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/bremen-haemmert-hsv-im-nordderby-weg,spielbericht-werder-bremen-hamburger-sv-104.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:04Z",
-   "teaser": "Werder Bremen bleibt die Bundesliga-Überraschung. Mit einem deutlichen Erfolg im Derby gegen den Hamburger SV halten die Grün-Weißen den Anschluss an die Spitzengruppe.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/dortmund-nutzt-batz-und-bayerns-patzer,video-bundesliga-gladbach-dortmund-zusammenfassung-100.html",
-   "title": "Dortmund nutzt Batz' und Bayerns Patzer",
-   "link": "https://www.sportschau.de/fussball/bundesliga/dortmund-nutzt-batz-und-bayerns-patzer,video-bundesliga-gladbach-dortmund-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:02Z",
-   "teaser": "Borussia Dortmund setzt sich in der Bundesliga mit 1:0 bei Borussia Mönchengladbach durch. Ein harmlos wirkender Schuss sorgt für die Entscheidung und beschert dem BVB die Tabellenführung.",
-   "clubs": [
-    7,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-siegt-dank-atubolu-gegen-hoffenheim,video-bundesliga-frankfurt-hoffenheim-zusammenfassung-100.html",
-   "title": "Frankfurt siegt dank Atubolu gegen Hoffenheim",
-   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-siegt-dank-atubolu-gegen-hoffenheim,video-bundesliga-frankfurt-hoffenheim-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T23:00:00Z",
-   "teaser": "Eintracht Frankfurt und die TSG Hoffenheim liefern sich eine torschussreiche Partie bei der gleich zwei Elfmeter ungenutzt bleiben. Am Ende trifft nur Jonathan Burkardt und sichert den Frankfurtern einen knappen Sieg.",
-   "clubs": [
-    91,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/brennende-sitze-und-zerstoerte-sanitaeranlage-in-bremen-1274110/artikel",
-   "title": "Brennende Sitze und zerstörte Sanitäranlage in Bremen",
-   "link": "https://www.kicker.de/brennende-sitze-und-zerstoerte-sanitaeranlage-in-bremen-1274110/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T22:55:00Z",
-   "teaser": "Im Zuge des Nordderbys zwischen Werder Bremen und dem Hamburger SV kam es auch zu mutwilligen Zerstörungen. So brannte es auf einem der Blöcke, während auch eine Sanitäreinrichtung gehörig ramponiert wurde.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/kane-verletzt-wirbel-um-musiala-ist-dortmunds-chance,bundesliga-update-spieltag-10-100.html",
-   "title": "Das Meisterrennen der Bundesliga: Spannend wie lange nicht?",
-   "link": "https://www.sportschau.de/kane-verletzt-wirbel-um-musiala-ist-dortmunds-chance,bundesliga-update-spieltag-10-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T22:09:02Z",
-   "teaser": "Harry Kane fällt monatelang aus, Borussia Dortmund hat die Tabellenführung übernommen. Dahinter lauern Leipzig und Freiburg. Steht uns die spannendste Bundesliga-Saison seit langem bevor?",
-   "clubs": [
-    7,
-    1635,
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bayer-und-bremen-fuehren-die-riege-an-die-kicker-elf-des-10-spieltags-1274007/slideshow",
-   "title": "Bayer und Bremen führen die Riege an: Die kicker-Elf des 10. Spieltags",
-   "link": "https://www.kicker.de/bayer-und-bremen-fuehren-die-riege-an-die-kicker-elf-des-10-spieltags-1274007/slideshow",
-   "source": "kicker",
-   "published": "2026-11-22T21:01:01Z",
-   "teaser": "Gleich drei Bremer Derby-Sieger schafften es in die kicker-Elf des Tages, in der von Bayer 04 Leverkusen sogar vier Spieler vertreten sind.",
-   "clubs": [
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/werder-aerger-trotz-derby-coup-mit-dem-ball-einfach-schlecht-1274018/artikel",
-   "title": "Werder-Ärger trotz Derby-Coup: \"Mit dem Ball einfach schlecht\"",
-   "link": "https://www.kicker.de/werder-aerger-trotz-derby-coup-mit-dem-ball-einfach-schlecht-1274018/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T20:43:19Z",
-   "teaser": "Sonderlich gewöhnlich ist ein 4:0 im Nordderby nicht. Dem waren sich die Bremer Sieger bewusst - und dennoch nicht mit allem zufrieden.",
-   "clubs": [
-    134
    ],
    "transfer": false
   }
