@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:13:59Z",
+ "updated": "2026-11-29T12:29:37Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,166 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/dinkci-ohne-die-jungs-haette-ich-wahrscheinlich-schon-ein-burnout-1276112/artikel",
+   "title": "Dinkci: \"Ohne die Jungs hätte ich wahrscheinlich schon ein Burnout\"",
+   "link": "https://www.kicker.de/dinkci-ohne-die-jungs-haette-ich-wahrscheinlich-schon-ein-burnout-1276112/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T10:56:26Z",
+   "teaser": "Mit seinem Doppelpack sicherte Eren Dinkci Werder einen Punkt gegen Gladbach. Doch gerade in seiner schwierigen privaten Situation bedeutet ihm der Fußball an der Weser weit mehr als nur sportlicher Erfolg.",
+   "clubs": [
+    87,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/eberl-oeffnet-die-tuer-fuer-winter-neuzugaenge-1276144/artikel",
+   "title": "Eberl öffnet die Tür für Winter-Neuzugänge",
+   "link": "https://www.kicker.de/eberl-oeffnet-die-tuer-fuer-winter-neuzugaenge-1276144/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T10:44:53Z",
+   "teaser": "Spätestens nach dem Ausfall von Konrad Laimer verbleiben dem FC Bayern kaum noch Optionen. Was den Januar zu einem interessanten Monat macht.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-fehlt-kontakt-zur-mannschaft-thon-kritisiert-fc-bayern-bosse-102.html",
+   "title": "\"Fehlt Kontakt zur Mannschaft\" - Thon kritisiert FC-Bayern-Bosse",
+   "link": "https://www.sportschau.de/regional/br/br-fehlt-kontakt-zur-mannschaft-thon-kritisiert-fc-bayern-bosse-102.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T10:30:34Z",
+   "teaser": "Uli Hoeneß und Karl-Heinz Rummenigge fielen zuletzt mit harten Aussagen im Fall Jamal Musiala auf. Ex-FC-Bayern-Profi Olaf Thon kritisiert die Vereinsoberen für ihr Vorgehen. Für den Weltmeister sind die Bosse zu weit weg von der …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/chapeau-sensationell-goetze-schwaermt-von-frankfurts-neuem-rechtsverteidiger-knauff-1276070/artikel",
+   "title": "\"Chapeau, sensationell\": Götze schwärmt von Frankfurts neuem Rechtsverteidiger Knauff",
+   "link": "https://www.kicker.de/chapeau-sensationell-goetze-schwaermt-von-frankfurts-neuem-rechtsverteidiger-knauff-1276070/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T10:26:44Z",
+   "teaser": "Die Zeit der Experimente in der Frankfurter Viererkette ist vorbei: Ansgar Knauff und Elias Baum haben sich auf den Außenverteidigerpositionen in die Mannschaft gespielt. Doch die Gegentore beim 2:2 in Stuttgart fallen zu leicht.",
+   "clubs": [
+    16,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-mit-remis-in-stuttgart-entwicklungsschritt-mit-schoenheitsfehlern-100.html",
+   "title": "Eintracht Frankfurts Entwicklungsschritt mit Schönheitsfehlern",
+   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-mit-remis-in-stuttgart-entwicklungsschritt-mit-schoenheitsfehlern-100.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T10:24:49Z",
+   "teaser": "Eintracht Frankfurt bestätigt auch beim VfB Stuttgart den Aufwärtstrend und nähert sich weiter dem gewünschten Adi-Hütter-Fußball an. Das Remis macht Mut, es gibt aber auch Haare in der Suppe.",
+   "clubs": [
+    16,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/op-noetig-laimer-fehlt-fc-bayern-bis-auf-weiteres-1276130/artikel",
+   "title": "OP nötig: Laimer fehlt FC Bayern \"bis auf Weiteres\"",
+   "link": "https://www.kicker.de/op-noetig-laimer-fehlt-fc-bayern-bis-auf-weiteres-1276130/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T09:55:45Z",
+   "teaser": "Der FC Bayern München geht personell ohnehin schon auf dem Zahnfleisch, nun muss Coach Vincent Kompany auch noch auf Konrad Laimer verzichten. Der Österreicher muss operiert werden.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/vuskovic-auf-anhieb-ein-bessermacher-1276100/artikel",
+   "title": "Vuskovic: Auf Anhieb ein Bessermacher",
+   "link": "https://www.kicker.de/vuskovic-auf-anhieb-ein-bessermacher-1276100/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T09:00:15Z",
+   "teaser": "Vor rund einem Jahr gab Luka Vuskovic seinen Bundesliga-Einstand gegen die Bayern (0:5), am Samstag bestritt auch dessen Bruder Mario seine erste Partie im Oberhaus gegen die Münchner - und feierte beim 0:0 zugleich ein eindrucksvolles …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/es-sind-verpasste-chancen-hoeness-zwischenbilanz-faellt-geteilt-aus-1276065/video",
+   "title": "\"Es sind verpasste Chancen\": Hoeneß' Zwischenbilanz fällt geteilt aus",
+   "link": "https://www.kicker.de/es-sind-verpasste-chancen-hoeness-zwischenbilanz-faellt-geteilt-aus-1276065/video",
+   "source": "kicker",
+   "published": "2026-11-29T08:48:14Z",
+   "teaser": "Nach dem Remis gegen Eintracht Frankfurt ist VfB-Trainer Sebastian Hoeneß bedingt mit der bisherigen Bilanz seiner Mannschaft zufrieden. Einerseits hänge man den Erwartungen leicht hinterher, andererseits sieht er noch genug Chancen, die …",
+   "clubs": [
+    16,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
+   "title": "1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T08:45:47Z",
+   "teaser": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligst trennt sich mit sofortiger Wirkung von seinem Cheftrainer. Einen Nachfolger will der Verein zeitnah präsentieren. Geschäftsführer Heldt …",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/erfolgreich-umgeschult-schusters-anteil-an-iries-aufschwung-1275826/artikel",
+   "title": "Erfolgreich umgeschult: Schusters Anteil an Iriés Aufschwung",
+   "link": "https://www.kicker.de/erfolgreich-umgeschult-schusters-anteil-an-iries-aufschwung-1275826/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T08:39:49Z",
+   "teaser": "Beim SC Freiburg wird immer wieder die Breite des Kaders betont, jede Position ist nahezu gleichwertig doppelt besetzt. Das gilt auch auf rechts außen: Cyriaque Irié macht Niklas Beste immer mehr Konkurrenz.",
+   "clubs": [
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rbb/rbb-ueberforderung-in-mainz-union-berlins-gescheiterte-revolution-100.html",
+   "title": "Überforderung in Mainz: Union Berlins gescheiterte Revolution",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-ueberforderung-in-mainz-union-berlins-gescheiterte-revolution-100.html",
+   "source": "Sportschau",
+   "published": "2026-11-29T08:13:09Z",
+   "teaser": "Die Fußball-Revolution ließ auf sich warten. Union steckt nach dem 1:2 in Mainz noch tiefer im Abstiegskampf. Mit der Entlassung von Trainer Mauro Lustrinelli ist klar: Sein Fußball hat die Mannschaft überfordert.",
+   "clubs": [
+    81,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/spieler-mit-dem-training-nicht-einverstanden-warum-lustrinelli-gehen-muss-1276068/artikel",
+   "title": "\"Spieler mit dem Training nicht einverstanden\": Warum Lustrinelli gehen muss",
+   "link": "https://www.kicker.de/spieler-mit-dem-training-nicht-einverstanden-warum-lustrinelli-gehen-muss-1276068/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T06:05:08Z",
+   "teaser": "Die neue Folge kicker Daily!",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-bvb-gegen-bayer-04-leverkusen-heute-live-im-tv-stream-1274868/artikel",
+   "title": "Wer überträgt BVB gegen Bayer 04 Leverkusen heute live im TV & Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-bvb-gegen-bayer-04-leverkusen-heute-live-im-tv-stream-1274868/artikel",
+   "source": "kicker",
+   "published": "2026-11-29T05:00:00Z",
+   "teaser": "Topspiel zum Abschluss des 11. Spieltags in der Bundesliga: Der BVB empfängt am späten Sonntagabend Bayer 04 Leverkusen. Wo ihr die Partie heute live im TV und Stream sehen könnt, erfahrt ihr hier.",
+   "clubs": [
+    7,
+    6
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-in-voller-laenge,sportschau-am-samstag-re-live-2811-100.html",
    "title": "Die Sportschau am Samstag in voller Länge",
@@ -87,11 +247,11 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
-   "title": "VfB Stuttgart und Eintracht Frankfurt liefern hochklassiges Match",
+   "title": "Stuttgart und Frankfurt lassen die Muskeln spielen",
    "link": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
    "source": "Sportschau",
    "published": "2026-11-28T21:38:11Z",
-   "teaser": "Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt im Südwest-Derby der Bundesliga aber nicht.",
+   "teaser": "Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
    "clubs": [
     16,
     91
@@ -128,6 +288,19 @@
    "id": "https://www.kicker.de/muslic-die-mannschaft-zerstoert-im-eiltempo-das-was-wir-uns-erarbeitet-haben-1276004/video",
    "title": "Muslic: \"Die Mannschaft zerstört im Eiltempo das, was wir uns erarbeitet haben\"",
    "link": "https://www.kicker.de/muslic-die-mannschaft-zerstoert-im-eiltempo-das-was-wir-uns-erarbeitet-haben-1276004/video",
+   "source": "kicker",
+   "published": "2026-11-28T19:46:07Z",
+   "teaser": "Nach der Klatsche gegen Paderborn findet Schalke-Trainer Miron Muslic deutliche Worte. Er schäme sich für die Leistung seiner Mannschaft und kritisiert seine Führungsspieler hart.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/muslic-mit-knallharten-worten-es-ist-eine-schande-1276004/video",
+   "title": "Muslic mit knallharten Worten: \"Es ist eine Schande\"",
+   "link": "https://www.kicker.de/muslic-mit-knallharten-worten-es-ist-eine-schande-1276004/video",
    "source": "kicker",
    "published": "2026-11-28T19:46:07Z",
    "teaser": "Nach der Klatsche gegen Paderborn findet Schalke-Trainer Miron Muslic deutliche Worte. Er schäme sich für die Leistung seiner Mannschaft und kritisiert seine Führungsspieler hart.",
@@ -183,6 +356,32 @@
    "source": "kicker",
    "published": "2026-11-28T18:34:07Z",
    "teaser": "Nach dem 0:0 gegen FC Bayern stand beim HSV vor allem Mario Vuskovic mit seinem Comeback im Mittelpunkt. Trainer Merlin Polzin lobte dessen Leistung bei der Rückkehr.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-ist-ein-gesamt-kunstwerk-des-scheiterns-104.html",
+   "title": "Schalke 04 ist ein Gesamt-Kunstwerk des Scheiterns",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-ist-ein-gesamt-kunstwerk-des-scheiterns-104.html",
+   "source": "Sportschau",
+   "published": "2026-11-28T18:32:00Z",
+   "teaser": "Der FC Schalke blamiert sich beim Auftritt in Paderborn. Aber warum hat gar nichts funktioniert? Eine Analyse.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
+   "title": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern",
+   "link": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
+   "source": "Sportschau",
+   "published": "2026-11-28T18:30:58Z",
+   "teaser": "Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat noch pure Harmonie …",
    "clubs": [
     40,
     100
@@ -2297,206 +2496,6 @@
    "teaser": "Sonderlich gewöhnlich ist ein 4:0 im Nordderby nicht. Dem waren sich die Bremer Sieger bewusst - und dennoch nicht mit allem zufrieden.",
    "clubs": [
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muheims-selbstanklage-das-haben-unsere-fans-nicht-verdient-1274033/artikel",
-   "title": "Muheims Selbstanklage: \"Das haben unsere Fans nicht verdient\"",
-   "link": "https://www.kicker.de/muheims-selbstanklage-das-haben-unsere-fans-nicht-verdient-1274033/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T20:28:40Z",
-   "teaser": "Der HSV muss eine empfindliche Derby-Pleite aufarbeiten, unmittelbar nach dem 0:4 von Bremen fingen Trainer Merlin Polzin und Routinier Miro Muheim damit an.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fischer-enttaeuscht-von-dem-war-nichts-zu-sehen-1274047/video",
-   "title": "Fischer enttäuscht: \"Von dem war nichts zu sehen\"",
-   "link": "https://www.kicker.de/fischer-enttaeuscht-von-dem-war-nichts-zu-sehen-1274047/video",
-   "source": "kicker",
-   "published": "2026-11-22T19:55:29Z",
-   "teaser": "Mainz-Trainer Urs Fischer wirkt nach der Pleite gegen den FC Augsburg konsterniert. Man habe sich nach der knappen Niederlage gegen den FC Bayern auf einem guten Weg gewähnt.",
-   "clubs": [
-    40,
-    81,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/frust-und-mut-in-gladbach-wir-sind-nicht-abgeschlagen-wir-sind-da-1273836/artikel",
-   "title": "Frust und Mut in Gladbach: \"Wir sind nicht abgeschlagen, wir sind da!\"",
-   "link": "https://www.kicker.de/frust-und-mut-in-gladbach-wir-sind-nicht-abgeschlagen-wir-sind-da-1273836/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T19:55:26Z",
-   "teaser": "Borussia Mönchengladbach hielt gegen den neuen Spitzenreiter aus Dortmund mit, kassierte aber dennoch die achte Niederlage im zehnten Spiel. Entsprechend groß war der Ärger, aber auch die Hoffnung, es in den nächsten Wochen noch etwas …",
-   "clubs": [
-    7,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/finde-ich-bisschen-komisch-baum-ordnet-rote-karte-ein-1274042/video",
-   "title": "\"Finde ich bisschen komisch\": Baum ordnet Rote Karte ein",
-   "link": "https://www.kicker.de/finde-ich-bisschen-komisch-baum-ordnet-rote-karte-ein-1274042/video",
-   "source": "kicker",
-   "published": "2026-11-22T19:41:12Z",
-   "teaser": "Nach dem Sieg über Mainz 05 spricht Augsburg-Trainer Manuel Baum über die Situation, nach der er vom Schiedsrichter auf die Tribüne geschickt wurde.",
-   "clubs": [
-    81,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/vier-krachende-ohrfeigen-der-hsv-steht-vor-riesigen-aufgaben-1274032/video",
-   "title": "\"Vier krachende Ohrfeigen\": Der HSV steht vor \"riesigen Aufgaben\"",
-   "link": "https://www.kicker.de/vier-krachende-ohrfeigen-der-hsv-steht-vor-riesigen-aufgaben-1274032/video",
-   "source": "kicker",
-   "published": "2026-11-22T19:21:17Z",
-   "teaser": "Der Hamburger SV verlor das Nordderby gegen den SV Werder Bremen deutlich mit 0:4 und steht jetzt vor großen Aufgaben. kicker-Reporter Sebastian Wolff berichtet aus Bremen.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/statement-gegen-investoren-fc-mitglieder-stimmen-satzungsreform-zu-1273837/artikel",
-   "title": "Statement gegen Investoren: FC-Mitglieder stimmen Satzungsreform zu",
-   "link": "https://www.kicker.de/statement-gegen-investoren-fc-mitglieder-stimmen-satzungsreform-zu-1273837/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T18:24:36Z",
-   "teaser": "Auf der Jahreshauptversammlung am Sonntag stimmten die Mitglieder des 1. FC Köln einer umfassenden Reform der Klubsatzung zu. Das soll den Klub zukunftssicher machen.",
-   "clubs": [
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/rudelbildung-und-rot-kuriose-szenen-um-baum-auf-der-pressetribuene-1274003/video",
-   "title": "Rudelbildung und Rot: Kuriose Szenen um Baum auf der Pressetribüne",
-   "link": "https://www.kicker.de/rudelbildung-und-rot-kuriose-szenen-um-baum-auf-der-pressetribuene-1274003/video",
-   "source": "kicker",
-   "published": "2026-11-22T18:05:37Z",
-   "teaser": "Der FC Augsburg gewann gegen den 1. FSV Mainz 05 mit 3:1. Im Mittelpunkt stand dabei vor allem Trainer Manuel Baum, der für kuriose Szenen auf der Pressetribüne sorgte. Aus Augsburg berichtet kicker-Reporter Mario Krischel.",
-   "clubs": [
-    81,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bin-nicht-gluecklicher-geworden-kurucay-wartet-weiter-auf-einen-neuen-vertrag-1273961/artikel",
-   "title": "\"Bin nicht glücklicher geworden\": Kurucay wartet weiter auf einen neuen Vertrag",
-   "link": "https://www.kicker.de/bin-nicht-gluecklicher-geworden-kurucay-wartet-weiter-auf-einen-neuen-vertrag-1273961/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T17:09:20Z",
-   "teaser": "Der Vertrag von Hasan Kurucay läuft aus, Gespräche über eine Verlängerung haben immer noch nicht stattgefunden. Der Verteidiger versucht das auszublenden - doch ganz kalt lässt ihn die Thematik weiterhin nicht.",
-   "clubs": [],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/applaus-aus-dem-saal-watzke-schickt-genesungswuensche-an-kane-1273977/video",
-   "title": "Applaus aus dem Saal: Watzke schickt Genesungswünsche an Kane",
-   "link": "https://www.kicker.de/applaus-aus-dem-saal-watzke-schickt-genesungswuensche-an-kane-1273977/video",
-   "source": "kicker",
-   "published": "2026-11-22T17:07:02Z",
-   "teaser": "BVB-Präsident Hans-Joachim Watzke sprach bei der Mitgliederversammlung zu den Mitgliedern und schickte dabei auch Genesungswünsche nach München zum verletzten Harry Kane.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/werder-bremen-gegen-hamburger-sv,audiostream-werder-bremen-gegen-hamburger-sv-102.html",
-   "title": "Live hören: Werder Bremen gegen Hamburger SV - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/werder-bremen-gegen-hamburger-sv,audiostream-werder-bremen-gegen-hamburger-sv-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-22T16:15:00Z",
-   "teaser": "10. Spieltag: Anpfiff des Spiels ist am 22.11.2026 um 17:30 Uhr. Hamburger SV spielt in Bremen.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bvb-zeigt-bei-nmecha-einigkeit-das-muss-eine-demokratische-organisation-aushalten-1273833/artikel",
-   "title": "BVB zeigt bei Nmecha Einigkeit: \"Das muss eine demokratische Organisation aushalten\"",
-   "link": "https://www.kicker.de/bvb-zeigt-bei-nmecha-einigkeit-das-muss-eine-demokratische-organisation-aushalten-1273833/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T16:12:40Z",
-   "teaser": "Trotz brisanter Themen im Vorfeld verläuft die Dortmunder Mitgliederversammlung harmonisch. Präsidium, Vorstand und Fanvertreter finden dennoch deutliche Worte.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/torjaegerkanone-und-titel-im-visier-schick-knackt-naechsten-rekord-1273772/artikel",
-   "title": "Torjägerkanone und Titel im Visier: Schick knackt nächsten Rekord",
-   "link": "https://www.kicker.de/torjaegerkanone-und-titel-im-visier-schick-knackt-naechsten-rekord-1273772/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T16:11:36Z",
-   "teaser": "Für Patrik Schick läuft es bei Bayer 04 weiterhin rund. Mit seinem neunten Saisontreffer stellte der Tscheche gegen Paderborn einen neuen Vereinsrekord auf. Trotzdem zeigte sich der Torjäger selbstkritisch.",
-   "clubs": [
-    6,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bei-der-mitgliederversammlung-standing-ovations-fuer-bvb-profis-1273930/video",
-   "title": "Bei der Mitgliederversammlung: Standing Ovations für BVB-Profis",
-   "link": "https://www.kicker.de/bei-der-mitgliederversammlung-standing-ovations-fuer-bvb-profis-1273930/video",
-   "source": "kicker",
-   "published": "2026-11-22T15:34:37Z",
-   "teaser": "Die Profis des BVB wurden bei der Mitgliederversammlung mit Standing Ovations begrüßt. Aktuell grüßen die Dortmunder von der Tabellenspitze.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/tut-uns-brutal-gut-gladbach-erhaelt-fan-versprechen-1273866/artikel",
-   "title": "\"Tut uns brutal gut\": Gladbach erhält Fan-Versprechen",
-   "link": "https://www.kicker.de/tut-uns-brutal-gut-gladbach-erhaelt-fan-versprechen-1273866/artikel",
-   "source": "kicker",
-   "published": "2026-11-22T15:34:30Z",
-   "teaser": "Das Ergebnis war wieder einmal unbefriedigend, der Gladbacher Auftritt beim 0:1 gegen Dortmund machte jedoch Mut. Auch bei der aktiven Fanszene, deren Capo anschließend minutenlang zur Mannschaft sprach.",
-   "clubs": [
-    7,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193744/fc-augsburg_1-fsv-mainz-05/liveticker",
-   "title": "Jetzt live - Hitziges Spiel in Augsburg, Baum sieht Rot",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193744/fc-augsburg_1-fsv-mainz-05/liveticker",
-   "source": "Sportschau",
-   "published": "2026-11-22T15:31:53Z",
-   "teaser": "Wilde Szenen vor der Pause in Augsburg: Obwohl die Gastgeber souverän führen, eskaliert eine Situation am Spielfeldrand. Dafür sieht Trainer Manuel Baum die Rote Karte.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-die-jungs-haben-das-hervorragend-gemacht-1273914/video",
-   "title": "Muslic: \"Die Jungs haben das hervorragend gemacht\"",
-   "link": "https://www.kicker.de/muslic-die-jungs-haben-das-hervorragend-gemacht-1273914/video",
-   "source": "kicker",
-   "published": "2026-11-22T15:22:47Z",
-   "teaser": "Abermals blieb dem Schalker Publikum ein Torjubel verwehrt. Trainer Miron Muslic will dennoch positiv hervorheben, dass man mit der neuen Umstellung nach Umschaltphasen die meisten Torschüsse der Liga habe.",
-   "clubs": [
-    9
    ],
    "transfer": false
   }
