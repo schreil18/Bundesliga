@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:09:49Z",
+ "updated": "2026-12-01T23:03:42Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,173 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel",
+   "title": "DFB sperrt Kimmich für drei Ligaspiele - Bayern legt Einspruch ein",
+   "link": "https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T22:15:00Z",
+   "teaser": "Dass Joshua Kimmich dem FC Bayern nach seiner unnötigen Roten Karte eine Weile fehlen würde, war klar. Am Dienstag hat das DFB-Sportgericht nun das genaue Strafmaß festgelegt - gegen das die Münchner vorgehen wollen.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nicht-wuerdig-verbale-ohrfeigen-nach-koelner-blamage-in-kiel-1276948/artikel",
+   "title": "\"Nicht würdig\": Verbale Ohrfeigen nach Kölner Blamage in Kiel",
+   "link": "https://www.kicker.de/nicht-wuerdig-verbale-ohrfeigen-nach-koelner-blamage-in-kiel-1276948/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T20:00:00Z",
+   "teaser": "Fünf Gegentore schluckt der 1. FC Köln im DFB-Pokal-Achtelfinale bei Holstein Kiel und lässt sich vom Zweitligisten zeitweise vorführen. Das sorgt für deutliche Kritik seitens der Verantwortlichen.",
+   "clubs": [
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schwere-muskelverletzung-mainz-muss-lange-auf-potulski-verzichten-1276901/artikel",
+   "title": "Schwere Muskelverletzung: Mainz muss lange auf Potulski verzichten",
+   "link": "https://www.kicker.de/schwere-muskelverletzung-mainz-muss-lange-auf-potulski-verzichten-1276901/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T15:45:33Z",
+   "teaser": "Kacper Potulski fällt für längere Zeit aus. Der Defensivmann vom 1. FSV Mainz 05 hat sich eine schwere Muskelverletzung zugezogen.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ist-die-drei-spiele-sperre-fuer-kimmich-angemessen-1276892/artikel",
+   "title": "Ist die Drei-Spiele-Sperre für Kimmich angemessen?",
+   "link": "https://www.kicker.de/ist-die-drei-spiele-sperre-fuer-kimmich-angemessen-1276892/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T15:01:24Z",
+   "teaser": "Das Sportgericht des DFB hat Joshua Kimmich für drei Meisterschaftsspiele gesperrt, der FC Bayern muss damit in der Bundesliga bis zur Winterpause ohne den Kapitän auskommen. Hältst du die Strafe für angemessen?",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/rote-sge-zahlen-was-passierte-mit-der-halben-milliarde-aus-kroesches-spielerverkaeufen-1276793/artikel",
+   "title": "Rote SGE-Zahlen: Was passierte mit der halben Milliarde aus Krösches Spielerverkäufen?",
+   "link": "https://www.kicker.de/rote-sge-zahlen-was-passierte-mit-der-halben-milliarde-aus-kroesches-spielerverkaeufen-1276793/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T14:22:37Z",
+   "teaser": "Eintracht-Finanzvorstand Julien Zamberk präsentierte am Dienstag die Finanzkennzahlen zur Saison 2025/26 mit einem neuen Rekordumsatz. Zudem legte er dar, weshalb der langjährige Sportvorstand Markus Krösche in seiner Amtszeit genau …",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-rot-fuer-haareziehen-fc-bayern-star-kimmich-drei-spiele-gesperrt-102.html",
+   "title": "Bayerns Ersatz-Kapitän Joshua Kimmich für drei Spiele gesperrt",
+   "link": "https://www.sportschau.de/regional/br/br-rot-fuer-haareziehen-fc-bayern-star-kimmich-drei-spiele-gesperrt-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-01T13:49:50Z",
+   "teaser": "Der FC Bayern muss für drei Bundesliga-Spiele auf Joshua Kimmich verzichten. Das Sportgericht des DFB hat die Sperre im Zuge der Roten Karte gegen den Hamburger SV am Dienstag verkündet.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/comeback-in-der-u-19-drei-gruende-warum-eichhorn-bei-bayer-noch-warten-muss-1276775/artikel",
+   "title": "Comeback in der U 19: Drei Gründe, warum Eichhorn bei Bayer noch warten muss",
+   "link": "https://www.kicker.de/comeback-in-der-u-19-drei-gruende-warum-eichhorn-bei-bayer-noch-warten-muss-1276775/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T12:19:18Z",
+   "teaser": "Im Testspiel der U 19 gegen Stade Reims gibt Kennet Eichhorn sein Comeback. Zu einem ernsthaften Einsatz in der Liga ist der Weg für das Top-Talent nach einer Stoffwechselstörung aber verständlicherweise noch weit.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-medizinischem-notfall-bvb-fan-verstorben-1276815/artikel",
+   "title": "Nach medizinischem Notfall: BVB-Fan verstorben",
+   "link": "https://www.kicker.de/nach-medizinischem-notfall-bvb-fan-verstorben-1276815/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T11:34:00Z",
+   "teaser": "Das Bundesliga-Spitzenspiel zwischen Borussia Dortmund und Bayer Leverkusen wurde von einem medizinischen Notfall überschattet. Wie der BVB nun bekannt gab, ist der betroffene Fan verstorben.",
+   "clubs": [
+    7,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/das-muss-eine-waffe-sein-wo-matanovic-gleichauf-mit-haaland-ist-1276755/artikel",
+   "title": "\"Das muss eine Waffe sein\": Wo Matanovic gleichauf mit Haaland ist",
+   "link": "https://www.kicker.de/das-muss-eine-waffe-sein-wo-matanovic-gleichauf-mit-haaland-ist-1276755/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T10:57:00Z",
+   "teaser": "Auch, weil sich in einem Aspekt des Spiels sein Mindset geändert hat, performt Freiburgs Stürmer Igor Matanovic zuletzt auf starkem Niveau. In einer Kategorie teilt er sich in den Top-5-Ligen sogar den Bestwert mit dem Superstar von …",
+   "clubs": [
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/erneuter-rueckschlag-karetsas-fehlt-dem-bvb-mindestens-im-pokal-1276474/artikel",
+   "title": "Erneuter Rückschlag: Karetsas fehlt dem BVB mindestens im Pokal",
+   "link": "https://www.kicker.de/erneuter-rueckschlag-karetsas-fehlt-dem-bvb-mindestens-im-pokal-1276474/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T10:01:36Z",
+   "teaser": "Die Leidensgeschichte von Konstantinos Karetsas will nicht aufhören. Nach zwei verletzungsbedingten Pausen zu Beginn der Saison muss Borussia Dortmund nun wieder auf den Griechen verzichten.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rbb/rbb-fussball-bundesliga-mit-thorup-will-union-die-zeit-zurueckdrehen-100.html",
+   "title": "Mit Thorup will Union die Zeit zurückdrehen",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-fussball-bundesliga-mit-thorup-will-union-die-zeit-zurueckdrehen-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-01T09:22:48Z",
+   "teaser": "Jess Thorup ließ bei seiner Vorstellung keinen Zweifel daran, dass Union Berlin unter ihm wieder defensivstark agieren soll. Seine Statistik aus der Zeit in Augsburg deutet auf klassischen Union-Fußball.",
+   "clubs": [
+    95,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/heute-vor-drei-jahren-heuer-fernandes-absurdes-eigentor-im-stadtderby-1275417/video",
+   "title": "Heute vor drei Jahren: Heuer Fernandes' absurdes Eigentor im Stadtderby",
+   "link": "https://www.kicker.de/heute-vor-drei-jahren-heuer-fernandes-absurdes-eigentor-im-stadtderby-1275417/video",
+   "source": "kicker",
+   "published": "2026-12-01T09:22:43Z",
+   "teaser": "Der HSV ist in der Saison 2023/24 eine Mannschaft, die ganz nach Handschrift von Trainer Tim Walter mutig von hinten aufbauen will. Nur manchmal ist das mit dem Mut so eine Sache.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hitzige-debatte-in-mainz-und-ein-ungehoerter-appell-gegen-die-spaltung-1276703/artikel",
+   "title": "Hitzige Debatte in Mainz - und ein ungehörter Appell gegen die Spaltung",
+   "link": "https://www.kicker.de/hitzige-debatte-in-mainz-und-ein-ungehoerter-appell-gegen-die-spaltung-1276703/artikel",
+   "source": "kicker",
+   "published": "2026-12-01T06:17:40Z",
+   "teaser": "Die umstrittenen Satzungsänderungen bei Mainz 05 werden abgelehnt. Doch die Diskussion und die Reaktionen offenbaren deutliche interne Gräben.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/der-kurioseste-platzverweis-der-bundesliga-1276637/video",
+   "title": "Der kurioseste Platzverweis der Bundesliga?",
+   "link": "https://www.kicker.de/der-kurioseste-platzverweis-der-bundesliga-1276637/video",
+   "source": "kicker",
+   "published": "2026-11-30T23:01:00Z",
+   "teaser": "Eine Nummer 1 hat einen Job: Tore verhindern. Im ersten Türchen unseres kicker-Adventskalenders zeigen wir, was passieren kann, wenn ein Torhüter stattdessen versucht, ein Tor zu erzielen.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/thorups-warnung-an-die-spieler-dann-kriegst-du-probleme-1276681/video",
    "title": "Thorups Warnung an die Spieler: \"Dann kriegst du Probleme\"",
@@ -2329,171 +2496,6 @@
    "teaser": "Drei Jahre nach den Krawallen am Block 40 summieren sich die verhängten Freiheitsstrafen auf fast 50 Jahre. Auch mögliche Übergriffe durch Polizisten wurden untersucht.",
    "clubs": [
     16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-wintertransfer-von-moritz-nicolas-rueckt-naeher-100.html",
-   "title": "Wintertransfer von Gladbachs Torwart Moritz Nicolas rückt näher",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-wintertransfer-von-moritz-nicolas-rueckt-naeher-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-25T11:13:00Z",
-   "teaser": "Mindestens bis Weihnachten soll Daniel Batz bei Borussia Mönchengladbach Nummer eins sein. Verlässt Moritz Nicolas jetzt den VfL?",
-   "clubs": [
-    87
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-fc-bayern-stellt-klar-musiala-symptome-nach-vertragsabschluss-102.html",
-   "title": "FC Bayern stellt klar: Musiala-Symptome nach Vertragsabschluss",
-   "link": "https://www.sportschau.de/regional/br/br-fc-bayern-stellt-klar-musiala-symptome-nach-vertragsabschluss-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-25T10:53:45Z",
-   "teaser": "Der FC Bayern hat Spekulationen über den Zeitpunkt der Erkrankung von Jamal Musiala zurückgewiesen. Demnach zeigten sich die Symptome erst Monate, nachdem Musiala seinen Vertrag verlängert hatte.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/lob-von-ganz-oben-chiarodia-als-konstante-im-gladbacher-abwehrpuzzle-1274608/artikel",
-   "title": "Lob von ganz oben: Chiarodia als Konstante im Gladbacher Abwehrpuzzle",
-   "link": "https://www.kicker.de/lob-von-ganz-oben-chiarodia-als-konstante-im-gladbacher-abwehrpuzzle-1274608/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T10:11:21Z",
-   "teaser": "Im Sommer war Fabio Chiarodia im Kader von Borussia Mönchengladbach noch klar hintendran. Inzwischen zeigt die Entwicklung des Deutsch-Italieners aber eindeutig nach oben.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bayern-statement-zu-musiala-erste-symptome-im-april-2025-1274838/artikel",
-   "title": "Bayern-Statement zu Musiala: Erste Symptome im April 2025",
-   "link": "https://www.kicker.de/bayern-statement-zu-musiala-erste-symptome-im-april-2025-1274838/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T09:32:19Z",
-   "teaser": "Der FC Bayern hat am Mittwochvormittag ein Treffen mit dem Management von Jamal Musiala bestätigt - und auch die erstmalige Untersuchung Absence-artiger Symptome im April 2025.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/der-eiswuerfel-pinkler-der-baum-die-entscheidungen-erschwert-1274484/artikel",
-   "title": "Der Eiswürfel-Pinkler, der Baum die Entscheidungen erschwert",
-   "link": "https://www.kicker.de/der-eiswuerfel-pinkler-der-baum-die-entscheidungen-erschwert-1274484/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T05:23:57Z",
-   "teaser": "Beim FC Augsburg macht sich Tim Schnitzer gerade einen Namen, will aber noch nicht zu laut von der nächsten Chance träumen.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-eberl-beendet-gehaltsdebatte-werden-musiala-staerker-erleben-102.html",
-   "title": "\"Ruhe und Vertrauen\" - Eberl erklärt Musiala-Debatte für beendet",
-   "link": "https://www.sportschau.de/regional/br/br-eberl-beendet-gehaltsdebatte-werden-musiala-staerker-erleben-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-24T18:15:06Z",
-   "teaser": "Die Diskussion um mögliche Gehaltskürzungen bei Jamal Musiala beendete Max Eberl am Dienstag. Nach einem Gespräch des FC Bayern mit Beratern des 23-Jährigen spricht der Sportvorstand von einem \"Konsens\".",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/roessing-lelesiit-hamburgs-hoffnung-aus-dem-lazarett-1274650/artikel",
-   "title": "Rössing-Lelesiit: Hamburgs Hoffnung aus dem Lazarett",
-   "link": "https://www.kicker.de/roessing-lelesiit-hamburgs-hoffnung-aus-dem-lazarett-1274650/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T17:05:57Z",
-   "teaser": "In Tagen, in denen sich die seit Wochen bestehende Verletzungsmisere beim Hamburger SV auf dramatische Weise zuspitzt, sind Lichtblicke rar. Einer kommt ausgerechnet selbst erst frisch aus dem Krankenstand: Alexander Rössing-Lelesiit.",
-   "clubs": [
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gute-nachrichten-von-kleindienst-und-bolin-aber-sorgen-um-hack-1274665/artikel",
-   "title": "Gute Nachrichten von Kleindienst und Bolin, aber Sorgen um Hack",
-   "link": "https://www.kicker.de/gute-nachrichten-von-kleindienst-und-bolin-aber-sorgen-um-hack-1274665/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T16:59:04Z",
-   "teaser": "Borussia Mönchengladbach steckt tief in einer Krise. Vor dem Gastspiel gibt es gute Nachrichten von der Verletztenfront, zugleich aber auch neue Sorgen.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kommt-eine-neue-anstosszeit-am-bundesliga-samstag-1274658/artikel",
-   "title": "Kommt eine neue Anstoßzeit am Bundesliga-Samstag?",
-   "link": "https://www.kicker.de/kommt-eine-neue-anstosszeit-am-bundesliga-samstag-1274658/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T16:40:05Z",
-   "teaser": "Ab der Saison 2029/30 könnte der Bundesliga-Samstagabend ein neues Gesicht bekommen. Doch der Weg ist noch weit.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/mehr-als-eine-verlegenheitsloesung-knauff-ueberzeugt-auch-als-rechtsverteidiger-1274580/artikel",
-   "title": "Mehr als eine Verlegenheitslösung: Knauff überzeugt auch als Rechtsverteidiger",
-   "link": "https://www.kicker.de/mehr-als-eine-verlegenheitsloesung-knauff-ueberzeugt-auch-als-rechtsverteidiger-1274580/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T16:25:40Z",
-   "teaser": "Beim 1:0-Heimsieg gegen Hoffenheim zählte Ansgar Knauff zu den stärksten Frankfurtern - als Rechtsverteidiger. Mindestens bis zur Winterpause könnte sich der gelernte Offensivspieler auf dieser Position festspielen.",
-   "clubs": [
-    91,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rbb/rbb-union-berlin-im-tabellenkeller-fassade-des-zusammenhalts-broeckelt-100.html",
-   "title": "Union im Tabellenkeller - Die Fassade des Zusammenhalts bröckelt",
-   "link": "https://www.sportschau.de/regional/rbb/rbb-union-berlin-im-tabellenkeller-fassade-des-zusammenhalts-broeckelt-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-24T15:57:52Z",
-   "teaser": "Union Berlin steckt mittendrin im Tabellenkeller. Neben Manager Heldt wird auch über Trainer Lustrinelli diskutiert. Der übt nun harsche Kritik an seinen Spielern und befeuert Union-untypische Zustände.",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/eberl-berichtet-von-gespraech-mit-musiala-konsens-gefunden-1274634/video",
-   "title": "Eberl berichtet von Gespräch mit Musiala: \"Konsens gefunden\"",
-   "link": "https://www.kicker.de/eberl-berichtet-von-gespraech-mit-musiala-konsens-gefunden-1274634/video",
-   "source": "kicker",
-   "published": "2026-11-24T15:07:05Z",
-   "teaser": "Max Eberl sprach vor dem Abflug nach Lille über Jamal Musiala. Dabei gewährte Bayerns Sportvorstand Einblicke in das Gespräch an der Säbener Straße am Mittwoch und stellte die Vermutung auf, dass der 23-Jährige noch stärker zurückkommen …",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/stuttgarts-leihspieler-catovic-verletzt-sich-im-barca-trikot-schwer-1274625/artikel",
-   "title": "Stuttgarts Leihspieler Catovic verletzt sich im Barca-Trikot schwer",
-   "link": "https://www.kicker.de/stuttgarts-leihspieler-catovic-verletzt-sich-im-barca-trikot-schwer-1274625/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T14:54:41Z",
-   "teaser": "Mirza Catovic gelang im Sommer noch nicht der Sprung von der Drittliga-Reserve in die Bundesliga-Elf des VfB Stuttgart. Daher entschied sich der Sechser, im Unterbau des FC Barcelona Erfahrungen zu sammeln, doch damit ist es jetzt erst mal …",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/strahlendes-laecheln-musiala-laesst-sich-im-training-nichts-anmerken-1274615/video",
-   "title": "Strahlendes Lächeln: Musiala lässt sich im Training nichts anmerken",
-   "link": "https://www.kicker.de/strahlendes-laecheln-musiala-laesst-sich-im-training-nichts-anmerken-1274615/video",
-   "source": "kicker",
-   "published": "2026-11-24T13:51:31Z",
-   "teaser": "Jamal Musiala, der in mitten einer großen Debatte beim FC Bayern steht, lässt sich im Mannschaftstraining nichts anmerken und läuft strahlend über den Platz.",
-   "clubs": [
-    40
    ],
    "transfer": false
   }
