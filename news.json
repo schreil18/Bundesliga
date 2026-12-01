@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:22:56Z",
+ "updated": "2026-12-01T04:09:49Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,150 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/thorups-warnung-an-die-spieler-dann-kriegst-du-probleme-1276681/video",
+   "title": "Thorups Warnung an die Spieler: \"Dann kriegst du Probleme\"",
+   "link": "https://www.kicker.de/thorups-warnung-an-die-spieler-dann-kriegst-du-probleme-1276681/video",
+   "source": "kicker",
+   "published": "2026-11-30T21:03:50Z",
+   "teaser": "Der Däne Jess Thorup ist neuer Trainer von Union Berlin. Bei seiner Vorstellung hat er ein klares Bild von sich als Coach gezeichnet und den Spielern klare Grenzen gesteckt.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/dank-conference-league-mainz-05-meldet-rekordumsatz-1276658/artikel",
+   "title": "Dank Conference League: Mainz 05 meldet Rekordumsatz",
+   "link": "https://www.kicker.de/dank-conference-league-mainz-05-meldet-rekordumsatz-1276658/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T20:08:44Z",
+   "teaser": "Auf der Mitgliederversammlung am Montagabend vermeldet Mainz 05 bei den Einnahmen eine Bestmarke. Der Gewinn 2025/26 bewegt sich knapp oberhalb der schwarzen Null.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoffenheimer-nickerchen-und-nackenschlaege-1276511/artikel",
+   "title": "Hoffenheimer Nickerchen und Nackenschläge",
+   "link": "https://www.kicker.de/hoffenheimer-nickerchen-und-nackenschlaege-1276511/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T19:33:17Z",
+   "teaser": "Die TSG Hoffenheim kassiert in nur 40 Minuten vier Gegentore, verliert das Spiel und einen weiteren Verteidiger. So kämpft Trainer Christian Ilzer gegen die Unwägbarkeiten und die drohende Krise an.",
+   "clubs": [
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/eine-vielschichtige-bvb-niederlage-mit-folgen-was-in-dieser-woche-auf-dem-spiel-steht-1276446/artikel",
+   "title": "Eine vielschichtige BVB-Niederlage mit Folgen: Was in dieser Woche auf dem Spiel steht",
+   "link": "https://www.kicker.de/eine-vielschichtige-bvb-niederlage-mit-folgen-was-in-dieser-woche-auf-dem-spiel-steht-1276446/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T18:19:40Z",
+   "teaser": "Die Aufarbeitung der ersten Liganiederlage von Borussia Dortmund ist kompliziert, denn allein mit Schiedsrichterkritik ist sie nicht zu erklären. Nun wartet auf den Klub eine ganz sensible Woche, die bereits über die Wertung der BVB-Saison …",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/herthas-adewumi-im-eins-gegen-eins-zum-eckpfeiler-1276538/artikel",
+   "title": "Herthas Adewumi: Im Eins-gegen-eins zum Eckpfeiler",
+   "link": "https://www.kicker.de/herthas-adewumi-im-eins-gegen-eins-zum-eckpfeiler-1276538/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T17:45:44Z",
+   "teaser": "Am Dienstag gastiert Hertha BSC im Achtelfinale des DFB-Pokals beim FC Bayern München. Dabei setzt Trainer Stefan Leitl auch auf die zuletzt so überzeugende Offensive und damit auch auf Oluwaseun Adewumi, der mittlerweile eine wichtige …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/umfrage-gehoert-pyrotechnik-fuer-dich-zur-fankultur-1275632/artikel",
+   "title": "Umfrage: Gehört Pyrotechnik für dich zur Fankultur?",
+   "link": "https://www.kicker.de/umfrage-gehoert-pyrotechnik-fuer-dich-zur-fankultur-1275632/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T17:00:00Z",
+   "teaser": "Das Thema Pyrotechnik sorgt für gespaltene Meinungen. Gerade in den Ultra-Szenen heißt es immer wieder, dass sie zur Fankultur dazugehört. Wie denkst du darüber?",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/eine-herkulesaufgabe-wo-thorup-bei-union-als-erstes-anpacken-moechte-1276619/video",
+   "title": "\"Eine Herkulesaufgabe\": Wo Thorup bei Union als Erstes anpacken möchte",
+   "link": "https://www.kicker.de/eine-herkulesaufgabe-wo-thorup-bei-union-als-erstes-anpacken-moechte-1276619/video",
+   "source": "kicker",
+   "published": "2026-11-30T15:31:38Z",
+   "teaser": "Jess Thorup ist der neue Coach bei Union Berlin. kicker-Reporter Jannis Klimburg war bei der ersten Pressekonferenz dabei und teilt seinen ersten Eindruck des Neuen an der Seitenlinie.",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/thorup-ich-werde-nicht-der-beste-freund-der-spieler-sein-1276585/artikel",
+   "title": "Thorup: \"Ich werde nicht der beste Freund der Spieler sein\"",
+   "link": "https://www.kicker.de/thorup-ich-werde-nicht-der-beste-freund-der-spieler-sein-1276585/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T15:12:22Z",
+   "teaser": "Union Berlins neuer Trainer Jess Thorup erklärt, wie er in erster Instanz sein Team wieder auf Kurs bringen möchte. Das Engagement in Köpenick hatte offenbar eine längere Vorlaufzeit.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/bundesliga-tabelle-sorgt-fuer-novum-1276476/artikel",
+   "title": "Bundesliga-Tabelle sorgt für Novum",
+   "link": "https://www.kicker.de/bundesliga-tabelle-sorgt-fuer-novum-1276476/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T15:12:19Z",
+   "teaser": "Nach dem Leverkusener Sieg in Dortmund ringen gleich fünf Teams Kopf an Kopf um Platz 1. Das gab es so spät in einer Bundesliga-Saison noch nie.",
+   "clubs": [
+    7,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel",
+   "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
+   "link": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T14:44:30Z",
+   "teaser": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04 Leverkusen vorzeitig um ein weiteres Jahr. Der neue Kontrakt läuft bis 2031.",
+   "clubs": [
+    6
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/werder-verurteilt-rassistische-vorfaelle-und-koerperliche-uebergriffe-1276589/artikel",
+   "title": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe",
+   "link": "https://www.kicker.de/werder-verurteilt-rassistische-vorfaelle-und-koerperliche-uebergriffe-1276589/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T14:20:24Z",
+   "teaser": "Beim 3:3 von Werder Bremen gegen Borussia Mönchengladbach kam es im Weserstadion zu rassistischen Vorfällen und körperlichen Übergriffen. Die Norddeutschen verurteilen das und sind an der Aufarbeitung dran.",
+   "clubs": [
+    87,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/paderborns-tigges-bestaetigt-krasse-ansage-mit-qualitativ-hochwertigen-momenten-1276540/artikel",
+   "title": "Paderborns Tigges bestätigt \"krasse Ansage\" mit \"qualitativ hochwertigen Momenten\"",
+   "link": "https://www.kicker.de/paderborns-tigges-bestaetigt-krasse-ansage-mit-qualitativ-hochwertigen-momenten-1276540/artikel",
+   "source": "kicker",
+   "published": "2026-11-30T13:43:33Z",
+   "teaser": "Der Sportchef lobt seine Leidenschaft, der Trainer seine Einstellung. In dieser Form ist Steffen Tigges ein wesentlicher Faktor für das Spiel des SC Paderborn. Aller Konkurrenz zum Trotz.",
+   "clubs": [
+    31
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/deal-noch-am-montag-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel",
    "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
@@ -84,6 +228,18 @@
    "source": "kicker",
    "published": "2026-11-30T10:21:27Z",
    "teaser": "Der FC Bayern muss im Pokal gegen Hertha liefern, mit wem auch immer. Trainer Vincent Kompany sieht eine Chance.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/leitl-blickt-auf-bayern-zeit-zurueck-war-zu-schlecht-um-da-mitzuhalten-1276495/video",
+   "title": "Leitl blickt auf Bayern-Zeit zurück: \"War zu schlecht, um da mitzuhalten\"",
+   "link": "https://www.kicker.de/leitl-blickt-auf-bayern-zeit-zurueck-war-zu-schlecht-um-da-mitzuhalten-1276495/video",
+   "source": "kicker",
+   "published": "2026-11-30T10:19:16Z",
+   "teaser": "Hertha-Coach Stefan Leitl spricht auf der Pressekonferenz vor dem Duell mit dem FC Bayern über die aktuelle Situation der Münchener und blickt auf seine persönliche Zeit bei den Bayern zurück.",
    "clubs": [
     40
    ],
@@ -2338,166 +2494,6 @@
    "teaser": "Jamal Musiala, der in mitten einer großen Debatte beim FC Bayern steht, lässt sich im Mannschaftstraining nichts anmerken und läuft strahlend über den Platz.",
    "clubs": [
     40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/okon-engstler-ueber-deutsch-kenntnisse-mein-opa-will-dass-ich-es-lerne-1274594/video",
-   "title": "Okon-Engstler über Deutsch-Kenntnisse: \"Mein Opa will, dass ich es lerne\"",
-   "link": "https://www.kicker.de/okon-engstler-ueber-deutsch-kenntnisse-mein-opa-will-dass-ich-es-lerne-1274594/video",
-   "source": "kicker",
-   "published": "2026-11-24T13:03:35Z",
-   "teaser": "Kölns australischer Mittelfeldspieler Paul Okon-Engstler spricht im Interview über seinen Spielstil und Position. Überrascht ist der 21-Jährige von der Frage nach seinem Deutsch.",
-   "clubs": [
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-taetlichkeit-in-frankfurt-kabak-vom-dfb-fuer-vier-spiele-gesperrt-1274176/artikel",
-   "title": "Nach Tätlichkeit in Frankfurt: Kabak vom DFB für vier Spiele gesperrt",
-   "link": "https://www.kicker.de/nach-taetlichkeit-in-frankfurt-kabak-vom-dfb-fuer-vier-spiele-gesperrt-1274176/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T12:22:15Z",
-   "teaser": "Ozan Kabak hat der TSG Hoffenheim beim Auswärtsspiel in Frankfurt einen Bärendienst erwiesen - und fehlt den Kraichgauern in der Bundesliga nun im restlichen Kalenderjahr.",
-   "clubs": [
-    91,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-debatte-um-jamal-musiala-darf-der-fc-bayern-sein-gehalt-kuerzen-102.html",
-   "title": "Darf der FC Bayern Musialas Gehalt kürzen?",
-   "link": "https://www.sportschau.de/regional/br/br-debatte-um-jamal-musiala-darf-der-fc-bayern-sein-gehalt-kuerzen-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-24T12:16:25Z",
-   "teaser": "Jamal Musiala steht nach seiner Erkrankung im Zentrum einer hitzigen Debatte: Die FC-Bayern-Bosse sprechen über mögliche Gehaltskürzung. Aber wäre das überhaupt erlaubt?",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-spiel-sperre-baum-fehlt-dem-fca-in-hoffenheim-1274557/artikel",
-   "title": "Ein Spiel Sperre: Baum fehlt dem FCA in Hoffenheim",
-   "link": "https://www.kicker.de/ein-spiel-sperre-baum-fehlt-dem-fca-in-hoffenheim-1274557/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T11:06:06Z",
-   "teaser": "Das DFB-Sportgericht hat FCA-Coach Manuel Baum wegen der Vorkommnisse beim Heimauftritt der Augsburger gegen Mainz 05 mit einem Innenraumverbot von einem Spiel bestraft.",
-   "clubs": [
-    175,
-    81,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-dank-malocher-fussball-im-aufwind-100.html",
-   "title": "Eintracht Frankfurt dank Malocher-Fußball im Aufwind",
-   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-dank-malocher-fussball-im-aufwind-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-24T11:00:43Z",
-   "teaser": "Mit viel Energie, viel Qualität und ein wenig Glück schlägt Eintracht Frankfurt die TSG Hoffenheim und klopft oben an. Adi Hütter sieht teilweise Adi-Hütter-Fußball, die Entwicklung muss aber weitergehen.",
-   "clubs": [
-    91,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fc-harmlos-04-einfach-pech-oder-doch-ein-klares-qualitaetsproblem-1273843/artikel",
-   "title": "FC Harmlos 04: Einfach Pech oder doch ein klares Qualitätsproblem?",
-   "link": "https://www.kicker.de/fc-harmlos-04-einfach-pech-oder-doch-ein-klares-qualitaetsproblem-1273843/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T09:56:44Z",
-   "teaser": "Zehn Spiele, nur fünf Treffer, kein einziger davon gelang in der eigenen Arena: Der Tor-Fluch beim FC Harmlos 04 nimmt allmählich dramatische Züge an. Einfach Pech - oder doch ein Qualitätsproblem? Bei der Ursachenforschung scheiden sich …",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/matthaeus-sieht-bayern-zerreissprobe-und-korrigiert-sich-1274517/artikel",
-   "title": "Matthäus sieht Bayern-Zerreißprobe - und korrigiert sich",
-   "link": "https://www.kicker.de/matthaeus-sieht-bayern-zerreissprobe-und-korrigiert-sich-1274517/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T09:48:50Z",
-   "teaser": "Lothar Matthäus sieht im Fall Jamal Musiala das größte Bayern-Problem seit langem - und stellt eine Aussage richtig.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/brisantes-detail-im-musiala-vertrag-veroeffentlicht-1274498/artikel",
-   "title": "Brisantes Detail im Musiala-Vertrag veröffentlicht",
-   "link": "https://www.kicker.de/brisantes-detail-im-musiala-vertrag-veroeffentlicht-1274498/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T09:26:52Z",
-   "teaser": "Der Fall Jamal Musiala beschäftigt den FC Bayern. Nun berichtet der \"Stern\" über ein brisantes Detail aus dem Vertrag des 23-Jährigen - in Bezug auf die Lohnfortzahlung.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/von-der-jokerrolle-in-den-verletztenstatus-castro-montes-fehlt-koeln-erneut-1274501/artikel",
-   "title": "Von der Jokerrolle in den Verletztenstatus: Castro-Montes fehlt Köln erneut",
-   "link": "https://www.kicker.de/von-der-jokerrolle-in-den-verletztenstatus-castro-montes-fehlt-koeln-erneut-1274501/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T08:46:29Z",
-   "teaser": "Erst Ende September musste Alessio Castro-Montes eine Zwangspause einlegen, nun steht der Abwehrspieler dem 1. FC Köln verletzungsbedingt erneut nicht zur Verfügung.",
-   "clubs": [
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/werder-nennt-sachbeschaedigung-inakzeptabel-und-reicht-kosten-an-den-hsv-weiter-1274489/artikel",
-   "title": "Werder nennt Sachbeschädigung \"inakzeptabel\" - und reicht Kosten an den HSV weiter",
-   "link": "https://www.kicker.de/werder-nennt-sachbeschaedigung-inakzeptabel-und-reicht-kosten-an-den-hsv-weiter-1274489/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T08:23:35Z",
-   "teaser": "Das hochemotionale Nordderby am vergangenen Sonntag schlug auch auf den Rängen hohe Wellen. Für die Sachbeschädigung im Gästeblock muss der HSV selbst aufkommen.",
-   "clubs": [
-    134,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-derbyheld-und-eine-erinnerung-an-zirkzee-fcb-novizen-unverhofft-im-rampenlicht-1274327/artikel",
-   "title": "Ein Derbyheld und eine Erinnerung an Zirkzee: FCB-Novizen unverhofft im Rampenlicht",
-   "link": "https://www.kicker.de/ein-derbyheld-und-eine-erinnerung-an-zirkzee-fcb-novizen-unverhofft-im-rampenlicht-1274327/artikel",
-   "source": "kicker",
-   "published": "2026-11-24T07:27:05Z",
-   "teaser": "Die Personalnot beim FC Bayern ist in der Offensive groß. Eine Chance für Talente. Gegen Köln durften Tim Binder und Noah Codjo-Evora erstmals in ihrer jungen Karriere Bundesliga-Luft schnuppern.",
-   "clubs": [
-    40,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bayer-04-bekommt-zur-richtigen-zeit-die-kurve-100.html",
-   "title": "Bayer 04 bekommt zur richtigen Zeit die Kurve",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bayer-04-bekommt-zur-richtigen-zeit-die-kurve-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-24T06:53:00Z",
-   "teaser": "Gerade rechtzeitig vor dem Jahresendspurt kommt Bayer 04 Leverkusen in Form. In der Europa League soll der nächste Sieg folgen.",
-   "clubs": [
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/darum-kann-bayer-alajbegovic-ab-2028-fuer-fuenf-jahre-binden-1272409/artikel",
-   "title": "Darum kann Bayer Alajbegovic ab 2028 für fünf Jahre binden",
-   "link": "https://www.kicker.de/darum-kann-bayer-alajbegovic-ab-2028-fuer-fuenf-jahre-binden-1272409/artikel",
-   "source": "kicker",
-   "published": "2026-11-23T19:28:50Z",
-   "teaser": "Bislang können Klubs ihre Nachwuchstalente maximal drei Jahre vertraglich an sie binden. Doch eine neue Regelung der FIFA, die ab Januar 2027 in Kraft tritt, ermöglicht Ausnahmen von dieser bisher eisernen Regel.",
-   "clubs": [
-    80
    ],
    "transfer": false
   }
