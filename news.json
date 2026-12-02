@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:03:42Z",
+ "updated": "2026-12-02T18:10:12Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,222 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/el-khannouss-die-rueckkehr-des-stuttgarter-spassfussballers-1277160/artikel",
+   "title": "El Khannouss: Die Rückkehr des Stuttgarter Spaßfußballers",
+   "link": "https://www.kicker.de/el-khannouss-die-rueckkehr-des-stuttgarter-spassfussballers-1277160/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T17:52:18Z",
+   "teaser": "Während sich die Kollegen abmühen, zeigt Bilal El Khannouss im DFB-Pokal gegen Dynamo Dresden Leichtigkeit und Spielfreude. Hat der VfB seine Idealposition gefunden?",
+   "clubs": [
+    16
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/chatzialexiou-klare-vorstellung-wie-man-eine-eintracht-dna-ausbauen-kann-1277267/video",
+   "title": "Chatzialexiou: \"Klare Vorstellung, wie man eine Eintracht-DNA ausbauen kann\"",
+   "link": "https://www.kicker.de/chatzialexiou-klare-vorstellung-wie-man-eine-eintracht-dna-ausbauen-kann-1277267/video",
+   "source": "kicker",
+   "published": "2026-12-02T17:06:53Z",
+   "teaser": "Der neue Sportvorstand der Eintracht Frankfurt, Joti Chatzialexiou spricht bei seiner Vorstellung über die Rückkehr in seine Heimat und die \"Eintracht-DNA\".",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/chatzialexious-plaedoyer-gegen-hotelzimmer-und-fuer-mehr-eintracht-verbundenheit-1277189/artikel",
+   "title": "Chatzialexious Plädoyer gegen Hotelzimmer und für mehr Eintracht-Verbundenheit",
+   "link": "https://www.kicker.de/chatzialexious-plaedoyer-gegen-hotelzimmer-und-fuer-mehr-eintracht-verbundenheit-1277189/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T16:50:01Z",
+   "teaser": "Der \"Frankfurter Bub\" Joti Chatzialexiou ist zurück bei Eintracht Frankfurt. Bei der Vorstellung des neuen Sportvorstands wird deutlich, dass er einiges anders machen wird als sein Vorgänger Markus Krösche.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/umstellung-im-aerzteteam-gladbach-holt-kilian-mueller-wohlfahrt-1277255/artikel",
+   "title": "Umstellung im Ärzteteam: Gladbach holt Kilian Müller-Wohlfahrt",
+   "link": "https://www.kicker.de/umstellung-im-aerzteteam-gladbach-holt-kilian-mueller-wohlfahrt-1277255/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T16:21:43Z",
+   "teaser": "Borussia Mönchengladbach baut sein Ärzteteam um und hat sich einen prominenten Namen ins Boot geholt: Kilian Müller-Wohlfahrt.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dreistuendiger-schalker-krisengipfel-kapitaene-demonstrieren-geschlossenheit-1277223/artikel",
+   "title": "Dreistündiger Schalker Krisengipfel - Kapitäne demonstrieren Geschlossenheit",
+   "link": "https://www.kicker.de/dreistuendiger-schalker-krisengipfel-kapitaene-demonstrieren-geschlossenheit-1277223/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T15:31:38Z",
+   "teaser": "Das 1:8 in Paderborn im Allgemeinen und die Wutrede von Trainer Miron Muslic im Besonderen haben auf Schalke einiges durcheinandergewirbelt. Die drei Kapitäne demonstrierten am Mittwoch auf außergewöhnliche Weise Geschlossenheit.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-bayern-einspruch-dfb-laesst-kimmich-noch-zappeln-1277235/artikel",
+   "title": "Nach Bayern-Einspruch: DFB lässt Kimmich noch zappeln",
+   "link": "https://www.kicker.de/nach-bayern-einspruch-dfb-laesst-kimmich-noch-zappeln-1277235/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T15:21:54Z",
+   "teaser": "Erst in der kommenden Woche wird das DFB-Sportgericht über Bayerns Einspruch gegen Joshua Kimmichs Drei-Spiele-Sperre befinden. Eine andere Verhandlung steigt schon am Freitag.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-liga-rechnet-mit-klarem-pro-501-1277031/artikel",
+   "title": "Die Liga rechnet mit klarem \"Pro 50+1\"",
+   "link": "https://www.kicker.de/die-liga-rechnet-mit-klarem-pro-501-1277031/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T15:09:08Z",
+   "teaser": "Wenn am Donnerstag die 36 Klubs aus Bundesliga und 2. Liga zusammentreffen, geht es vor allem um die Positionierung zu 50+1. Doch auch ein anderes Politikum steht zumindest informell auf der Agenda.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ulreich-mir-war-es-ein-bisschen-unangenehm-1277064/artikel",
+   "title": "Ulreich: \"Mir war es ein bisschen unangenehm\"",
+   "link": "https://www.kicker.de/ulreich-mir-war-es-ein-bisschen-unangenehm-1277064/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T14:41:37Z",
+   "teaser": "Oft kommt Sven Ulreich beim FC Bayern nicht mehr zum Zug, wird jetzt aber wieder gebraucht - und genießt das volle Vertrauen.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schwerer-schlag-fuer-stuttgart-kalenderjahr-fuer-chabot-gelaufen-1277187/artikel",
+   "title": "Schwerer Schlag für Stuttgart: Kalenderjahr für Chabot gelaufen",
+   "link": "https://www.kicker.de/schwerer-schlag-fuer-stuttgart-kalenderjahr-fuer-chabot-gelaufen-1277187/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T14:26:55Z",
+   "teaser": "Rund um den Pokal-Erfolg gegen Dynamo Dresden bangte der VfB Stuttgart um gleich zwei Innenverteidiger. Die Diagnosen fielen nun unterschiedlich aus.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bemerkenswertes-interview-zu-dritt-ich-konnte-zwei-tage-nicht-schlafen-1277172/video",
+   "title": "Bemerkenswertes Interview zu dritt: \"Ich konnte zwei Tage nicht schlafen\"",
+   "link": "https://www.kicker.de/bemerkenswertes-interview-zu-dritt-ich-konnte-zwei-tage-nicht-schlafen-1277172/video",
+   "source": "kicker",
+   "published": "2026-12-02T13:16:34Z",
+   "teaser": "Die 1:8-Pleite gegen SC Paderborn sorgte beim Schalker Kapitän Kenan Karaman für einige schlaflose Nächste. Die Aufarbeitung der Niederlage hatte ein Gespräch zwischen Trainer Miron Muslic und den drei Kapitänen zur Folge.",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/lichtblick-vor-dem-derby-becker-zurueck-im-schalker-mannschaftstraining-1277124/artikel",
+   "title": "Lichtblick vor dem Derby: Becker zurück im Schalker Mannschaftstraining",
+   "link": "https://www.kicker.de/lichtblick-vor-dem-derby-becker-zurueck-im-schalker-mannschaftstraining-1277124/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T11:30:19Z",
+   "teaser": "Timo Becker hat seine Fuß-Verletzung auskuriert und nahm am Mittwochvormittag wieder am Mannschaftstraining des FC Schalke 04 teil. Gerade rechtzeitig für das Revierderby gegen Erzrivale Dortmund.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/daghim-tempo-allein-ist-nicht-genug-1277074/artikel",
+   "title": "Daghim: Tempo allein ist nicht genug",
+   "link": "https://www.kicker.de/daghim-tempo-allein-ist-nicht-genug-1277074/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T10:44:49Z",
+   "teaser": "Nach einem überzeugenden Saisonstart hat Hoffenheims Flügelflitzer Adam Daghim stark nachgelassen. Der Däne wird zwar als schnellster Spieler der Bundesliga gelistet, doch der 21-Jährige bringt seine größte Stärke derzeit nur unzureichend …",
+   "clubs": [
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nilsson-erklaert-sich-nach-folgenschwerem-foul-an-urbig-1277096/artikel",
+   "title": "Nilsson erklärt sich nach folgenschwerem Foul an Urbig",
+   "link": "https://www.kicker.de/nilsson-erklaert-sich-nach-folgenschwerem-foul-an-urbig-1277096/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T10:10:18Z",
+   "teaser": "Bayern-Keeper Jonas Urbig musste am Dienstag nach einem Foul von Gustaf Nilsson ausgewechselt werden. Jetzt spricht der Hertha-Stürmer über sein Einsteigen.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/urbig-erleidet-schaedelprellung-1277071/artikel",
+   "title": "Urbig erleidet Schädelprellung",
+   "link": "https://www.kicker.de/urbig-erleidet-schaedelprellung-1277071/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T10:08:57Z",
+   "teaser": "Jonas Urbig war nach dem DFB-Pokal-Achtelfinale das nächste Sorgenkind beim FC Bayern. Jetzt gab der Rekordmeister eine Diagnose bekannt.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-haareziehen-kimmich-lange-gesperrt-fcb-legt-einspruch-ein-102.html",
+   "title": "Bayerns Ersatz-Kapitän Joshua Kimmich für drei Spiele gesperrt",
+   "link": "https://www.sportschau.de/regional/br/br-haareziehen-kimmich-lange-gesperrt-fcb-legt-einspruch-ein-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-02T08:36:36Z",
+   "teaser": "Der FC Bayern muss für drei Bundesliga-Spiele auf Joshua Kimmich verzichten. Das Sportgericht des DFB hat die Sperre im Zuge der Roten Karte gegen den Hamburger SV am Dienstag verkündet.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ulreich-vom-stuermer-ein-unding-so-reinzugehen-1277060/video",
+   "title": "Ulreich: \"Vom Stürmer ein Unding, so reinzugehen\"",
+   "link": "https://www.kicker.de/ulreich-vom-stuermer-ein-unding-so-reinzugehen-1277060/video",
+   "source": "kicker",
+   "published": "2026-12-02T08:32:09Z",
+   "teaser": "Unverhofft kam Sven Ulreich zu einem weiteren Einsatz im Bayern-Tor, nachdem Jonas Urbig verletzt ausgewechselt werden musste. Im Interview sprach der Routinier einerseits über das Foul, andererseits über die außergewöhnliche …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/energiebuendel-tietz-ist-auch-als-zweite-wahl-die-nummer-1-1276900/artikel",
+   "title": "\"Energiebündel\" Tietz ist auch als zweite Wahl die Nummer 1",
+   "link": "https://www.kicker.de/energiebuendel-tietz-ist-auch-als-zweite-wahl-die-nummer-1-1276900/artikel",
+   "source": "kicker",
+   "published": "2026-12-02T05:13:24Z",
+   "teaser": "Trotz Leistungsdellen ist sein Wert für Mainz enorm: Phillip Tietz demonstriert eindrucksvoll, was einen Führungsspieler ausmacht.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zwillingspower-fuehrt-zum-tor-eine-ganz-besondere-koproduktion-1276648/video",
+   "title": "Zwillingspower führt zum Tor: Eine ganz besondere Koproduktion",
+   "link": "https://www.kicker.de/zwillingspower-fuehrt-zum-tor-eine-ganz-besondere-koproduktion-1276648/video",
+   "source": "kicker",
+   "published": "2026-12-01T23:01:00Z",
+   "teaser": "Praktisch, so Zwillinge: Während einer im Mittelfeld den Ball abfängt, kann der andere vorne durchbrechen und treffen. Im zweiten Türchen unseres Video-Adventskalenders zeigen wir, wie so eine Situation in der Bundesliga aussehen kann.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel",
    "title": "DFB sperrt Kimmich für drei Ligaspiele - Bayern legt Einspruch ein",
@@ -72,19 +288,6 @@
    "teaser": "Eintracht-Finanzvorstand Julien Zamberk präsentierte am Dienstag die Finanzkennzahlen zur Saison 2025/26 mit einem neuen Rekordumsatz. Zudem legte er dar, weshalb der langjährige Sportvorstand Markus Krösche in seiner Amtszeit genau …",
    "clubs": [
     91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-rot-fuer-haareziehen-fc-bayern-star-kimmich-drei-spiele-gesperrt-102.html",
-   "title": "Bayerns Ersatz-Kapitän Joshua Kimmich für drei Spiele gesperrt",
-   "link": "https://www.sportschau.de/regional/br/br-rot-fuer-haareziehen-fc-bayern-star-kimmich-drei-spiele-gesperrt-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-01T13:49:50Z",
-   "teaser": "Der FC Bayern muss für drei Bundesliga-Spiele auf Joshua Kimmich verzichten. Das Sportgericht des DFB hat die Sperre im Zuge der Roten Karte gegen den Hamburger SV am Dienstag verkündet.",
-   "clubs": [
-    40,
-    100
    ],
    "transfer": false
   },
@@ -2293,209 +2496,6 @@
    "clubs": [
     40,
     100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-luft-wird-langsam-duenner-beim-fc-bayern-1275125/video",
-   "title": "\"Die Luft wird langsam dünner beim FC Bayern\"",
-   "link": "https://www.kicker.de/die-luft-wird-langsam-duenner-beim-fc-bayern-1275125/video",
-   "source": "kicker",
-   "published": "2026-11-26T00:09:21Z",
-   "teaser": "Der FC Bayern München muss nach der Niederlage in Lille so langsam um die Top 8 in der Champions League zittern. Aus Lille berichtet kicker-Reporter Mario Krischel.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/championsleague/kimmich-greift-bayern-bosse-an,musiala-bayern-kimmich-100.html",
-   "title": "Debatte um Musiala: Kimmich greift Bayern-Bosse an",
-   "link": "https://www.sportschau.de/fussball/championsleague/kimmich-greift-bayern-bosse-an,musiala-bayern-kimmich-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-25T23:55:22Z",
-   "teaser": "Joshua Kimmich hat das Vorgehen der Bayern-Bosse in der Debatte um Jamal Musiala deutlich kritisiert. Vorstandschef Christian Dreesen möchte derweil \"nicht weiter darüber reden.\"",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/voellig-unverstaendlich-kimmich-kritisiert-bayern-bosse-wegen-musiala-1275108/artikel",
-   "title": "\"Völlig unverständlich\": Kimmich kritisiert Bayern-Bosse wegen Musiala",
-   "link": "https://www.kicker.de/voellig-unverstaendlich-kimmich-kritisiert-bayern-bosse-wegen-musiala-1275108/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T23:35:51Z",
-   "teaser": "Um Jamal Musiala gab es in den letzten Tagen reichlich Wirbel. Schuld daran waren die Bayern-Granden. Joshua Kimmich sprach nun Klartext und stärkte seinen Mitspieler.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-kennt-diese-momente-und-zieht-psg-vergleich-1275106/artikel",
-   "title": "Kompany kennt \"diese Momente\" - und zieht PSG-Vergleich",
-   "link": "https://www.kicker.de/kompany-kennt-diese-momente-und-zieht-psg-vergleich-1275106/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T23:24:13Z",
-   "teaser": "Nach der ersten Saison-Niederlage sprach Bayern-Trainer Vincent Kompany weniger über das, was geschehen war, sondern vielmehr über das, was jetzt kommen muss.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/heute-vor-21-jahren-sahin-wird-zum-juengsten-bundesliga-torschuetzen-1274373/video",
-   "title": "Heute vor 21 Jahren: Sahin wird zum jüngsten Bundesliga-Torschützen",
-   "link": "https://www.kicker.de/heute-vor-21-jahren-sahin-wird-zum-juengsten-bundesliga-torschuetzen-1274373/video",
-   "source": "kicker",
-   "published": "2026-11-25T23:01:00Z",
-   "teaser": "Nuri Sahin hatte am 26. November 2005 gegen Nürnberg einen großen Grund zur Freude. Durch seinen Treffer zum 2:0 wurde er zum jüngsten Torschützen der Bundesliga-Geschichte. Mittlerweile hält den Rekord Youssoufa Moukoko.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/absolutes-no-go-kimmichs-statement-richtung-bayern-fuehrung-im-video-1275116/video",
-   "title": "\"Absolutes No-Go\": Kimmichs Statement Richtung Bayern-Führung im Video",
-   "link": "https://www.kicker.de/absolutes-no-go-kimmichs-statement-richtung-bayern-fuehrung-im-video-1275116/video",
-   "source": "kicker",
-   "published": "2026-11-25T23:00:48Z",
-   "teaser": "Joshua Kimmich wurde in der Mixed Zone nach dem Champions-League-Spiel in Lille deutlich und kritisierte Karl-Heinz Rummenigge und Uli Hoeneß für deren Aussagen in der Situation rund um Jamal Musiala.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-kleiner-hoffnungsschimmer-fuer-unions-harmloses-offensivspiel-1274951/artikel",
-   "title": "Ein kleiner Hoffnungsschimmer für Unions harmloses Offensivspiel",
-   "link": "https://www.kicker.de/ein-kleiner-hoffnungsschimmer-fuer-unions-harmloses-offensivspiel-1274951/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T22:33:04Z",
-   "teaser": "Andrej Ilic soll bei Union Berlin für die nötigen Tore sorgen. Aber ganz alleine kann der 26-Jährige die Wende bestimmt nicht herbeiführen.",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/freund-bekraeftigt-bayern-planen-keine-transfers-im-winter-1275073/artikel",
-   "title": "Freund bekräftigt: Bayern planen keine Transfers im Winter",
-   "link": "https://www.kicker.de/freund-bekraeftigt-bayern-planen-keine-transfers-im-winter-1275073/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T20:47:08Z",
-   "teaser": "Der FC Bayern ist aktuell schwer von Verletzungen gebeutelt. Im Winter nachbessern will der Rekordmeister trotzdem nicht, das bekräftigte Sportdirektor Christoph Freund am Mittwoch vor der Partie in Lille.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/ohne-denkverbote-das-sind-kruegers-aufgaben-rund-ums-wiedersehen-mit-bayern-1274994/artikel",
-   "title": "\"Ohne Denkverbote\": Das sind Krügers Aufgaben rund ums Wiedersehen mit Bayern",
-   "link": "https://www.kicker.de/ohne-denkverbote-das-sind-kruegers-aufgaben-rund-ums-wiedersehen-mit-bayern-1274994/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T18:18:15Z",
-   "teaser": "23 Jahre war Kathleen Krüger inklusive ihrer Spielerkarriere beim FC Bayern. Am Samstag trifft sie als Sportvorständin mit dem HSV erstmals auf die Münchner - und befindet sich mit ihrem Verein mitten in herausfordernden Zeiten.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/krueger-blickt-auf-bayern-duell-dann-ist-ganz-viel-moeglich-1275036/video",
-   "title": "Krüger blickt auf Bayern-Duell: \"Dann ist ganz viel möglich\"",
-   "link": "https://www.kicker.de/krueger-blickt-auf-bayern-duell-dann-ist-ganz-viel-moeglich-1275036/video",
-   "source": "kicker",
-   "published": "2026-11-25T18:07:13Z",
-   "teaser": "Kathleen Krüger, Vorständin Sport des Hamburger SV, sprach vor dem Duell mit dem FC Bayern München über den Einfluss ihres ehemaligen Arbeitgebers und die Chancen des HSV am Wochenende.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ueberrascht-und-enttaeuscht-so-reagieren-die-fcb-fans-auf-die-causa-musiala-1275012/video",
-   "title": "\"Überrascht\" und \"enttäuscht\": So reagieren die FCB-Fans auf die Causa Musiala",
-   "link": "https://www.kicker.de/ueberrascht-und-enttaeuscht-so-reagieren-die-fcb-fans-auf-die-causa-musiala-1275012/video",
-   "source": "kicker",
-   "published": "2026-11-25T16:12:15Z",
-   "teaser": "Wie denken eigentlich die Bayern-Fans über die Causa Musiala beim FCB? kicker-Reporter Mario Krischel war in Lille auf Stimmenfang.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/luxussituation-fuer-thioune-normalerweise-wird-die-mannschaft-noch-besser-1274995/artikel",
-   "title": "Luxussituation für Thioune: \"Normalerweise wird die Mannschaft noch besser\"",
-   "link": "https://www.kicker.de/luxussituation-fuer-thioune-normalerweise-wird-die-mannschaft-noch-besser-1274995/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T16:06:40Z",
-   "teaser": "Werder Bremen surft auf der Erfolgswelle - und Trainer Daniel Thioune hat wieder personelle Optionen. Justin Njinmah und Eren Dinkci machen Druck - und Stammkräfte kehren in den Kader zurück. Der Konkurrenzkampf wächst.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-mehr-von-schalkes-systemumstellung-profitiert-und-wer-weniger-1274819/artikel",
-   "title": "Wer mehr von Schalkes Systemumstellung profitiert und wer weniger",
-   "link": "https://www.kicker.de/wer-mehr-von-schalkes-systemumstellung-profitiert-und-wer-weniger-1274819/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T16:00:10Z",
-   "teaser": "Bei Schalke 04 kommen im neuen System bei etlichen Profis Fähigkeiten deutlicher zum Tragen. Zur Wahrheit gehört aber auch, dass es Spieler gibt, die ihrer Stärken eher beraubt werden. Auf wen diese Erkenntnisse vor allem zutreffen.",
-   "clubs": [
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-kanes-verletzung-wer-holt-die-kanone-1274535/artikel",
-   "title": "Nach Kanes Verletzung: Wer holt die Kanone?",
-   "link": "https://www.kicker.de/nach-kanes-verletzung-wer-holt-die-kanone-1274535/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T14:03:54Z",
-   "teaser": "Drei Jahre Bundesliga, dreimal Gewinner der kicker-Torjägerkanone. Doch nun fehlt Harry Kane monatelang verletzt, nachdem er in Sachen Tore in der Liga ohnehin langsam gestartet war. Die Chance für andere Torjäger.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wucht-und-risiko-fleiss-und-stabilitaet-koelns-stuermer-frage-vor-dem-elversberg-spiel-1274807/artikel",
-   "title": "Wucht und Risiko? Fleiß und Stabilität? Kölns Stürmer-Frage vor dem Elversberg-Spiel",
-   "link": "https://www.kicker.de/wucht-und-risiko-fleiss-und-stabilitaet-koelns-stuermer-frage-vor-dem-elversberg-spiel-1274807/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T13:05:47Z",
-   "teaser": "In der Liga ist der 1. FC Köln seit fünf Spielen sieglos und erzielte nur drei Tore. Mit Ragnar Ache steht Trainer René Wagner eine verlässliche Alternative im Angriff zur Verfügung - doch die Rangordnung im Sturm ist längst nicht in Stein …",
-   "clubs": [
-    65,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/rolfes-verstaendnis-fuer-tillman-wenn-du-davor-ausgepfiffen-wirst-1274941/video",
-   "title": "Rolfes' Verständnis für Tillman: \"Wenn du davor ausgepfiffen wirst ...\"",
-   "link": "https://www.kicker.de/rolfes-verstaendnis-fuer-tillman-wenn-du-davor-ausgepfiffen-wirst-1274941/video",
-   "source": "kicker",
-   "published": "2026-11-25T12:56:28Z",
-   "teaser": "Bayer Leverkusens Sportdirektor Simon Rolfes sprach vor der Europa League über einige Personalien, unter anderem Kennet Eichhorn und seinen Weg zurück ins Team und Malik Tillman.",
-   "clubs": [
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/drei-jahre-nach-eintracht-krawallen-gegen-stuttgart-82-urteile-und-zahlreiche-freiheitsstrafen-1274880/artikel",
-   "title": "Drei Jahre nach Eintracht-Krawallen gegen Stuttgart: 82 Urteile und zahlreiche Freiheitsstrafen",
-   "link": "https://www.kicker.de/drei-jahre-nach-eintracht-krawallen-gegen-stuttgart-82-urteile-und-zahlreiche-freiheitsstrafen-1274880/artikel",
-   "source": "kicker",
-   "published": "2026-11-25T11:31:28Z",
-   "teaser": "Drei Jahre nach den Krawallen am Block 40 summieren sich die verhängten Freiheitsstrafen auf fast 50 Jahre. Auch mögliche Übergriffe durch Polizisten wurden untersucht.",
-   "clubs": [
-    16
    ],
    "transfer": false
   }
