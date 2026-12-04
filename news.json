@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:55:45Z",
+ "updated": "2026-12-04T10:13:23Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,89 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/bundesliga-spendet-vier-millionen-euro-1277698/artikel",
+   "title": "Bundesliga spendet vier Millionen Euro",
+   "link": "https://www.kicker.de/bundesliga-spendet-vier-millionen-euro-1277698/artikel",
+   "source": "kicker",
+   "published": "2026-12-04T10:03:14Z",
+   "teaser": "Die 36 Klubs aus Bundesliga und 2. Bundesliga haben ihr gemeinsames Eintreten für eine freie und offene Gesellschaft bekräftigt. Aus dem Förderfonds der Bundesliga Stiftung kommt zudem eine Spende in Millionen-Höhe.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/trio-um-eilts-in-den-bremer-aufsichtsrat-entsendet-1277687/artikel",
+   "title": "Trio um Eilts in den Bremer Aufsichtsrat entsendet",
+   "link": "https://www.kicker.de/trio-um-eilts-in-den-bremer-aufsichtsrat-entsendet-1277687/artikel",
+   "source": "kicker",
+   "published": "2026-12-04T09:25:07Z",
+   "teaser": "Neben Präsident Philipp Mehrtens wurden Vizepräsidentin Claudia Lasch und auch Werders Ehrenspielführer Dieter Eilts in den Bremer Aufsichtsrat entsendet. Das gab der SVW am Freitagmorgen bekannt.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Sergio Ramos ein Thema in Bergamo? - Bayern spricht mit Güther",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-04T07:24:02Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/vier-minuten-die-in-die-bundesliga-geschichte-eingingen-1276959/video",
+   "title": "Vier Minuten, die in die Bundesliga-Geschichte eingingen",
+   "link": "https://www.kicker.de/vier-minuten-die-in-die-bundesliga-geschichte-eingingen-1276959/video",
+   "source": "kicker",
+   "published": "2026-12-04T05:17:48Z",
+   "teaser": "Im Mai 2001 gehen vier Minuten Bundesliga in die Geschichtsbücher ein. Im vierten Türchen unseres Video-Adventskalenders zeigen wir das wohl legendärste Saisonfinale der Bundesliga.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-sc-paderborn-heute-live-im-tv-und-stream-1276991/artikel",
+   "title": "Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-sc-paderborn-heute-live-im-tv-und-stream-1276991/artikel",
+   "source": "kicker",
+   "published": "2026-12-04T05:00:00Z",
+   "teaser": "Nach dem geglückten Viertelfinaleinzug im DFB-Pokal steht für die Bayern das Heimspiel gegen den SC Paderborn an. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    40,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/faehrmann-ueber-revierderby-kann-die-ganze-schalker-saison-retten-1277617/video",
+   "title": "Fährmann über Revierderby: \"Kann die ganze Schalker Saison retten\"",
+   "link": "https://www.kicker.de/faehrmann-ueber-revierderby-kann-die-ganze-schalker-saison-retten-1277617/video",
+   "source": "kicker",
+   "published": "2026-12-03T21:08:26Z",
+   "teaser": "Ralf Fährmann freut sich auf das Revierderby zwischen Schalke 04 und Borussia Dortmund. Für den Ex-Keeper kann das Spiel die ganze Saison der Königsblauen retten.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/weiser-kann-einer-der-besten-spieler-in-der-bundesliga-sein-1277557/artikel",
+   "title": "\"Weiser kann einer der besten Spieler in der Bundesliga sein\"",
+   "link": "https://www.kicker.de/weiser-kann-einer-der-besten-spieler-in-der-bundesliga-sein-1277557/artikel",
+   "source": "kicker",
+   "published": "2026-12-03T20:30:20Z",
+   "teaser": "Mitchell Weiser kommt in Frankfurt wieder für einen Werder-Einsatz von Beginn an infrage - genauso wie Rückkehrer Marco Grüll. Oder starten sogar beide zusammen? Und müsste dann ein Doppeltorschütze auf die Bank?",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/fc-bayern-will-union-juwel-guether-verpflichten-1277605/artikel",
    "title": "FC Bayern will Union-Juwel Güther verpflichten",
@@ -2349,16 +2432,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Brahim Diaz verlängert bei Real - ManUnited zieht Option bei Bruno Fernandes",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-11-27T11:59:21Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
-  },
-  {
    "id": "https://www.kicker.de/burger-fehlt-wohl-laenger-ilzer-bricht-die-naechste-saeule-weg-1275560/artikel",
    "title": "Burger fehlt wohl länger: Ilzer bricht die nächste Säule weg",
    "link": "https://www.kicker.de/burger-fehlt-wohl-laenger-ilzer-bricht-die-naechste-saeule-weg-1275560/artikel",
@@ -2426,80 +2499,6 @@
    "teaser": "Beim FC Bayern überschlagen sich gerade die Themen. Trainer Vincent Kompany hat eine klare Meinung dazu.",
    "clubs": [
     40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bayern-auch-in-hamburg-ohne-olise-1275514/artikel",
-   "title": "Bayern auch in Hamburg ohne Olise",
-   "link": "https://www.kicker.de/bayern-auch-in-hamburg-ohne-olise-1275514/artikel",
-   "source": "kicker",
-   "published": "2026-11-27T09:15:13Z",
-   "teaser": "In Hamburg muss der FC Bayern erneut auf Michael Olise verzichten. Da auch bei Jamal Musiala die alte Muskelverletzung wieder aufbrach, rückt nun alleinig Luis Diaz als Offensiv-Hoffnung in den Fokus.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kahn-und-matthaeus-loben-kimmich-sollte-die-bosse-wachruetteln-1275546/artikel",
-   "title": "Kahn und Matthäus loben Kimmich: \"Sollte die Bosse wachrütteln\"",
-   "link": "https://www.kicker.de/kahn-und-matthaeus-loben-kimmich-sollte-die-bosse-wachruetteln-1275546/artikel",
-   "source": "kicker",
-   "published": "2026-11-27T09:13:34Z",
-   "teaser": "Joshua Kimmich sprach am Mittwoch Klartext und stellte sich hinter Mitspieler Jamal Musiala, zudem kritisierte er die Bayern-Bosse. Lob gab es für das Interview nun unter anderem von Oliver Kahn und Lothar Matthäus.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-diskriminierungsvorfaellen-haertel-zurueck-bei-union-1275548/artikel",
-   "title": "Nach Diskriminierungsvorfällen: Härtel zurück bei Union",
-   "link": "https://www.kicker.de/nach-diskriminierungsvorfaellen-haertel-zurueck-bei-union-1275548/artikel",
-   "source": "kicker",
-   "published": "2026-11-27T09:11:14Z",
-   "teaser": "In einem anonymen Schreiben wurde Union-Nachwuchstrainer Jens Härtel Diskriminierung vorgeworfen, der 57-Jährige war daraufhin bei Union zurückgetreten. Die Köpenicker geben ihm nun eine zweite Chance, wenn auch zunächst in anderer …",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wintertransfers-bei-bayern-ich-teile-die-meinung-der-verantwortlichen-nicht-1275551/video",
-   "title": "Wintertransfers bei Bayern? \"Ich teile die Meinung der Verantwortlichen nicht\"",
-   "link": "https://www.kicker.de/wintertransfers-bei-bayern-ich-teile-die-meinung-der-verantwortlichen-nicht-1275551/video",
-   "source": "kicker",
-   "published": "2026-11-27T09:04:58Z",
-   "teaser": "Die erste Niederlage der Saison in Lille, Verletzungen, ein dünner Kader. Der FC Bayern schlittert in den Winter und es stellt sich die Frage: Müssen die Verantwortlichen auf dem Transfermarkt nachlegen?",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rb/rb-werder-in-der-analyse-warum-stehen-die-bremer-so-gut-da-100.html",
-   "title": "Werder Bremen: Aus Fragezeichen formt Thioune Ausrufezeichen",
-   "link": "https://www.sportschau.de/regional/rb/rb-werder-in-der-analyse-warum-stehen-die-bremer-so-gut-da-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-27T07:56:00Z",
-   "teaser": "Die Bremer galten zu Saisonbeginn als Abstiegskandidat, mischen aktuell aber die Bundesliga auf. Nach Startschwierigkeiten drückt Coach Daniel Thioune Werder seinen Stempel auf.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-vor-erstem-endspiel-beim-sc-paderborn-100.html",
-   "title": "Schalke 04 vor erstem Endspiel beim SC Paderborn",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-vor-erstem-endspiel-beim-sc-paderborn-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-27T07:52:00Z",
-   "teaser": "Schalke muss bei Mitaufsteiger Paderborn antreten. Der Druck auf die Königsblauen ist groß, mal wieder einen Sieg einzufahren.",
-   "clubs": [
-    9,
-    31
    ],
    "transfer": false
   }
