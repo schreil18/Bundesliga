@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:32:57Z",
+ "updated": "2026-12-05T18:55:43Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,98 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/schiedsrichter-schroeder-ueber-vuskovic-szene-haette-strafstoss-geben-muessen-1278172/artikel",
+   "title": "Schiedsrichter Schröder über Vuskovic-Szene: \"Hätte Strafstoß geben müssen\"",
+   "link": "https://www.kicker.de/schiedsrichter-schroeder-ueber-vuskovic-szene-haette-strafstoss-geben-muessen-1278172/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T18:36:22Z",
+   "teaser": "Bei der ärgerlichen Niederlage gegen den Hamburger SV hat Union Berlin zwei Elfmeter gegen sich bekommen - und auch einen eigenen kriegen müssen, der allerdings nicht gepfiffen wurde.",
+   "clubs": [
+    80,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
+   "title": "Jetzt live - Frankfurt tut sich schwer gegen kompakte Bremer",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-05T18:31:19Z",
+   "teaser": "Unter der Woche kegelte Eintracht Frankfurt Borussia Dortmund eindrucksvoll aus dem DFB-Pokal - gegen Werder Bremen haben sie bislang mehr Probleme. Die zweite Hälfte läuft.",
+   "clubs": [
+    7,
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/leipzigs-heimserie-reisst-gegen-mainz-generalprobe-geht-in-die-hose-1278177/video",
+   "title": "Leipzigs Heimserie reißt gegen Mainz: \"Generalprobe geht in die Hose\"",
+   "link": "https://www.kicker.de/leipzigs-heimserie-reisst-gegen-mainz-generalprobe-geht-in-die-hose-1278177/video",
+   "source": "kicker",
+   "published": "2026-12-05T18:20:36Z",
+   "teaser": "Leipzigs Serie in der Bundesliga ist im Heimspiel gegen Mainz gerissen. Auch der schöne Treffer von Rocco Reitz konnte daran nichts ändern.",
+   "clubs": [
+    1635,
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schroeder-sauer-ich-kann-es-einfach-nicht-akzeptieren-1278142/artikel",
+   "title": "Schröder sauer: \"Ich kann es einfach nicht akzeptieren\"",
+   "link": "https://www.kicker.de/schroeder-sauer-ich-kann-es-einfach-nicht-akzeptieren-1278142/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T18:08:57Z",
+   "teaser": "Gladbach hat am Samstag in Leverkusen nach Führung mit 1:3 verloren. Sportdirektor Rouven Schröder war anschließend komplett bedient. Der Grund: eine Schiedsrichterentscheidung vor dem Ausgleichstor.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kessler-staerkt-wagner-den-ruecken-es-kann-nicht-sein-1278146/artikel",
+   "title": "Kessler stärkt Wagner den Rücken: \"Es kann nicht sein ...\"",
+   "link": "https://www.kicker.de/kessler-staerkt-wagner-den-ruecken-es-kann-nicht-sein-1278146/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T17:55:08Z",
+   "teaser": "Nach dem Pokal-Aus in Kiel wollte der 1. FC Köln an diesem Samstag in Augsburg eine Reaktion zeigen, verlor aber 0:2. Das veranlasste einige Fans zum wiederholten Male zu \"Wagner-raus\"-Rufen. Forderungen, die Geschäftsführer Thomas Kessler …",
+   "clubs": [
+    95,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
+   "title": "Bundesliga: Hamburg crasht Thorup-Debüt bei Union Berlin",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T17:40:04Z",
+   "teaser": "Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
+   "clubs": [
+    80,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
+   "title": "Bundesliga: Kölner Patzer verhelfen Augsburg zum Sieg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T17:29:57Z",
+   "teaser": "Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
+   "clubs": [
+    95,
+    65
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
    "title": "Live hören: Eintracht Frankfurt gegen Werder Bremen - Bundesliga",
    "link": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
@@ -25,6 +117,121 @@
    "clubs": [
     91,
     134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
+   "title": "Schick trifft drei Mal ins Gladbacher Herz",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T17:11:54Z",
+   "teaser": "Borussia Mönchengladbach verpasst in Leverkusen greifbare Punkte. Gastgeber Bayer wachte extrem spät auf - dank der Einwechslung von Patrick Schick.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/eine-gewisse-aura-schick-ueberzeugt-als-joker-und-liebt-den-dezember-1278115/artikel",
+   "title": "\"Eine gewisse Aura\": Schick überzeugt als Joker und liebt den Dezember",
+   "link": "https://www.kicker.de/eine-gewisse-aura-schick-ueberzeugt-als-joker-und-liebt-den-dezember-1278115/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T17:10:57Z",
+   "teaser": "Dass Bayer Leverkusen am Samstag mit drei Punkten gegen Gladbach aus dem Spiel ging, lag an einem Mann: Patrik Schick. Der Stürmer erzielte von der Bank kommend drei Tore und stellte seine besondere Beziehung zum Monat Dezember einmal mehr …",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/2-1-in-der-92-minute-capaldo-schiesst-hsv-nach-kaltstart-zum-sieg-1278121/video",
+   "title": "2:1 in der 92. Minute: Capaldo schießt HSV nach \"Kaltstart\" zum Sieg",
+   "link": "https://www.kicker.de/2-1-in-der-92-minute-capaldo-schiesst-hsv-nach-kaltstart-zum-sieg-1278121/video",
+   "source": "kicker",
+   "published": "2026-12-05T16:48:18Z",
+   "teaser": "Erneut war es ein später Treffer, der dem HSV den Sieg bescherte. Diesmal war es ausgerechnet Nicolas Capaldo, der unter der Woche in Argentinien geweilt hatte.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ein-klub-seit-16-jahren-sieglos-die-aktuellen-angstgegner-der-bundesligisten-1277712/slideshow",
+   "title": "Ein Klub seit 16 Jahren sieglos: Die aktuellen Angstgegner der Bundesligisten",
+   "link": "https://www.kicker.de/ein-klub-seit-16-jahren-sieglos-die-aktuellen-angstgegner-der-bundesligisten-1277712/slideshow",
+   "source": "kicker",
+   "published": "2026-12-05T16:36:13Z",
+   "teaser": "Borussia Mönchengladbach wartet seit 14 Spielen gegen Bayer Leverkusen auf einen Sieg. Andere aktuelle Bundesligisten haben noch längere Miseren - ein Überblick.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/live-eintracht-drueckt-werder-zieht-sich-in-eine-art-sechserkette-zurueck-1277094/artikel",
+   "title": "LIVE! Eintracht drückt - Werder zieht sich in eine Art Sechserkette zurück",
+   "link": "https://www.kicker.de/live-eintracht-drueckt-werder-zieht-sich-in-eine-art-sechserkette-zurueck-1277094/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T16:33:26Z",
+   "teaser": "Drei Punkte trennen Eintracht Frankfurt und Werder Bremen vor dem direkten Duell im Bundesliga-Topspiel am frühen Samstagabend. Während die SGE die Lücke schließen möchte, könnten die Bremer sich absetzen.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
+   "title": "Mainz stoppt Leipzigs Ballermänner",
+   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T16:29:25Z",
+   "teaser": "Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
+   "clubs": [
+    1635,
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
+   "title": "Hoffenheim punktet beim Top-Team aus Freiburg",
+   "link": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T16:26:14Z",
+   "teaser": "Im Baden-Württemberg-Duell zwischen dem SC Freiburg und der TSG Hoffenheim gibt es Highlights am Fließband - einen Sieger gibt es aber nicht.",
+   "clubs": [
+    112,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/unglaubliche-atmosphaere-schalke-fans-stimmen-das-team-ein-1278104/video",
+   "title": "Unglaubliche Atmosphäre: Schalke-Fans stimmen das Team ein",
+   "link": "https://www.kicker.de/unglaubliche-atmosphaere-schalke-fans-stimmen-das-team-ein-1278104/video",
+   "source": "kicker",
+   "published": "2026-12-05T16:04:38Z",
+   "teaser": "Das Abschlusstraining der Schalker vor dem Derby gegen Dortmund besuchten tausende königsblaue Anhänger. Sie machten dem Team die Bedeutung des Spiels nochmals klar.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zehenverletzung-2026-wohl-kein-einsatz-mehr-fuer-scherhant-1278086/artikel",
+   "title": "Zehenverletzung: 2026 wohl kein Einsatz mehr für Scherhant",
+   "link": "https://www.kicker.de/zehenverletzung-2026-wohl-kein-einsatz-mehr-fuer-scherhant-1278086/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T15:34:29Z",
+   "teaser": "Derry Scherhant ist einer der Senkrechtstarter der Saison. Nun bremst den Nationalspieler aber eine Zehenverletzung aus. Freiburg-Coach Julian Schuster erwartet ihn dieses Jahr nicht mehr zurück.",
+   "clubs": [
+    112
    ],
    "transfer": false
   },
@@ -295,19 +502,6 @@
     80,
     65,
     100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
-   "title": "Ab 18.30 Uhr live - Frankfurt empfängt Werder",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
-   "source": "Sportschau",
-   "published": "2026-12-04T23:12:05Z",
-   "teaser": "Im Bundesliga-Topspiel treffen Frankfurt und Bremen aufeinander.",
-   "clubs": [
-    91,
-    134
    ],
    "transfer": false
   },
@@ -2310,191 +2504,6 @@
    "teaser": "Vor rund einem Jahr gab Luka Vuskovic seinen Bundesliga-Einstand gegen die Bayern (0:5), am Samstag bestritt auch dessen Bruder Mario seine erste Partie im Oberhaus gegen die Münchner - und feierte beim 0:0 zugleich ein eindrucksvolles …",
    "clubs": [
     40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/es-sind-verpasste-chancen-hoeness-zwischenbilanz-faellt-geteilt-aus-1276065/video",
-   "title": "\"Es sind verpasste Chancen\": Hoeneß' Zwischenbilanz fällt geteilt aus",
-   "link": "https://www.kicker.de/es-sind-verpasste-chancen-hoeness-zwischenbilanz-faellt-geteilt-aus-1276065/video",
-   "source": "kicker",
-   "published": "2026-11-29T08:48:14Z",
-   "teaser": "Nach dem Remis gegen Eintracht Frankfurt ist VfB-Trainer Sebastian Hoeneß bedingt mit der bisherigen Bilanz seiner Mannschaft zufrieden. Einerseits hänge man den Erwartungen leicht hinterher, andererseits sieht er noch genug Chancen, die …",
-   "clubs": [
-    16,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
-   "title": "1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli",
-   "link": "https://www.sportschau.de/regional/rbb/rbb-1-fc-union-berlin-trennt-sich-von-trainer-mauro-lustrinelli-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T08:45:47Z",
-   "teaser": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligst trennt sich mit sofortiger Wirkung von seinem Cheftrainer. Einen Nachfolger will der Verein zeitnah präsentieren. Geschäftsführer Heldt …",
-   "clubs": [
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/erfolgreich-umgeschult-schusters-anteil-an-iries-aufschwung-1275826/artikel",
-   "title": "Erfolgreich umgeschult: Schusters Anteil an Iriés Aufschwung",
-   "link": "https://www.kicker.de/erfolgreich-umgeschult-schusters-anteil-an-iries-aufschwung-1275826/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T08:39:49Z",
-   "teaser": "Beim SC Freiburg wird immer wieder die Breite des Kaders betont, jede Position ist nahezu gleichwertig doppelt besetzt. Das gilt auch auf rechts außen: Cyriaque Irié macht Niklas Beste immer mehr Konkurrenz.",
-   "clubs": [
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rbb/rbb-ueberforderung-in-mainz-union-berlins-gescheiterte-revolution-100.html",
-   "title": "Überforderung in Mainz: Union Berlins gescheiterte Revolution",
-   "link": "https://www.sportschau.de/regional/rbb/rbb-ueberforderung-in-mainz-union-berlins-gescheiterte-revolution-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T08:13:09Z",
-   "teaser": "Die Fußball-Revolution ließ auf sich warten. Union steckt nach dem 1:2 in Mainz noch tiefer im Abstiegskampf. Mit der Entlassung von Trainer Mauro Lustrinelli ist klar: Sein Fußball hat die Mannschaft überfordert.",
-   "clubs": [
-    81,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-mit-remis-in-stuttgart-entwicklungsschritt-mit-schoenheitsfehlern-100.html",
-   "title": "Eintracht Frankfurts Entwicklungsschritt mit Schönheitsfehlern",
-   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-mit-remis-in-stuttgart-entwicklungsschritt-mit-schoenheitsfehlern-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T08:07:48Z",
-   "teaser": "Eintracht Frankfurt bestätigt auch beim VfB Stuttgart den Aufwärtstrend und nähert sich weiter dem gewünschten Adi-Hütter-Fußball an. Das Remis macht Mut, es gibt aber auch Haare in der Suppe.",
-   "clubs": [
-    16,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/spieler-mit-dem-training-nicht-einverstanden-warum-lustrinelli-gehen-muss-1276068/artikel",
-   "title": "\"Spieler mit dem Training nicht einverstanden\": Warum Lustrinelli gehen muss",
-   "link": "https://www.kicker.de/spieler-mit-dem-training-nicht-einverstanden-warum-lustrinelli-gehen-muss-1276068/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T06:05:08Z",
-   "teaser": "Die neue Folge kicker Daily!",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-bvb-gegen-bayer-04-leverkusen-heute-live-im-tv-stream-1274868/artikel",
-   "title": "Wer überträgt BVB gegen Bayer 04 Leverkusen heute live im TV & Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-bvb-gegen-bayer-04-leverkusen-heute-live-im-tv-stream-1274868/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T05:00:00Z",
-   "teaser": "Topspiel zum Abschluss des 11. Spieltags in der Bundesliga: Der BVB empfängt am späten Sonntagabend Bayer 04 Leverkusen. Wo ihr die Partie heute live im TV und Stream sehen könnt, erfahrt ihr hier.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-in-voller-laenge,sportschau-am-samstag-re-live-2811-100.html",
-   "title": "Die Sportschau am Samstag in voller Länge",
-   "link": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-in-voller-laenge,sportschau-am-samstag-re-live-2811-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-28T23:00:00Z",
-   "teaser": "Sehen Sie hier die Sportschau am Samstag mit den Highlights der Bundesliga, der 2. Bundesliga und einem Update zum Fall Musiala.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-dem-spiel-noch-optimstisch-lustrinellis-letzte-worte-als-union-trainer-1276060/video",
-   "title": "Nach dem Spiel noch optimstisch: Lustrinellis letzte Worte als Union-Trainer",
-   "link": "https://www.kicker.de/nach-dem-spiel-noch-optimstisch-lustrinellis-letzte-worte-als-union-trainer-1276060/video",
-   "source": "kicker",
-   "published": "2026-11-28T22:57:28Z",
-   "teaser": "Nach dem verpatzten Kellerduell gegen Mainz ist für Mauro Lustrinelli Schluss bei Union Berlin. Im Anschluss an die Partie war der Trainer zunächst noch zuversichtlich, das Ruder bei den Eisernen zu wenden.",
-   "clubs": [
-    81,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
-   "title": "Union trennt sich von Trainer Lustrinelli, Heldt muss zum Saisonende gehen",
-   "link": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-28T22:16:23Z",
-   "teaser": "Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligst trennt sich mit sofortiger Wirkung von seinem Cheftrainer. Einen Nachfolger will der Verein zeitnah präsentieren. Geschäftsführer Heldt …",
-   "clubs": [
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/wagner-lobt-buelter-hoffe-dass-das-knotenloeser-sind-1276043/video",
-   "title": "Wagner lobt Bülter: \"Hoffe, dass das Knotenlöser sind\"",
-   "link": "https://www.kicker.de/wagner-lobt-buelter-hoffe-dass-das-knotenloeser-sind-1276043/video",
-   "source": "kicker",
-   "published": "2026-11-28T21:43:18Z",
-   "teaser": "Köln-Coach René Wagner spricht nach dem Kantersieg gegen Elversberg über den Dreierpack von Marius Bülter und lobt den Angreifer für seine harte Arbeit.",
-   "clubs": [
-    65,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/union-trennt-sich-von-lustrinelli-hoffmann-wird-sportdirektor-heldt-geht-im-sommer-1274599/artikel",
-   "title": "Union trennt sich von Lustrinelli - Hoffmann wird Sportdirektor, Heldt geht im Sommer",
-   "link": "https://www.kicker.de/union-trennt-sich-von-lustrinelli-hoffmann-wird-sportdirektor-heldt-geht-im-sommer-1274599/artikel",
-   "source": "kicker",
-   "published": "2026-11-28T21:42:13Z",
-   "teaser": "Mauro Lustrinelli ist nicht mehr Trainer von Union Berlin. Die Köpenicker reagieren damit auf die sportliche Misere nach nur einem Sieg aus elf Spielen. Auch für Horst Heldt geht es im Sommer nicht weiter.",
-   "clubs": [
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/stiller-und-demirovic-wissen-dem-vfb-fehlt-das-gewisse-etwas-1276005/artikel",
-   "title": "Stiller und Demirovic wissen: Dem VfB \"fehlt das gewisse Etwas\"",
-   "link": "https://www.kicker.de/stiller-und-demirovic-wissen-dem-vfb-fehlt-das-gewisse-etwas-1276005/artikel",
-   "source": "kicker",
-   "published": "2026-11-28T20:37:00Z",
-   "teaser": "Der VfB Stuttgart kommt nicht vom Fleck. Die ersehnten Erfolgserlebnisse bleiben aus. Auch dieses Mal beim 2:2 gegen Eintracht Frankfurt, als zwei Führungen verspielt wurden. Das ärgerte auch die Beteiligten.",
-   "clubs": [
-    16,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kettemann-ueber-marino-keine-ahnung-wie-es-ihm-gerade-gehen-muss-1276017/video",
-   "title": "Kettemann über Marino: \"Keine Ahnung, wie es ihm gerade gehen muss\"",
-   "link": "https://www.kicker.de/kettemann-ueber-marino-keine-ahnung-wie-es-ihm-gerade-gehen-muss-1276017/video",
-   "source": "kicker",
-   "published": "2026-11-28T20:25:32Z",
-   "teaser": "Paderborns Trainer Ralf Kettemann rühmt seinen Stürmer Stefano Marino nach dessen Hattrick im historischen Sieg gegen Schalke in höchsten Tönen. Auch Altstar Sven Michel bekommt vom Trainer warme Worte.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-die-mannschaft-zerstoert-im-eiltempo-das-was-wir-uns-erarbeitet-haben-1276004/video",
-   "title": "Muslic: \"Die Mannschaft zerstört im Eiltempo das, was wir uns erarbeitet haben\"",
-   "link": "https://www.kicker.de/muslic-die-mannschaft-zerstoert-im-eiltempo-das-was-wir-uns-erarbeitet-haben-1276004/video",
-   "source": "kicker",
-   "published": "2026-11-28T19:46:07Z",
-   "teaser": "Nach der Klatsche gegen Paderborn findet Schalke-Trainer Miron Muslic deutliche Worte. Er schäme sich für die Leistung seiner Mannschaft und kritisiert seine Führungsspieler hart.",
-   "clubs": [
-    9,
-    31
    ],
    "transfer": false
   }
