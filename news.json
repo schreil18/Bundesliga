@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:02:00Z",
+ "updated": "2026-12-05T10:32:57Z",
  "sources": [
   {
    "name": "kicker",
@@ -101,6 +101,109 @@
    "published": "2026-12-05T14:10:00Z",
    "teaser": "Bundesliga live - alle Spiele am 05.12.2026 um 15:30 Uhr in der Konferenz.",
    "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/chancenlos-im-derby-fuenf-fakten-die-schalke-mut-machen-1277454/artikel",
+   "title": "Chancenlos im Derby? Fünf Fakten, die Schalke Mut machen",
+   "link": "https://www.kicker.de/chancenlos-im-derby-fuenf-fakten-die-schalke-mut-machen-1277454/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T09:26:52Z",
+   "teaser": "Für Dortmund wie auch für Schalke ist das Revierderby die beste Gelegenheit zur Wiedergutmachung. Bei den Knappen stellt sich allerdings die Frage, woher sie nach der Schmach in Paderborn überhaupt Zuversicht schöpfen sollen.",
+   "clubs": [
+    7,
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ein-skorpion-kick-fuer-die-ewigkeit-als-lazaro-leverkusen-zum-staunen-brachte-1190899/video",
+   "title": "Ein Skorpion-Kick für die Ewigkeit: Als Lazaro Leverkusen zum Staunen brachte",
+   "link": "https://www.kicker.de/ein-skorpion-kick-fuer-die-ewigkeit-als-lazaro-leverkusen-zum-staunen-brachte-1190899/video",
+   "source": "kicker",
+   "published": "2026-12-05T09:17:07Z",
+   "teaser": "Mit einem Skorpion-Kick erzielt Ex-Gladbacher Valentino Lazaro das Tor des Jahres 2020. Ohne Fans im Stadion - und am Ende auch ohne Auswirkungen auf das Ergebnis. Den Treffer zum 3:4-Endstand in Leverkusen wird der Österreicher dennoch …",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/clever-oder-unfair-als-hitz-den-elfmeterpunkt-bearbeitete-1196325/video",
+   "title": "Clever oder unfair? Als Hitz den Elfmeterpunkt bearbeitete",
+   "link": "https://www.kicker.de/clever-oder-unfair-als-hitz-den-elfmeterpunkt-bearbeitete-1196325/video",
+   "source": "kicker",
+   "published": "2026-12-05T08:32:48Z",
+   "teaser": "Im Duell des FC Augsburg mit dem 1. FC Köln 2015 wird Marwin Hitz zum Matchwinner. Er hält einige Male überragend. Was aber im Gedächtnis bleibt ist eine andere Szene.",
+   "clubs": [
+    95,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/stuttgarts-ende-einer-endlos-langen-woche-1277874/artikel",
+   "title": "Stuttgarts Ende einer \"endlos langen Woche\"",
+   "link": "https://www.kicker.de/stuttgarts-ende-einer-endlos-langen-woche-1277874/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T08:28:01Z",
+   "teaser": "Der VfB Stuttgart ist national seit sechs Spielen ungeschlagen. Die Serie soll in Elversberg ausgebaut werden, um den Anschluss an die internationalen Plätze nicht weiter abreißen zu lassen. Der SVE zollte VfB-Coach Sebastian Hoeneß aber …",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/asamoah-der-hass-war-voll-gegen-mich-ich-hab-s-geliebt-1277554/video",
+   "title": "Asamoah: \"Der Hass war voll gegen mich, ich hab's geliebt\"",
+   "link": "https://www.kicker.de/asamoah-der-hass-war-voll-gegen-mich-ich-hab-s-geliebt-1277554/video",
+   "source": "kicker",
+   "published": "2026-12-05T07:56:58Z",
+   "teaser": "Gerald Asamoah spricht über das blamable 1:8 der Schalker gegen den BVB und blickt aufs anstehende Derby. Dabei erinnert er sich auch an seine liebsten Derby-Momente mit Schalke.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/war-nicht-schwer-als-lehmann-im-derby-gegen-den-bvb-traf-1255618/video",
+   "title": "\"War nicht schwer\": Als Lehmann im Derby gegen den BVB traf",
+   "link": "https://www.kicker.de/war-nicht-schwer-als-lehmann-im-derby-gegen-den-bvb-traf-1255618/video",
+   "source": "kicker",
+   "published": "2026-12-05T07:42:51Z",
+   "teaser": "Das Revierderby ist ein Spiel, in dem es sich lohnt, auch mal in anderer Rolle zu glänzen. Bestes Beispiel: Jens Lehmann in der Saison 1997/98, der kurzerhand zum Torjäger wurde. Der Treffer im Video - und Lehmanns Interview danach.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/5-0-zum-fuenften-titel-schalkes-historischer-pokalsieg-1277232/video",
+   "title": "5:0 zum fünften Titel: Schalkes historischer Pokalsieg",
+   "link": "https://www.kicker.de/5-0-zum-fuenften-titel-schalkes-historischer-pokalsieg-1277232/video",
+   "source": "kicker",
+   "published": "2026-12-05T06:48:20Z",
+   "teaser": "2011 ereignete sich eines der einseitigsten DFB-Pokal-Finals der Geschichte. Schalke ließ Underdog Duisburg nicht den Hauch einer Chance und sicherte sich den fünften Pokalsieg der Vereinsgeschichte.",
+   "clubs": [
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-eintracht-frankfurt-gegen-werder-bremen-heute-live-im-tv-und-stream-1277802/artikel",
+   "title": "Wer überträgt Eintracht Frankfurt gegen Werder Bremen heute live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-eintracht-frankfurt-gegen-werder-bremen-heute-live-im-tv-und-stream-1277802/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T05:00:00Z",
+   "teaser": "Im Bundesliga-Topspiel des 12. Spieltags treffen Eintracht Frankfurt und Werder Bremen aufeinander. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    91,
+    134
+   ],
    "transfer": false
   },
   {
@@ -265,7 +368,7 @@
    "link": "https://www.sportschau.de/fussball/bundesliga/als-gladbach-leverkusen-ein-halbes-dutzend-einschenkte,historie-leverkusen-gladbach-100.html",
    "source": "Sportschau",
    "published": "2026-12-04T21:39:20Z",
-   "teaser": "Seit 2010 hat Leverkusen in der Bundesliga nicht mehr 6 oder mehr Gegentore bekommen. Die Mannschaft der das damals gelang? Borussia Mönchengladbach, mit einem 18-Jährigen Patrick Herrmann, dem bei seinem Startelf-Debüt ein Doppekpack …",
+   "teaser": "Seit 2010 hat Leverkusen in der Bundesliga nicht mehr sechs oder mehr Gegentore bekommen. Die Mannschaft der das damals gelang? Borussia Mönchengladbach, mit einem 18-jährigen Patrick Herrmann, dem bei seinem Startelf-Debüt ein Doppelpack …",
    "clubs": [
     6,
     87
@@ -2392,110 +2495,6 @@
    "clubs": [
     9,
     31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-mit-knallharten-worten-es-ist-eine-schande-1276004/video",
-   "title": "Muslic mit knallharten Worten: \"Es ist eine Schande\"",
-   "link": "https://www.kicker.de/muslic-mit-knallharten-worten-es-ist-eine-schande-1276004/video",
-   "source": "kicker",
-   "published": "2026-11-28T19:46:07Z",
-   "teaser": "Nach der Klatsche gegen Paderborn findet Schalke-Trainer Miron Muslic deutliche Worte. Er schäme sich für die Leistung seiner Mannschaft und kritisiert seine Führungsspieler hart.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/unglaublich-bemerkenswert-vuskovics-anteile-am-0-0-in-hamburg-1275995/video",
-   "title": "\"Unglaublich bemerkenswert\": Vuskovics Anteile am 0:0 in Hamburg",
-   "link": "https://www.kicker.de/unglaublich-bemerkenswert-vuskovics-anteile-am-0-0-in-hamburg-1275995/video",
-   "source": "kicker",
-   "published": "2026-11-28T19:25:05Z",
-   "teaser": "Nach dem 0:0 des HSV gegen Bayern waren vor allem zwei Namen Gesprächsthema: Auf Seiten der Münchner Joshua Kimmich nach dessen Roter Karte, bei den Hamburger Mario Vuskovic nach dessen Comeback. Aus Hamburg berichten die beiden …",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/mindestens-bis-weihnachten-koelner-torfestival-beschert-wagner-ruhe-1275993/video",
-   "title": "\"Mindestens bis Weihnachten\": Kölner Torfestival beschert Wagner Ruhe",
-   "link": "https://www.kicker.de/mindestens-bis-weihnachten-koelner-torfestival-beschert-wagner-ruhe-1275993/video",
-   "source": "kicker",
-   "published": "2026-11-28T19:08:08Z",
-   "teaser": "Der zuletzt häufiger in der Kritik stehende René Wagner wird nach dem Kölner Torfestival gegen Elversberg wohl erst einmal ganz in Ruhe weiterarbeiten können, \"mindestens bis Weihnachten\", prognostiziert kicker-Reporter Jim Decker.",
-   "clubs": [
-    65,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nicht-bundesligatauglich-muslic-nimmt-die-spieler-in-die-pflicht-und-macht-eine-ausnahme-1275959/artikel",
-   "title": "\"Nicht bundesligatauglich\": Muslic nimmt die Spieler in die Pflicht und macht eine Ausnahme",
-   "link": "https://www.kicker.de/nicht-bundesligatauglich-muslic-nimmt-die-spieler-in-die-pflicht-und-macht-eine-ausnahme-1275959/artikel",
-   "source": "kicker",
-   "published": "2026-11-28T18:49:06Z",
-   "teaser": "Schalke 04 ist mit 1:8 beim SC Paderborn unter die Räder gekommen. Eine historische Niederlage, die Trainer Miron Muslic zu deutlichen Worten bewegte. Er nahm die Verantwortung auf sich, kritisierte aber auch seine Spieler deutlich.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/polzin-lobt-vuskovic-so-aufgetreten-wie-ich-es-von-ihm-erwartet-habe-1275980/video",
-   "title": "Polzin lobt Vuskovic: \"So aufgetreten, wie ich es von ihm erwartet habe\"",
-   "link": "https://www.kicker.de/polzin-lobt-vuskovic-so-aufgetreten-wie-ich-es-von-ihm-erwartet-habe-1275980/video",
-   "source": "kicker",
-   "published": "2026-11-28T18:34:07Z",
-   "teaser": "Nach dem 0:0 gegen FC Bayern stand beim HSV vor allem Mario Vuskovic mit seinem Comeback im Mittelpunkt. Trainer Merlin Polzin lobte dessen Leistung bei der Rückkehr.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-ist-ein-gesamt-kunstwerk-des-scheiterns-104.html",
-   "title": "Schalke 04 ist ein Gesamt-Kunstwerk des Scheiterns",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-ist-ein-gesamt-kunstwerk-des-scheiterns-104.html",
-   "source": "Sportschau",
-   "published": "2026-11-28T18:32:00Z",
-   "teaser": "Der FC Schalke blamiert sich beim Auftritt in Paderborn. Aber warum hat gar nichts funktioniert? Eine Analyse.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
-   "title": "Konflikte, sieglos, Kimmich-Rot: Familienkrise beim FC Bayern",
-   "link": "https://www.sportschau.de/regional/br/br-konflikte-sieglos-kimmich-rot-familienkrise-beim-fc-bayern-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-28T18:30:58Z",
-   "teaser": "Der Platzverweis von Joshua Kimmich beim Remis in Hamburg wirkt wie die logische Fortschreibung der aktuellen Situation beim FC Bayern. Die Münchner stecken nicht nur sportlich tief in der Krise. Obwohl vor einem Monat noch pure Harmonie …",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/erster-koelner-dreierpacker-seit-modeste-buelter-weiss-das-alles-einzuschaetzen-1275924/artikel",
-   "title": "Erster Kölner Dreierpacker seit Modeste: Bülter \"weiß das alles einzuschätzen\"",
-   "link": "https://www.kicker.de/erster-koelner-dreierpacker-seit-modeste-buelter-weiss-das-alles-einzuschaetzen-1275924/artikel",
-   "source": "kicker",
-   "published": "2026-11-28T18:23:05Z",
-   "teaser": "Der Knoten ist geplatzt - und wie! Mit seinem ersten Bundesliga-Dreierpack hat Marius Bülter sein Torkonto in der laufenden Saison eröffnet. In völlige Ekstase verfiel er nach der Topleistung gegen die SV Elversberg aber nicht.",
-   "clubs": [
-    65,
-    198
    ],
    "transfer": false
   }
