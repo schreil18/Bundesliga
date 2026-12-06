@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:54:58Z",
+ "updated": "2026-12-06T08:45:28Z",
  "sources": [
   {
    "name": "kicker",
@@ -42,6 +42,64 @@
    "transfer": false
   },
   {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
+   "title": "Zahlen, Fakten, Hundebiss - alles Wichtige zum Derby",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T08:39:13Z",
+   "teaser": "Das Revierderby ist zurück. Zum ersten Mal seit drei Jahren treffen Schalke 04 und der BVB aufeinander. Fragen und Antworten.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/heute-vor-21-jahren-der-peinlichste-kopfstoss-der-bundesliga-geschichte-1172160/video",
+   "title": "Heute vor 21 Jahren: Der peinlichste Kopfstoß der Bundesliga-Geschichte",
+   "link": "https://www.kicker.de/heute-vor-21-jahren-der-peinlichste-kopfstoss-der-bundesliga-geschichte-1172160/video",
+   "source": "kicker",
+   "published": "2026-12-06T07:34:27Z",
+   "teaser": "Es ist ein fataler Aussetzer, der sogar ein mehrmonatiges Berufsverbot nach sich zog. Das markante Datum sorgte auch dafür, dass dieser Vorfall zwischen Norbert Meier und Albert Streit Jahr für Jahr in Erinnerung gerufen wird und ein …",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/als-lehmann-im-revierderby-auf-amoroso-losging-und-vom-platz-flog-1169260/video",
+   "title": "Als Lehmann im Revierderby auf Amoroso losging und vom Platz flog",
+   "link": "https://www.kicker.de/als-lehmann-im-revierderby-auf-amoroso-losging-und-vom-platz-flog-1169260/video",
+   "source": "kicker",
+   "published": "2026-12-06T07:27:18Z",
+   "teaser": "Manchmal kochen Emotionen über, manchmal attackieren Fußballprofis ihre eigenen Mitspieler, manchmal fliegen sie dafür sogar vom Platz. Im Februar 2003 standen in diesem Zusammenhang Jens Lehmann und Teamkollege Marcio Amoroso im …",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/thorup-debuet-und-guether-geruechte-unions-lage-nach-der-bitteren-hsv-niederlage-1278305/artikel",
+   "title": "Thorup-Debüt und Güther-Gerüchte: Unions Lage nach der bitteren HSV-Niederlage",
+   "link": "https://www.kicker.de/thorup-debuet-und-guether-geruechte-unions-lage-nach-der-bitteren-hsv-niederlage-1278305/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T07:23:28Z",
+   "teaser": "Die neue Folge kicker Daily!",
+   "clubs": [
+    100
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-fc-schalke-04-gegen-den-bvb-heute-live-im-tv-und-stream-1277852/artikel",
+   "title": "Wer überträgt FC Schalke 04 gegen den BVB heute live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-fc-schalke-04-gegen-den-bvb-heute-live-im-tv-und-stream-1277852/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T05:00:00Z",
+   "teaser": "Am 12. Spieltag steht das Revierderby zwischen dem FC Schalke 04 und Borussia Dortmund an. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/huetter-von-koch-beeindruckt-was-er-geleistet-hat-ist-unfassbar-1278302/video",
    "title": "Hütter von Koch beeindruckt: \"Was er geleistet hat, ist unfassbar\"",
    "link": "https://www.kicker.de/huetter-von-koch-beeindruckt-was-er-geleistet-hat-ist-unfassbar-1278302/video",
@@ -54,15 +112,14 @@
    "transfer": false
   },
   {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
-   "title": "Zahlen, Fakten, Hundebiss - alles Wichtige zum Revierderby",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T22:39:56Z",
-   "teaser": "Das Revierderby ist zurück. Zum ersten Mal seit drei Jahren treffen Schalke 04 und der BVB aufeinander. Fragen und Antworten.",
+   "id": "https://www.kicker.de/die-nummer-6-des-fc-bayern-die-quer-in-der-luft-stand-1277840/video",
+   "title": "Die Nummer 6 des FC Bayern, die quer in der Luft stand",
+   "link": "https://www.kicker.de/die-nummer-6-des-fc-bayern-die-quer-in-der-luft-stand-1277840/video",
+   "source": "kicker",
+   "published": "2026-12-05T23:01:00Z",
+   "teaser": "Eine Nummer 6 ist oft für ihre Arbeit gegen den Ball bekannt. Der FC Bayern München hatte mal eine, die für das genaue Gegenteil stand. Im sechsten Türchen unseres Video-Adventskalenders zeigen wir ein Beispiel.",
    "clubs": [
-    7,
-    9
+    40
    ],
    "transfer": false
   },
@@ -110,7 +167,7 @@
    "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
    "source": "Sportschau",
    "published": "2026-12-05T22:32:37Z",
-   "teaser": "Zum Abschluss des zwölften Spieltags der Bundesliga ist der VfB Stuttgart in Elversberg zu Gast.",
+   "teaser": "Zum Abschluss des 12. Spieltags der Bundesliga ist der VfB Stuttgart in Elversberg zu Gast.",
    "clubs": [
     16,
     198
@@ -123,8 +180,9 @@
    "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193588/fc-schalke-04_borussia-dortmund/liveticker",
    "source": "Sportschau",
    "published": "2026-12-05T22:32:35Z",
-   "teaser": "Zeit für das Revierderby! Nach der 1:8-Klatsche in Paderborn muss Schalke eine Reaktion zeigen. Endspiel für Trainer Miron Muslic?",
+   "teaser": "Zeit für das Revierderby! Nach der 1:8-Klatsche in Paderborn muss Schalke gegen den BVB eine Reaktion zeigen. Endspiel für Trainer Miron Muslic?",
    "clubs": [
+    7,
     9,
     31
    ],
@@ -220,7 +278,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-   "title": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran",
+   "title": "Frankfurt schlägt Bremen und schleicht sich oben ran",
    "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
    "source": "Sportschau",
    "published": "2026-12-05T19:32:54Z",
@@ -280,6 +338,19 @@
    "clubs": [
     6,
     87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
+   "title": "Die \"Wagner raus\"-Rufe sind zurück",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T19:21:00Z",
+   "teaser": "Auf das Pokalaus folgt die Niederlage in Augsburg: Der 1. FC Köln zeigt sich zwar verbessert, überzeugt aber nicht alle Anhänger.",
+   "clubs": [
+    95,
+    65
    ],
    "transfer": false
   },
@@ -364,7 +435,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
-   "title": "Bundesliga: Hamburg crasht Thorup-Debüt bei Union Berlin",
+   "title": "Hamburger SV crasht Thorups Debüt bei Union Berlin",
    "link": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
    "source": "Sportschau",
    "published": "2026-12-05T17:40:04Z",
@@ -377,7 +448,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-   "title": "Bundesliga: Kölner Patzer verhelfen Augsburg zum Sieg",
+   "title": "Kölner Patzer verhelfen Augsburg zum Sieg",
    "link": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
    "source": "Sportschau",
    "published": "2026-12-05T17:29:57Z",
@@ -2429,85 +2500,6 @@
    "source": "Sportschau",
    "published": "2026-11-29T23:00:10Z",
    "teaser": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Liga-Niederlage zugefügt und die Euphoriebremse für Dortmund getreten.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/augsburg-dominiert-dezimierte-hoffenheimer,video-bundesliga-tsg-1899-hoffenheim-fc-augsburg-zusammenfassung-100.html",
-   "title": "Augsburg dominiert dezimierte Hoffenheimer",
-   "link": "https://www.sportschau.de/fussball/bundesliga/augsburg-dominiert-dezimierte-hoffenheimer,video-bundesliga-tsg-1899-hoffenheim-fc-augsburg-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:01Z",
-   "teaser": "Der FC Augsburg feiert in der Bundesliga einen deutlichen Sieg gegen die TSG 1899 Hoffenheim. Die TSG war nach einer Notbremse schon ab der 20. Minute in Unterzahl.",
-   "clubs": [
-    175,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-kommt-in-stuttgart-zweimal-zurueck,video-bundesliga-vfb-stuttgart-eintracht-frankfurt-zusammenfassung-102.html",
-   "title": "Frankfurt kommt in Stuttgart zweimal zurück",
-   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-kommt-in-stuttgart-zweimal-zurueck,video-bundesliga-vfb-stuttgart-eintracht-frankfurt-zusammenfassung-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:00Z",
-   "teaser": "Der VfB Stuttgart und Eintracht Frankfurt zeigen, warum sie Tabellennachbarn sind, und trennen sich mit einem leistungsgerechten 2:2-Unentschieden.",
-   "clubs": [
-    16,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/paderborner-und-koelner-overload-die-kicker-elf-des-11-spieltags-1276383/slideshow",
-   "title": "Paderborner und Kölner Overload: Die kicker-Elf des 11. Spieltags",
-   "link": "https://www.kicker.de/paderborner-und-koelner-overload-die-kicker-elf-des-11-spieltags-1276383/slideshow",
-   "source": "kicker",
-   "published": "2026-11-29T22:57:51Z",
-   "teaser": "Dass sich der SC Paderborn mit dem 8:1-Kantersieg in der kicker-Elf des Tages verewigt, dürfte nicht überraschen. Auch der 1. FC Köln taucht nach dem 5:0 über die SV Elversberg auf. Das führt auch zu gleich zehn Debütanten.",
-   "clubs": [
-    65,
-    31,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kovac-hadert-entscheidender-punkt-war-das-nicht-gegebene-abseitstor-1276392/video",
-   "title": "Kovac hadert: \"Entscheidender Punkt war das nicht gegebene Abseitstor\"",
-   "link": "https://www.kicker.de/kovac-hadert-entscheidender-punkt-war-das-nicht-gegebene-abseitstor-1276392/video",
-   "source": "kicker",
-   "published": "2026-11-29T22:42:49Z",
-   "teaser": "Nach der 1:2-Niederlage gegen Leverkusen hatte Niko Kovac vor allem Schiedsrichter Daniel Schlager im Fokus. Der BVB-Trainer war mit einigen Entscheidungen nicht zufrieden.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dortmunds-deutliche-schiedsrichter-kritik-zwei-fehlentscheidungen-minimum-1276363/artikel",
-   "title": "Dortmunds deutliche Schiedsrichter-Kritik: \"Zwei Fehlentscheidungen Minimum\"",
-   "link": "https://www.kicker.de/dortmunds-deutliche-schiedsrichter-kritik-zwei-fehlentscheidungen-minimum-1276363/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T22:24:50Z",
-   "teaser": "In einer zu passiven zweiten Hälfte hat Borussia Dortmund nach Führung gegen Bayer 04 Leverkusen noch verloren, wozu es aus Sicht der BVB-Verantwortlichen um Trainer Niko Kovac in erster Linie wegen Schiedsrichter Daniel Schlager kam.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gruende-der-bvb-niederlage-fehlende-stimmung-und-merkwuerdige-passivitaet-1276386/video",
-   "title": "Gründe der BVB-Niederlage: \"Fehlende Stimmung und merkwürdige Passivität\"",
-   "link": "https://www.kicker.de/gruende-der-bvb-niederlage-fehlende-stimmung-und-merkwuerdige-passivitaet-1276386/video",
-   "source": "kicker",
-   "published": "2026-11-29T22:19:32Z",
-   "teaser": "Borussia Dortmund verliert gegen Bayer Leverkusen mit 1:2 und kassiert die erste Saisonniederlage. kicker-Reporter Patrick Kleinmann erklärt die Gründe dafür.",
    "clubs": [
     7,
     6
