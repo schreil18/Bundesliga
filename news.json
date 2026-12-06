@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:55:43Z",
+ "updated": "2026-12-06T00:54:58Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,287 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-vfb-stuttgart,audiostream-sv-07-elversberg-gegen-vfb-stuttgart-100.html",
+   "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-vfb-stuttgart,audiostream-sv-07-elversberg-gegen-vfb-stuttgart-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T16:15:00Z",
+   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 17:30 Uhr. VfB Stuttgart spielt in Elversberg.",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-dortmund,audiostream-fc-schalke-04-gegen-borussia-dortmund-102.html",
+   "title": "Live hören: FC Schalke 04 gegen Borussia Dortmund - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-dortmund,audiostream-fc-schalke-04-gegen-borussia-dortmund-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T14:15:00Z",
+   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 15:30 Uhr. Borussia Dortmund spielt in Gelsenkirchen.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/huetter-von-koch-beeindruckt-was-er-geleistet-hat-ist-unfassbar-1278302/video",
+   "title": "Hütter von Koch beeindruckt: \"Was er geleistet hat, ist unfassbar\"",
+   "link": "https://www.kicker.de/huetter-von-koch-beeindruckt-was-er-geleistet-hat-ist-unfassbar-1278302/video",
+   "source": "kicker",
+   "published": "2026-12-05T23:02:53Z",
+   "teaser": "Nach dem Sieg gegen Werder setzte Adi Hütter zu einem Loblied auf seinen Kapitän Robin Koch an. Er sprach über dessen Verletzungsprobleme und unter welchen Schmerzen er zuletzt auflaufen musste.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
+   "title": "Zahlen, Fakten, Hundebiss - alles Wichtige zum Revierderby",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T22:39:56Z",
+   "teaser": "Das Revierderby ist zurück. Zum ersten Mal seit drei Jahren treffen Schalke 04 und der BVB aufeinander. Fragen und Antworten.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/jahres-aus-nach-huetter-loblied-koch-an-der-wade-verletzt-1278274/artikel",
+   "title": "Jahres-Aus nach Hütter-Loblied? Koch an der Wade verletzt",
+   "link": "https://www.kicker.de/jahres-aus-nach-huetter-loblied-koch-an-der-wade-verletzt-1278274/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T22:39:06Z",
+   "teaser": "Robin Koch hat sich in Adi Hütters Augen bärenstark entwickelt seit Anfang Oktober und seiner zwischenzeitlichen Denkpause. Nun aber droht dem Kapitän von Eintracht Frankfurt das Aus für die restlichen Aufgaben im Jahr 2026.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gladbach-coach-blessin-ohne-als-schlechter-verlierer-dazustehen-1278295/video",
+   "title": "Gladbach-Coach Blessin: \"Ohne als schlechter Verlierer dazustehen, ...\"",
+   "link": "https://www.kicker.de/gladbach-coach-blessin-ohne-als-schlechter-verlierer-dazustehen-1278295/video",
+   "source": "kicker",
+   "published": "2026-12-05T22:33:18Z",
+   "teaser": "Nach dem 1:3 in Leverkusen zeigte Gladbach-Coach Alexander Blessin Unverständnis über die Entscheidung des Referees vor dem Ausgleich.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/werden-sonst-schwierigkeiten-haben-thorup-fordert-mehr-offensivpower-1278294/video",
+   "title": "\"Werden sonst Schwierigkeiten haben\": Thorup fordert mehr Offensivpower",
+   "link": "https://www.kicker.de/werden-sonst-schwierigkeiten-haben-thorup-fordert-mehr-offensivpower-1278294/video",
+   "source": "kicker",
+   "published": "2026-12-05T22:32:51Z",
+   "teaser": "Jess Thorup verlor sein Auftaktspiel mit Union gegen den HSV durch einen späten Gegentreffer. Für die kommenden Wochen sieht er noch großes Verbesserungspotenzial.",
+   "clubs": [
+    80,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
+   "title": "Ab 17.30 Uhr live - Elversberg empfängt Stuttgart",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-05T22:32:37Z",
+   "teaser": "Zum Abschluss des zwölften Spieltags der Bundesliga ist der VfB Stuttgart in Elversberg zu Gast.",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193588/fc-schalke-04_borussia-dortmund/liveticker",
+   "title": "Ab 15.30 Uhr live - Revierderby auf Schalke",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193588/fc-schalke-04_borussia-dortmund/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-05T22:32:35Z",
+   "teaser": "Zeit für das Revierderby! Nach der 1:8-Klatsche in Paderborn muss Schalke eine Reaktion zeigen. Endspiel für Trainer Miron Muslic?",
+   "clubs": [
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gladbach-coach-blessin-mit-knallharter-ansage-an-die-bank-spieler-1278288/video",
+   "title": "Gladbach-Coach Blessin mit knallharter Ansage an die Bank-Spieler",
+   "link": "https://www.kicker.de/gladbach-coach-blessin-mit-knallharter-ansage-an-die-bank-spieler-1278288/video",
+   "source": "kicker",
+   "published": "2026-12-05T22:04:34Z",
+   "teaser": "Gladbach-Trainer Alexander Blessin machte seinen Unmut über die Ersatzspieler deutlich. Der Frage des Reporters wollte er nicht widersprechen.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/unermuedlicher-antreiber-knauff-als-sinnbild-fuer-die-neue-eintracht-1278262/video",
+   "title": "Unermüdlicher Antreiber: Knauff als \"Sinnbild für die neue Eintracht\"",
+   "link": "https://www.kicker.de/unermuedlicher-antreiber-knauff-als-sinnbild-fuer-die-neue-eintracht-1278262/video",
+   "source": "kicker",
+   "published": "2026-12-05T21:04:01Z",
+   "teaser": "Ansgar Knauff lieferte beim Frankfurter Sieg gegen Bremen eine große Energieleistung ab. Damit stand er sinnbildlich für den neuen Spirit in den Reihen der SGE.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/102-ballkontakte-unter-klopps-augen-spielt-sich-knauff-in-die-notizbuecher-der-dfb-verantwortlichen-1278244/artikel",
+   "title": "102 Ballkontakte unter Klopps Augen: Spielt sich Knauff \"in die Notizbücher\" der DFB-Verantwortlichen?",
+   "link": "https://www.kicker.de/102-ballkontakte-unter-klopps-augen-spielt-sich-knauff-in-die-notizbuecher-der-dfb-verantwortlichen-1278244/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T21:00:00Z",
+   "teaser": "Eintracht Frankfurt ist stark drauf und arbeitet sich in der Bundesliga-Tabelle kontinuierlich nach oben. Erneut mittendrin: der mächtig aufdrehende Ansgar Knauff.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/einen-schritt-voraus-ilzer-moechte-die-luecke-zu-freiburg-einigermassen-schliessen-1278250/video",
+   "title": "\"Einen Schritt voraus\": Ilzer möchte die Lücke zu Freiburg \"einigermaßen schließen\"",
+   "link": "https://www.kicker.de/einen-schritt-voraus-ilzer-moechte-die-luecke-zu-freiburg-einigermassen-schliessen-1278250/video",
+   "source": "kicker",
+   "published": "2026-12-05T20:35:34Z",
+   "teaser": "Christian Ilzer sieht im SC Freiburg ein Vorbild für \"seine\" TSG Hoffenheim. Vor allem an der Stabilität, Woche für Woche abzuliefern, soll sich sein Team \"herantasten\".",
+   "clubs": [
+    112,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schuster-ueber-die-besonderen-charakterzuege-seiner-freiburger-1278242/video",
+   "title": "Schuster über die \"besonderen Charakterzüge\" seiner Freiburger",
+   "link": "https://www.kicker.de/schuster-ueber-die-besonderen-charakterzuege-seiner-freiburger-1278242/video",
+   "source": "kicker",
+   "published": "2026-12-05T20:05:36Z",
+   "teaser": "Nach dem 1:1 in Hoffenheim ging Freiburg-Coach Julian Schuster besonders auf die Charakterzüge seines Teams ein und hatte viel Lob für seine Jungs übrig.",
+   "clubs": [
+    112,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-arena-leuchtet-mal-eine-ganze-woche-gruen-baum-ist-stolz-auf-die-augsburger-woche-1278235/video",
+   "title": "\"Die Arena leuchtet mal eine ganze Woche grün\": Baum ist stolz auf die \"Augsburger Woche\"",
+   "link": "https://www.kicker.de/die-arena-leuchtet-mal-eine-ganze-woche-gruen-baum-ist-stolz-auf-die-augsburger-woche-1278235/video",
+   "source": "kicker",
+   "published": "2026-12-05T19:51:11Z",
+   "teaser": "Der FC Augsburg gewann alle drei Spiele in der englischen Woche. Dementsprechend gab es eine Lobeshymne von Trainer Manuel Baum an seine Spieler.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fischer-bremst-nach-ueberraschung-in-leipzig-nicht-weniger-nicht-mehr-1278234/video",
+   "title": "Fischer bremst nach Überraschung in Leipzig: \"Nicht weniger, nicht mehr\"",
+   "link": "https://www.kicker.de/fischer-bremst-nach-ueberraschung-in-leipzig-nicht-weniger-nicht-mehr-1278234/video",
+   "source": "kicker",
+   "published": "2026-12-05T19:43:12Z",
+   "teaser": "Mainz hat sich aus dem Ergebnistief herausgekämpft und sich mit dem zweiten Sieg in Serie zurückgemeldet. Dementsprechend zufrieden war auch Coach Urs Fischer auf der Pressekonferenz.",
+   "clubs": [
+    1635,
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+   "title": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran",
+   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T19:32:54Z",
+   "teaser": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
+   "title": "Gladbach und die Bedeutungslosigkeit einer Führung",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-05T19:26:00Z",
+   "teaser": "Alles wie immer bei Borussia Mönchengladbach: In Leverkusen spielte das Team lange gut, führte und verlor dennoch.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/trotz-kompliment-fuer-ilzer-schuster-fordert-eine-regelaenderung-1278195/artikel",
+   "title": "Trotz \"Kompliment\" für Ilzer: Schuster fordert eine Regeländerung",
+   "link": "https://www.kicker.de/trotz-kompliment-fuer-ilzer-schuster-fordert-eine-regelaenderung-1278195/artikel",
+   "source": "kicker",
+   "published": "2026-12-05T19:24:23Z",
+   "teaser": "Der SC Freiburg kam am Samstag auch gegen die TSG Hoffenheim nicht über ein Remis hinaus. Nach dem 1:1 blickte Coach Julian Schuster kritisch auf die Nachspielzeit - und forderte prompt eine Regeländerung.",
+   "clubs": [
+    112,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/friedl-nun-bei-fuenf-die-spieler-mit-den-meisten-eigentoren-der-bundesliga-geschichte-785630/slideshow",
+   "title": "Friedl nun bei fünf: Die Spieler mit den meisten Eigentoren der Bundesliga-Geschichte",
+   "link": "https://www.kicker.de/friedl-nun-bei-fuenf-die-spieler-mit-den-meisten-eigentoren-der-bundesliga-geschichte-785630/slideshow",
+   "source": "kicker",
+   "published": "2026-12-05T19:23:15Z",
+   "teaser": "Werder Bremens Marco Friedl unterlief in Frankfurt ein Eigentor - das fünfte seiner Bundesliga-Karriere. Nur zwei anderen passierte das Missgeschick noch öfter.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/joker-liefern-ab-kann-fuer-bayer-zum-entscheidenden-faktor-werden-1278209/video",
+   "title": "Joker liefern ab: \"Kann für Bayer zum entscheidenden Faktor werden\"",
+   "link": "https://www.kicker.de/joker-liefern-ab-kann-fuer-bayer-zum-entscheidenden-faktor-werden-1278209/video",
+   "source": "kicker",
+   "published": "2026-12-05T19:21:11Z",
+   "teaser": "Auch gegen Gladbach konnte sich die Werkself auf den Impact von der Bank verlassen. Die Joker brachten neuen Schwung in die Partie und waren sogar an den Toren beteiligt.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/demichelis-antwortet-fuer-fischer-sehr-ironische-frage-1278191/video",
+   "title": "Demichelis antwortet für Fischer: \"Sehr ironische Frage\"",
+   "link": "https://www.kicker.de/demichelis-antwortet-fuer-fischer-sehr-ironische-frage-1278191/video",
+   "source": "kicker",
+   "published": "2026-12-05T18:54:30Z",
+   "teaser": "Leipzigs Trainer Martin Demichelis rotierte bei der Niederlage gegen Mainz ordentlich durch. Aus seiner Sicht war das aber nicht der Grund für das 1:3.",
+   "clubs": [
+    1635,
+    81
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/schiedsrichter-schroeder-ueber-vuskovic-szene-haette-strafstoss-geben-muessen-1278172/artikel",
    "title": "Schiedsrichter Schröder über Vuskovic-Szene: \"Hätte Strafstoß geben müssen\"",
@@ -1160,6 +1441,16 @@
    "transfer": false
   },
   {
+   "id": "https://www.sportschau.de/die-sportschau-am-sonntag-mit-der-bundesliga,livestream-sportschau-am-sonntag-spaet-122.html",
+   "title": "Livestream: Die Sportschau am Sonntag mit der Bundesliga",
+   "link": "https://www.sportschau.de/die-sportschau-am-sonntag-mit-der-bundesliga,livestream-sportschau-am-sonntag-spaet-122.html",
+   "source": "Sportschau",
+   "published": "2026-12-03T11:00:44Z",
+   "teaser": "Die Sportschau am Sonntag mit den Sonntagsspielen der Bundesliga.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/kompany-lobt-ulreich-das-sehen-die-anderen-nicht-1277458/video",
    "title": "Kompany lobt Ulreich: \"Das sehen die anderen nicht\"",
    "link": "https://www.kicker.de/kompany-lobt-ulreich-das-sehen-die-anderen-nicht-1277458/video",
@@ -2220,290 +2511,6 @@
    "clubs": [
     7,
     6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/manchmal-raecht-es-sich-eben-die-gruende-fuer-die-bvb-niederlage-1276386/video",
-   "title": "\"Manchmal rächt es sich eben\": Die Gründe für die BVB-Niederlage",
-   "link": "https://www.kicker.de/manchmal-raecht-es-sich-eben-die-gruende-fuer-die-bvb-niederlage-1276386/video",
-   "source": "kicker",
-   "published": "2026-11-29T22:19:32Z",
-   "teaser": "Borussia Dortmund verliert gegen Bayer Leverkusen mit 1:2 und kassiert die erste Saisonniederlage. kicker-Reporter Patrick Kleinmann erklärt die Gründe dafür.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ilzer-kurioseste-erste-halbzeit-meiner-karriere-1276361/video",
-   "title": "Ilzer: \"Kurioseste erste Halbzeit meiner Karriere\"",
-   "link": "https://www.kicker.de/ilzer-kurioseste-erste-halbzeit-meiner-karriere-1276361/video",
-   "source": "kicker",
-   "published": "2026-11-29T21:21:27Z",
-   "teaser": "Bereits nach 45 Minuten führte der FC Augsburg in Hoffenheim mit 4:0. TSG-Trainer Christian Ilzer sprach von einer der kuriosesten ersten Halbzeiten seiner Trainerkarriere mit vielen Nackenschlägen.",
-   "clubs": [
-    175,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ilzer-muss-nun-noch-mehr-improvisieren-hoffenheim-vor-frostigen-tagen-1276353/video",
-   "title": "\"Ilzer muss nun noch mehr improvisieren\": Hoffenheim vor frostigen Tagen",
-   "link": "https://www.kicker.de/ilzer-muss-nun-noch-mehr-improvisieren-hoffenheim-vor-frostigen-tagen-1276353/video",
-   "source": "kicker",
-   "published": "2026-11-29T20:49:31Z",
-   "teaser": "Die TSG Hoffenheim verliert gegen FC Augsburg mit 0:4 und verliert mit Mats Rots wieder einen Verteidiger nach seinem Platzverweis. Eine anspruchsvolle Aufgabe kommt auf den TSG-Trainer Christian Ilzer zu, wie kicker-Reporter Michael …",
-   "clubs": [
-    175,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/rieder-nach-kantersieg-es-war-kein-gutes-spiel-von-uns-1276321/artikel",
-   "title": "Rieder nach Kantersieg: \"Es war kein gutes Spiel von uns\"",
-   "link": "https://www.kicker.de/rieder-nach-kantersieg-es-war-kein-gutes-spiel-von-uns-1276321/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T20:35:10Z",
-   "teaser": "Es war der höchste Bundesliga-Sieg seit dem 6:0 vor mehr als zweieinhalb Jahren in Darmstadt, doch nach dem 4:0 in Sinsheim schlugen sie beim FC Augsburg sehr selbstkritische Töne an.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/aergerlich-frust-und-stolz-bei-schuster-und-co-1276260/artikel",
-   "title": "\"Ärgerlich\": Frust und Stolz bei Schuster und Co.",
-   "link": "https://www.kicker.de/aergerlich-frust-und-stolz-bei-schuster-und-co-1276260/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T19:51:38Z",
-   "teaser": "Nach dem späten Leipziger Ausgleich dominiert bei Matthias Ginter die Enttäuschung, Freiburgs Trainer Julian Schuster hebt aber auch die positiven Erkenntnisse hervor. Lernen lässt sich vor allem aus den Schlüsselmomenten.",
-   "clubs": [
-    1635,
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/demichelis-unentschieden-war-ein-sieg-der-moral-1276333/video",
-   "title": "Demichelis: \"Unentschieden war ein Sieg der Moral\"",
-   "link": "https://www.kicker.de/demichelis-unentschieden-war-ein-sieg-der-moral-1276333/video",
-   "source": "kicker",
-   "published": "2026-11-29T19:47:25Z",
-   "teaser": "Martin Demichelis war zufrieden mit dem 2:2-Remis in Freiburg und insbesondere mit der Aufholjagd nach dem Zwei-Tore-Rückstand.",
-   "clubs": [
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schuster-widerspricht-demichelis-fuehlt-sich-nicht-wie-ein-verdienter-punkt-fuer-leipzig-an-1276327/video",
-   "title": "Schuster widerspricht Demichelis: \"Fühlt sich nicht wie ein verdienter Punkt für Leipzig an\"",
-   "link": "https://www.kicker.de/schuster-widerspricht-demichelis-fuehlt-sich-nicht-wie-ein-verdienter-punkt-fuer-leipzig-an-1276327/video",
-   "source": "kicker",
-   "published": "2026-11-29T19:35:23Z",
-   "teaser": "Julian Schuster widersprach nach dem 2:2 gegen Leipzig seinem Kollegen Martin Demichelis und meinte, man hätte sich eigentlich drei Punkte verdient. Die Leistung sei dennoch ein wichtiger Entwicklungsschritt gewesen.",
-   "clubs": [
-    1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kann-gut-antizipieren-gluecksmomente-fuer-baumgartner-und-henrichs-1276281/artikel",
-   "title": "\"Kann gut antizipieren\": Glücksmomente für Baumgartner und Henrichs",
-   "link": "https://www.kicker.de/kann-gut-antizipieren-gluecksmomente-fuer-baumgartner-und-henrichs-1276281/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T19:30:00Z",
-   "teaser": "Zwei Rückkehrer setzen die Leipziger Akzente beim 2:2 in Freiburg. Christoph Baumgartner liefert seit seinem Comeback wie am Fließband, Benjamin Henrichs erhält sogar Lob vom Gegner.",
-   "clubs": [
-    1635,
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kalenderjahr-gelaufen-andrich-faellt-wochenlang-aus-1276275/artikel",
-   "title": "Kalenderjahr gelaufen: Andrich fällt wochenlang aus",
-   "link": "https://www.kicker.de/kalenderjahr-gelaufen-andrich-faellt-wochenlang-aus-1276275/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T17:48:49Z",
-   "teaser": "Das Kalenderjahr 2026 ist für Robert Andrich vorzeitig gelaufen. Der Mittelfeldspieler hat sich beim Europa-League-Spiel der Leverkusener in Zagreb eine Muskelverletzung zugezogen.",
-   "clubs": [
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/stehen-unter-zugzwang-vfb-trainer-hoeness-auf-der-suche-nach-einer-stabilen-achse-1276209/artikel",
-   "title": "\"Stehen unter Zugzwang\": VfB-Trainer Hoeneß auf der Suche nach einer stabilen Achse",
-   "link": "https://www.kicker.de/stehen-unter-zugzwang-vfb-trainer-hoeness-auf-der-suche-nach-einer-stabilen-achse-1276209/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T17:04:25Z",
-   "teaser": "Neue Gesichter oder eine andere Taktik. Stuttgart verschenkt immer wieder Punkte und ist auf der Suche nach Spielern, die für die nötige Stabilität sorgen können.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/baumann-jetzt-dritter-die-rekordkeeper-der-bundesliga-1058214/slideshow",
-   "title": "Baumann jetzt Dritter: Die Rekordkeeper der Bundesliga",
-   "link": "https://www.kicker.de/baumann-jetzt-dritter-die-rekordkeeper-der-bundesliga-1058214/slideshow",
-   "source": "kicker",
-   "published": "2026-11-29T16:30:00Z",
-   "teaser": "In der Bundesliga knackten bereits 15 Torhüter die 400-Spiele-Marke. Am Sonntag sprang Oliver Baumann aufs Treppchen der Rekordhalter. Dort ist Manuel Neuer nicht mehr weit von der Spitze entfernt.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/alarmierende-ansage-von-zingler-an-union-team-nach-lustrinelli-aus-1276199/video",
-   "title": "\"Alarmierende\" Ansage von Zingler an Union-Team nach Lustrinelli-Aus",
-   "link": "https://www.kicker.de/alarmierende-ansage-von-zingler-an-union-team-nach-lustrinelli-aus-1276199/video",
-   "source": "kicker",
-   "published": "2026-11-29T15:05:14Z",
-   "teaser": "Nach der Last-Minute-Niederlage gegen Mainz samt großen sportlichen Beben mit Trainer-Entlassung ist die Stimmung bei Union Berlin gerade am Tiefpunkt. Nun könnte mit Jess Thorup ein alter Bekannter aus der Bundesliga übernehmen. Aus …",
-   "clubs": [
-    81,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
-   "title": "Kein Ende der Verletzungen beim FC Bayern: Auch Laimer fällt aus",
-   "link": "https://www.sportschau.de/regional/br/br-kein-ende-der-verletzungen-beim-fc-bayern-auch-laimer-faellt-aus-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T14:59:17Z",
-   "teaser": "Die Verletztenliste beim FC Bayern ist ohnehin schon prominent. Nach dem Gastspiel in Hamburg kommt der nächste Nationalspieler dazu: Konrad Laimer.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276164/artikel",
-   "title": "Der gesuchte Pragmatiker: Thorup soll Lustrinelli bei Union beerben",
-   "link": "https://www.kicker.de/der-gesuchte-pragmatiker-thorup-soll-lustrinelli-bei-union-beerben-1276164/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T14:20:31Z",
-   "teaser": "Nach der Trennung von Mauro Lustrinelli am späten Samstagabend verdichten sich die Anzeichen, dass Union Berlin die Trainer-Personalie schnell geklärt hat. Der vom kicker als Favorit der Verantwortlichen ausgemachte Jess Thorup steht kurz …",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoffe-du-vergisst-das-nicht-kettemanns-bemerkenswerte-botschaft-an-muslic-1276165/video",
-   "title": "\"Hoffe, du vergisst das nicht\": Kettemanns bemerkenswerte Botschaft an Muslic",
-   "link": "https://www.kicker.de/hoffe-du-vergisst-das-nicht-kettemanns-bemerkenswerte-botschaft-an-muslic-1276165/video",
-   "source": "kicker",
-   "published": "2026-11-29T13:14:53Z",
-   "teaser": "Mit einem desolaten Auftritt ging der FC Schalke 04 beim Mitaufsteiger aus Paderborn mit 1:8 unter. Nach Abpfiff richtet Ralf Kettemann bemerkenswerte Worte an seinen Trainerkollegen Miron Muslic und appelliert, nicht zu vergessen, was …",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zingler-wenn-wir-so-weiter-fussball-spielen-werden-wir-sang-und-klanglos-absteigen-1276163/artikel",
-   "title": "Zingler: \"Wenn wir so weiter Fußball spielen, werden wir sang- und klanglos absteigen\"",
-   "link": "https://www.kicker.de/zingler-wenn-wir-so-weiter-fussball-spielen-werden-wir-sang-und-klanglos-absteigen-1276163/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T13:11:09Z",
-   "teaser": "Einmal mehr befinden sich die Eisernen auf der Suche nach einem neuen Chefcoach. Ein Trainer, der theoretisch in das Anforderungsprofil passen könnte, wäre Jess Thorup.",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-ueber-kimmich-jeder-darf-mal-einen-fehler-machen-1276162/artikel",
-   "title": "Hoeneß über Kimmich: \"Jeder darf mal einen Fehler machen\"",
-   "link": "https://www.kicker.de/hoeness-ueber-kimmich-jeder-darf-mal-einen-fehler-machen-1276162/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T12:30:31Z",
-   "teaser": "Die Tabellenführung futsch, eine Verletzungsmisere wie selten und jetzt auch noch ein Platzverweis für Joshua Kimmich. Unruhige Tage beim FC Bayern, zu denen sich Ehrenpräsident Uli Hoeneß sowohl milde als auch angriffslustig äußert.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dinkci-ohne-die-jungs-haette-ich-wahrscheinlich-schon-ein-burnout-1276112/artikel",
-   "title": "Dinkci: \"Ohne die Jungs hätte ich wahrscheinlich schon ein Burnout\"",
-   "link": "https://www.kicker.de/dinkci-ohne-die-jungs-haette-ich-wahrscheinlich-schon-ein-burnout-1276112/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T10:56:26Z",
-   "teaser": "Mit seinem Doppelpack sicherte Eren Dinkci Werder einen Punkt gegen Gladbach. Doch gerade in seiner schwierigen privaten Situation bedeutet ihm der Fußball an der Weser weit mehr als nur sportlicher Erfolg.",
-   "clubs": [
-    87,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/eberl-oeffnet-die-tuer-fuer-winter-neuzugaenge-1276144/artikel",
-   "title": "Eberl öffnet die Tür für Winter-Neuzugänge",
-   "link": "https://www.kicker.de/eberl-oeffnet-die-tuer-fuer-winter-neuzugaenge-1276144/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T10:44:53Z",
-   "teaser": "Spätestens nach dem Ausfall von Konrad Laimer verbleiben dem FC Bayern kaum noch Optionen. Was den Januar zu einem interessanten Monat macht.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-fehlt-kontakt-zur-mannschaft-thon-kritisiert-fc-bayern-bosse-102.html",
-   "title": "\"Fehlt Kontakt zur Mannschaft\" - Thon kritisiert FC-Bayern-Bosse",
-   "link": "https://www.sportschau.de/regional/br/br-fehlt-kontakt-zur-mannschaft-thon-kritisiert-fc-bayern-bosse-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T10:30:34Z",
-   "teaser": "Uli Hoeneß und Karl-Heinz Rummenigge fielen zuletzt mit harten Aussagen im Fall Jamal Musiala auf. Ex-FC-Bayern-Profi Olaf Thon kritisiert die Vereinsoberen für ihr Vorgehen. Für den Weltmeister sind die Bosse zu weit weg von der …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/chapeau-sensationell-goetze-schwaermt-von-frankfurts-neuem-rechtsverteidiger-knauff-1276070/artikel",
-   "title": "\"Chapeau, sensationell\": Götze schwärmt von Frankfurts neuem Rechtsverteidiger Knauff",
-   "link": "https://www.kicker.de/chapeau-sensationell-goetze-schwaermt-von-frankfurts-neuem-rechtsverteidiger-knauff-1276070/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T10:26:44Z",
-   "teaser": "Die Zeit der Experimente in der Frankfurter Viererkette ist vorbei: Ansgar Knauff und Elias Baum haben sich auf den Außenverteidigerpositionen in die Mannschaft gespielt. Doch die Gegentore beim 2:2 in Stuttgart fallen zu leicht.",
-   "clubs": [
-    16,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/op-noetig-laimer-fehlt-fc-bayern-bis-auf-weiteres-1276130/artikel",
-   "title": "OP nötig: Laimer fehlt FC Bayern \"bis auf Weiteres\"",
-   "link": "https://www.kicker.de/op-noetig-laimer-fehlt-fc-bayern-bis-auf-weiteres-1276130/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T09:55:45Z",
-   "teaser": "Der FC Bayern München geht personell ohnehin schon auf dem Zahnfleisch, nun muss Coach Vincent Kompany auch noch auf Konrad Laimer verzichten. Der Österreicher muss operiert werden.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/vuskovic-auf-anhieb-ein-bessermacher-1276100/artikel",
-   "title": "Vuskovic: Auf Anhieb ein Bessermacher",
-   "link": "https://www.kicker.de/vuskovic-auf-anhieb-ein-bessermacher-1276100/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T09:00:15Z",
-   "teaser": "Vor rund einem Jahr gab Luka Vuskovic seinen Bundesliga-Einstand gegen die Bayern (0:5), am Samstag bestritt auch dessen Bruder Mario seine erste Partie im Oberhaus gegen die Münchner - und feierte beim 0:0 zugleich ein eindrucksvolles …",
-   "clubs": [
-    40
    ],
    "transfer": false
   }
