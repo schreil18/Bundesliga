@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:45:28Z",
+ "updated": "2026-12-06T17:47:46Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,72 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/live-trotz-0-3-hoeness-verzichtet-vorerst-auf-wechsel-1277227/artikel",
+   "title": "LIVE! Trotz 0:3: Hoeneß verzichtet vorerst auf Wechsel",
+   "link": "https://www.kicker.de/live-trotz-0-3-hoeness-verzichtet-vorerst-auf-wechsel-1277227/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T17:37:57Z",
+   "teaser": "Nach drei Niederlagen in Folge will die SVE um Trainer Vincent Wagner Zählbares ins Saarland holen. Stuttgart holte aus den letzten beiden Bundesliga-Partien ebenfalls nur zwei Punkte. Kann der diesjährige Champions-League-Teilnehmer trotz …",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rb/rb-werders-schwaeche-gegen-topteams-vor-weihnachten-warten-noch-2-kracher-100.html",
+   "title": "Werder Bremen: Vor Weihnachten warten noch zwei Kracher",
+   "link": "https://www.sportschau.de/regional/rb/rb-werders-schwaeche-gegen-topteams-vor-weihnachten-warten-noch-2-kracher-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T17:21:32Z",
+   "teaser": "Werder Bremen bleibt Sechster und damit das Überraschungsteam der Bundesliga. Daran ändert auch das 1:2 bei Eintracht Frankfurt nichts. Ein Topklub ist Werder aber längst nicht.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
+   "title": "Jetzt live - VfB-Fehler-Festival, Elversberg führt deutlich",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-06T17:14:28Z",
+   "teaser": "Zum Abschluss des 12. Spieltags der Bundesliga ist der VfB Stuttgart in Elversberg zu Gast.",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
+   "title": "BVB gewinnt Revierderby gegen Schalke mit Glück und Guirassy",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T16:27:53Z",
+   "teaser": "Schalke zeigt nach dem Paderborn-Debakel eine starke Reaktion. Das Revierderby geht dennoch an den BVB.",
+   "clubs": [
+    7,
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/guirassy-entscheidet-revierderby-bvb-bleibt-nach-hektischer-schlussphase-tabellenfuehrer-1277220/artikel",
+   "title": "Guirassy entscheidet Revierderby: BVB bleibt nach hektischer Schlussphase Tabellenführer",
+   "link": "https://www.kicker.de/guirassy-entscheidet-revierderby-bvb-bleibt-nach-hektischer-schlussphase-tabellenfuehrer-1277220/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T16:24:37Z",
+   "teaser": "Drei Jahre nach Schalkes Abstieg in die 2. Bundesliga stand das Revierderby wieder an und der Favorit aus Dortmund setzte sich dank einer starken ersten Hälfte knapp durch, kam in der Schlussphase aber gehörig ins Schwimmen. Guirassy war …",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-vfb-stuttgart,audiostream-sv-07-elversberg-gegen-vfb-stuttgart-100.html",
    "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
    "link": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-vfb-stuttgart,audiostream-sv-07-elversberg-gegen-vfb-stuttgart-100.html",
@@ -29,6 +95,31 @@
    "transfer": false
   },
   {
+   "id": "https://www.kicker.de/curda-zieht-sich-fraktur-zu-und-fehlt-paderborn-mehrere-monate-1277921/artikel",
+   "title": "Curda zieht sich Fraktur zu und fehlt Paderborn mehrere Monate",
+   "link": "https://www.kicker.de/curda-zieht-sich-fraktur-zu-und-fehlt-paderborn-mehrere-monate-1277921/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T15:05:23Z",
+   "teaser": "Die Verletzung von Laurin Curda überschattete die eigentlich starke Leistung des Aufsteigers beim 0:1 in München. Kurz vor Schluss stürzte der 25-Jährige auf sein linkes Bein. Nun hat der SCP die Diagnose bekannt gegeben.",
+   "clubs": [
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gewissheit-erst-20-minuten-vor-anpfiff-bvb-muss-kurzfristig-auf-anton-verzichten-1278482/artikel",
+   "title": "Gewissheit erst 20 Minuten vor Anpfiff: BVB muss kurzfristig auf Anton verzichten",
+   "link": "https://www.kicker.de/gewissheit-erst-20-minuten-vor-anpfiff-bvb-muss-kurzfristig-auf-anton-verzichten-1278482/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T14:49:21Z",
+   "teaser": "Der BVB ging mit großen Personalsorgen in das Revierderby auf Schalke: Neben den kurzfristigen Ausfällen von Daniel Svensson und Julian Ryerson musste auch Innenverteidiger Waldemar Anton das Aufwärmen abbrechen.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-dortmund,audiostream-fc-schalke-04-gegen-borussia-dortmund-102.html",
    "title": "Live hören: FC Schalke 04 gegen Borussia Dortmund - Bundesliga",
    "link": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-dortmund,audiostream-fc-schalke-04-gegen-borussia-dortmund-102.html",
@@ -38,6 +129,141 @@
    "clubs": [
     7,
     9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/castaneda-liefert-rekordwerte-ab-aber-paderborn-sorgt-sich-um-leistungstraeger-curda-1278434/artikel",
+   "title": "Castaneda liefert Rekordwerte ab - aber Paderborn sorgt sich um Leistungsträger Curda",
+   "link": "https://www.kicker.de/castaneda-liefert-rekordwerte-ab-aber-paderborn-sorgt-sich-um-leistungstraeger-curda-1278434/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T13:05:53Z",
+   "teaser": "Mit einem überzeugenden Auftritt, garniert mit guten Spielwerten, präsentierte sich der SC Paderborn bei den Bayern. Doch vor allem die mutmaßlich schwere Verletzung von Laurin Curda trübt das Bild.",
+   "clubs": [
+    40,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-schicks-grosse-chance-auf-die-torjaegerkanone-100.html",
+   "title": "Schicks große Chance auf die Torjägerkanone",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-schicks-grosse-chance-auf-die-torjaegerkanone-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T12:44:18Z",
+   "teaser": "So treffsicher war Patrik Schick lange nicht. Schnappt sich der Leverkusener in dieser Saison endlich auch die Torjägerkanone?",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/einer-kam-erst-in-der-72-minute-wer-wie-schick-mindestens-dreimal-als-joker-traf-1015165/slideshow",
+   "title": "Einer kam erst in der 72. Minute: Wer wie Schick mindestens dreimal als Joker traf",
+   "link": "https://www.kicker.de/einer-kam-erst-in-der-72-minute-wer-wie-schick-mindestens-dreimal-als-joker-traf-1015165/slideshow",
+   "source": "kicker",
+   "published": "2026-12-06T12:14:02Z",
+   "teaser": "Patrik Schick schnürte am Samstag gegen Gladbach einen Dreierpack - erstmals aber als Joker. Dies gelang vor ihm 14 Spielern, einer schlug dabei gleich fünfmal zu.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/seit-laengerem-geplanter-eingriff-notwendig-koch-fehlt-der-eintracht-bis-jahresende-1278274/artikel",
+   "title": "\"Seit Längerem geplanter Eingriff\" notwendig: Koch fehlt der Eintracht bis Jahresende",
+   "link": "https://www.kicker.de/seit-laengerem-geplanter-eingriff-notwendig-koch-fehlt-der-eintracht-bis-jahresende-1278274/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T11:18:59Z",
+   "teaser": "Robin Koch hat sich in Adi Hütters Augen bärenstark entwickelt seit Anfang Oktober und seiner zwischenzeitlichen Denkpause. Nun aber wird der Kapitän von Eintracht Frankfurt für die restlichen Aufgaben im Jahr 2026 verletzungsbedingt …",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/baumann-lobt-und-fordert-das-muss-die-basis-sein-1278334/artikel",
+   "title": "Baumann lobt und fordert: \"Das muss die Basis sein\"",
+   "link": "https://www.kicker.de/baumann-lobt-und-fordert-das-muss-die-basis-sein-1278334/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T10:44:20Z",
+   "teaser": "Es müssen klare wie konstruktive Worte gefallen sein nach dem 0:4-Heimpleite gegen Augsburg. In Freiburg präsentierte sich die TSG Hoffenheim auch ohne viele ihrer Abwehrspezialisten defensiv willig und stabil.",
+   "clubs": [
+    112,
+    175,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/baumann-jetzt-allein-auf-platz-3-die-rekordkeeper-der-bundesliga-1058214/slideshow",
+   "title": "Baumann jetzt allein auf Platz 3: Die Rekordkeeper der Bundesliga",
+   "link": "https://www.kicker.de/baumann-jetzt-allein-auf-platz-3-die-rekordkeeper-der-bundesliga-1058214/slideshow",
+   "source": "kicker",
+   "published": "2026-12-06T10:42:53Z",
+   "teaser": "In der Bundesliga knackten bereits 15 Torhüter die 400-Spiele-Marke. Während Manuel Neuer nicht mehr weit von der Spitze entfernt ist, hat sich auch Oliver Baumann einen Platz auf dem Treppchen gesichert.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/karius-gegen-alle-was-du-vor-dem-revierderby-wissen-musst-1277835/artikel",
+   "title": "Karius gegen alle? Was du vor dem Revierderby wissen musst",
+   "link": "https://www.kicker.de/karius-gegen-alle-was-du-vor-dem-revierderby-wissen-musst-1277835/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T09:51:14Z",
+   "teaser": "Wie ist die Ausgangslage? Wie könnten Dortmund und Schalke spielen? Auf welche Duelle kommt es an? Und wie könnte Schalke eine Chance haben?",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/es-wird-sicher-noch-mal-passieren-friedl-auf-eigentor-rekordkurs-1278349/artikel",
+   "title": "\"Es wird sicher noch mal passieren\": Friedl auf Eigentor-Rekordkurs",
+   "link": "https://www.kicker.de/es-wird-sicher-noch-mal-passieren-friedl-auf-eigentor-rekordkurs-1278349/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T09:22:42Z",
+   "teaser": "Marco Friedl unterläuft in Frankfurt das nächste Eigentor seiner Karriere: Der Werder-Kapitän reagiert selbstkritisch, sein Trainer schützend.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/vor-weinkauf-fuenf-aussergewoehnliche-torwart-tore-der-bundesliga-geschichte-1258993/video",
+   "title": "Vor Weinkauf: Fünf außergewöhnliche Torwart-Tore der Bundesliga-Geschichte",
+   "link": "https://www.kicker.de/vor-weinkauf-fuenf-aussergewoehnliche-torwart-tore-der-bundesliga-geschichte-1258993/video",
+   "source": "kicker",
+   "published": "2026-12-06T09:14:29Z",
+   "teaser": "Leo Weinkauf versetzte Hannover 96 am Samstagabend in späte Ekstase: Tief in der Nachspielzeit glich er als Torwart zum 3:3-Endstand aus. Doch nicht nur im Unterhaus haben Keeper bereits getroffen. 38 Torwarttore wurden in der …",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/das-fragile-gebilde-bvb-sofort-wird-alles-in-frage-gestellt-1277653/video",
+   "title": "Das \"fragile Gebilde\" BVB: \"Sofort wird alles in Frage gestellt\"",
+   "link": "https://www.kicker.de/das-fragile-gebilde-bvb-sofort-wird-alles-in-frage-gestellt-1277653/video",
+   "source": "kicker",
+   "published": "2026-12-06T09:11:19Z",
+   "teaser": "Vor dem Revierderby haben sowohl der FC Schalke 04, als auch Borussia Dortmund gehörig Druck. Warum die Ereignisse in der Vorwoche eigentlich keine Rolle spielen, erklärt kicker-Reporter Patrick Kleinmann.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ginge-es-nur-um-standards-koennte-augsburg-meister-werden-1278320/artikel",
+   "title": "Ginge es nur um Standards, könnte Augsburg Meister werden",
+   "link": "https://www.kicker.de/ginge-es-nur-um-standards-koennte-augsburg-meister-werden-1278320/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T08:57:20Z",
+   "teaser": "Gäbe es die Salatschüssel am Saisonende für das beste Team bei Standards, der FC Augsburg dürfte sich berechtigte Hoffnungen auf den Titel machen. Auch beim 2:0 gegen Köln diente eine Ecke als Dosenöffner.",
+   "clubs": [
+    95,
+    65
    ],
    "transfer": false
   },
@@ -158,19 +384,6 @@
    "clubs": [
     80,
     100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
-   "title": "Ab 17.30 Uhr live - Elversberg empfängt Stuttgart",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
-   "source": "Sportschau",
-   "published": "2026-12-05T22:32:37Z",
-   "teaser": "Zum Abschluss des 12. Spieltags der Bundesliga ist der VfB Stuttgart in Elversberg zu Gast.",
-   "clubs": [
-    16,
-    198
    ],
    "transfer": false
   },
@@ -2281,228 +2494,6 @@
    "clubs": [
     95,
     80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schick-knackt-die-100-und-bremst-es-laeuft-sehr-gut-aber-1276426/artikel",
-   "title": "Schick knackt die 100 und bremst: \"Es läuft sehr gut, aber ...\"",
-   "link": "https://www.kicker.de/schick-knackt-die-100-und-bremst-es-laeuft-sehr-gut-aber-1276426/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T08:00:01Z",
-   "teaser": "Beim 2:1-Sieg in Dortmund leitete er mit seinem Treffer die Wende ein. Es war sein 100. in der Bundesliga. Zudem stellte Patrik Schick am Sonntag eine weitere Bestmarke auf - einzig in Sachen Titelchancen zeigte sich Leverkusens Torjäger …",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-beherzte-leverkusener-ziehen-dem-bvb-den-stecker-102.html",
-   "title": "Beherzte Leverkusener ziehen dem BVB den Stecker",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-beherzte-leverkusener-ziehen-dem-bvb-den-stecker-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-30T08:00:00Z",
-   "teaser": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Liga-Niederlage zugefügt.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gruber-und-amiri-der-durchbruch-fuer-zwei-mainzer-chefs-1276087/artikel",
-   "title": "Gruber und Amiri - der Durchbruch für zwei Mainzer Chefs?",
-   "link": "https://www.kicker.de/gruber-und-amiri-der-durchbruch-fuer-zwei-mainzer-chefs-1276087/artikel",
-   "source": "kicker",
-   "published": "2026-11-29T23:25:56Z",
-   "teaser": "Ein junger Abwehrstratege sowie ein spät aufblühender Routinier: Fabio Gruber und Nadiem Amiri stehen nach dem Mainzer Last-Minute-Sieg gegen Union Berlin als Gewinner im Fokus.",
-   "clubs": [
-    81,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
-   "title": "Natürlich Füllkrug - Mönchengladbach verspielt Sieg in Bremen",
-   "link": "https://www.sportschau.de/fussball/bundesliga/natuerlich-fuellkrug-gladbach-verspielt-sieg-in-bremen,spielbericht-werder-bremen-borussia-moenchengladbach-114.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:44Z",
-   "teaser": "Werder Bremen und Borussia Mönchengladbach liefern sich in der Fußball-Bundesliga ein rasantes und hoch emotionales Spiel, in dem die Fohlen eine Zwei-Tore-Führung verspielen.",
-   "clubs": [
-    87,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
-   "title": "Mainz gewinnt Krisenduell gegen Union",
-   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-gewinnt-krisenduell-gegen-union,spielbericht-mainz-05-union-berlin-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:39Z",
-   "teaser": "Der 1. FSV Mainz 05 hat das Krisenduell der Fußball-Bundesliga gegen Union Berlin glücklich gewonnen - durch zwei späte Tore.",
-   "clubs": [
-    81,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
-   "title": "Leipzigs Baumgartner schießt Freiburg von der Spitze",
-   "link": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:37Z",
-   "teaser": "Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
-   "clubs": [
-    7,
-    1635,
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-   "title": "Entfesselte Kölner feiern Tor-Party gegen Elversberg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/entfesselte-koelner-feiern-tor-party-gegen-elversberg,spielbericht-koeln-sv-elversberg-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:28Z",
-   "teaser": "Der 1. FC Köln wie im Rausch: Dank einer furiosen Offensivleistung haben die Kölner klar gegen Aufsteiger SV Elversberg gewonnen.",
-   "clubs": [
-    65,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-desastroes-acht-gegentore-in-paderborn-100.html",
-   "title": "Bundesliga: 1:8 - Schalke geht bei Paderborn unter",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-desastroes-acht-gegentore-in-paderborn-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:28Z",
-   "teaser": "Der FC Schalke 04 taumelt schweren Zeiten entgegen. Beim SC Paderborn erlebten die Königsblauen einen der schwärzesten Tage ihrer Bundesliga-Geschichte.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/buelter-und-el-mala-schiessen-elversberg-ab,video-bundesliga-1-fc-koeln-sv-elversberg-zusammenfassung-100.html",
-   "title": "Bülter und El Mala schießen Elversberg ab",
-   "link": "https://www.sportschau.de/fussball/bundesliga/buelter-und-el-mala-schiessen-elversberg-ab,video-bundesliga-1-fc-koeln-sv-elversberg-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:26Z",
-   "teaser": "Der 1. FC Köln besiegt die SV Elversberg mit 5:0 und fügt dem Aufsteiger damit die höchste Bundesliga-Niederlage zu. Besonders Dreierpacker Marius Bülter erlebt einen Sahnetag.",
-   "clubs": [
-    65,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
-   "title": "Stuttgart und Frankfurt lassen die Muskeln spielen",
-   "link": "https://www.sportschau.de/fussball/bundesliga/stuttgart-und-frankfurt-lassen-die-muskeln-spielen,spielbericht-vfb-stuttgart-eintracht-frankfurt-104.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:24Z",
-   "teaser": "Es ging rauf und runter, hin und her - einen Sieger fanden der VfB Stuttgart und Eintracht Frankfurt in der Fußball-Bundesliga aber nicht.",
-   "clubs": [
-    16,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-siegt-dank-furiosem-finish-gegen-union,video-bundesliga-1-fsv-mainz-05-1-fc-union-berlin-zusammenfassung-102.html",
-   "title": "Mainz siegt dank furiosem Finish gegen Union",
-   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-siegt-dank-furiosem-finish-gegen-union,video-bundesliga-1-fsv-mainz-05-1-fc-union-berlin-zusammenfassung-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:21Z",
-   "teaser": "Der 1. FSV Mainz 05 feiert dank einer furiosen Schlussphase einen 2:1-Heimsieg gegen den 1. FC Union Berlin - und sorgt damit für das Aus von Union-Trainer Mauro Lustrinelli.",
-   "clubs": [
-    81,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
-   "title": "1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:18Z",
-   "teaser": "Die TSG 1899 Hoffenheim vergibt in den ersten Minuten gegen den FC Augsburg zwei Großchancen - und geht dann in Unterzahl baden. Der FCA ist jetzt in zwei Statistiken Krösus der Fußball-Bundesliga.",
-   "clubs": [
-    175,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-kontert-nmechas-sololauf-eiskalt,video-bundesliga-borussia-dortmund-bayer-leverkusen-zusammenfassung-102.html",
-   "title": "Leverkusen kontert Nmechas Sololauf eiskalt",
-   "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-kontert-nmechas-sololauf-eiskalt,video-bundesliga-borussia-dortmund-bayer-leverkusen-zusammenfassung-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:18Z",
-   "teaser": "Borussia Dortmund verpasst die Chance, seine Tabellenführung weiter auszubauen. Gegen Bayer 04 Leverkusen unterliegt der BVB nach Führung mit 1:2.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
-   "title": "Bayerns Kimmich verliert beim HSV die Nerven - \"Das war sehr dumm\"",
-   "link": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:14Z",
-   "teaser": "Joshua Kimmich verliert die Nerven, sieht die Rote Karte und ärgert sich: \"Das war sehr dumm. Ich muss mich entschuldigen.\" Der FC Bayern verliert beim HSV wichtige Punkte im Meisterkampf der Fußball-Bundesliga.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/kimmich-blackout-verhilft-hsv-zu-remis,video-bundesliga-hamburger-sv-fc-bayern-muenchen-zusammenfassung-100.html",
-   "title": "Kimmich-Blackout verhilft HSV zu Remis",
-   "link": "https://www.sportschau.de/fussball/bundesliga/kimmich-blackout-verhilft-hsv-zu-remis,video-bundesliga-hamburger-sv-fc-bayern-muenchen-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:14Z",
-   "teaser": "Der Hamburger SV holt gegen einen dezimierten FC Bayern ein 0:0-Unentschieden. Die Bayern erspielen sich trotz Spielkontrolle kaum Chancen und verlieren wichtige Punkte im Meisterrennen.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/fuellkrug-rettet-bremen-remis-in-der-nachspielzeit,video-bundesliga-sv-werder-bremen-borussia-moenchengladbach-zusammenfassung-100.html",
-   "title": "Füllkrug rettet Bremen Remis in der Nachspielzeit",
-   "link": "https://www.sportschau.de/fussball/bundesliga/fuellkrug-rettet-bremen-remis-in-der-nachspielzeit,video-bundesliga-sv-werder-bremen-borussia-moenchengladbach-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:13Z",
-   "teaser": "Immer wieder Niclas Füllkrug: In einer packenden Bundesliga-Partie gegen Borussia Mönchengladbach kommt Werder Bremen dank seines Toptorjägers spät zurück.",
-   "clubs": [
-    87,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
-   "title": "Beherztes Leverkusen zieht dem BVB den Stecker",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-29T23:00:10Z",
-   "teaser": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Liga-Niederlage zugefügt und die Euphoriebremse für Dortmund getreten.",
-   "clubs": [
-    7,
-    6
    ],
    "transfer": false
   }
