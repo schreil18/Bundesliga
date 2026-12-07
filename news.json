@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:57:08Z",
+ "updated": "2026-12-07T21:45:34Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,16 +16,182 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/mit-und-ohne-fuellkrug-die-neuner-diskrepanz-bei-werder-1278943/artikel",
+   "title": "Mit und ohne Füllkrug: Die Neuner-Diskrepanz bei Werder",
+   "link": "https://www.kicker.de/mit-und-ohne-fuellkrug-die-neuner-diskrepanz-bei-werder-1278943/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T21:09:32Z",
+   "teaser": "Wenn Niclas Füllkrug nicht trifft, verliert Werder, das war auch in Frankfurt so. Eine Abhängigkeit, die die Daten belegen, die sich aus den Alternativen ergibt - und die vor allem seinen Status als \"Top-Spieler\" manifestiert.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/diese-phase-macht-total-spass-polzin-punktet-mit-pragmatismus-1278966/artikel",
+   "title": "\"Diese Phase macht total Spaß\": Polzin punktet mit Pragmatismus",
+   "link": "https://www.kicker.de/diese-phase-macht-total-spass-polzin-punktet-mit-pragmatismus-1278966/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T19:30:34Z",
+   "teaser": "Drei Siege hat der Hamburger SV erst in der Schlussminute herausgeschossen, profitierte auch gegen Köln oder Gladbach von Spielverläufen oder Platzverweisen - aber hat der HSV wirklich nur Glück? Oder trotzt er auch sehr erfolgreich einer …",
+   "clubs": [
+    87,
+    65,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/das-verletzungspech-schlaegt-erneut-zu-weiser-wird-werder-wochenlang-fehlen-1278994/artikel",
+   "title": "Das Verletzungspech schlägt erneut zu: Weiser wird Werder wochenlang fehlen",
+   "link": "https://www.kicker.de/das-verletzungspech-schlaegt-erneut-zu-weiser-wird-werder-wochenlang-fehlen-1278994/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T17:38:23Z",
+   "teaser": "Mitchell Weiser hatte sich bei Werder Bremen zuletzt wieder in die Stammelf zurückgekämpft, ehe der erfahrene Mittelfeldakteur beim Auswärtsspiel in Frankfurt erneut vom Verletzungspech heimgesucht wurde.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ich-kenne-ihn-auch-nicht-so-gut-das-verrueckte-riedl-debuet-beim-bvb-1278877/artikel",
+   "title": "\"Ich kenne ihn auch nicht so gut\": Das verrückte Riedl-Debüt beim BVB",
+   "link": "https://www.kicker.de/ich-kenne-ihn-auch-nicht-so-gut-das-verrueckte-riedl-debuet-beim-bvb-1278877/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T17:04:37Z",
+   "teaser": "Jan-Luca Riedl feiert ein gelungenes Debüt als Profi von Borussia Dortmund - ausgerechnet im Revierderby auf Schalke. Damit rechnen konnte der 17-Jährige am Sonntagmorgen noch nicht. Dabei ist er beim BVB kein unbeschriebenes Blatt.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
+   "title": "Schalke, Union und Gladbach: Platz 15 historisch weit weg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
+   "source": "Sportschau",
+   "published": "2026-12-07T16:33:25Z",
+   "teaser": "Einen so großen Rückstand aufs rettende Ufer zu einem so frühen Zeitpunkt hat es seit Einführung der Drei-Punkte-Regel in der Bundesliga noch nicht gegeben. Union, Schalke und Gladbach stehen vor einer Mammutaufgabe.",
+   "clubs": [
+    87,
+    80,
+    9
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Antwerpen trennt sich von Compper - Mink muss bei Fortuna Köln gehen",
+   "title": "Antwerpen trennt sich von Compper - Holt Freiburg Ben Farhat schon im Winter?",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
-   "published": "2026-12-07T07:26:14Z",
+   "published": "2026-12-07T16:30:00Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
    "clubs": [
-    65
+    112
    ],
    "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/verstaerkung-fuer-gladbach-schroeders-kriterien-bei-der-suche-1278958/artikel",
+   "title": "Verstärkung für Gladbach: Schröders Kriterien bei der Suche",
+   "link": "https://www.kicker.de/verstaerkung-fuer-gladbach-schroeders-kriterien-bei-der-suche-1278958/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T14:43:01Z",
+   "teaser": "Der Kader von Borussia Mönchengladbach soll im Januar aufgebessert werden. Zwei Aspekte stehen beim Sportchef im Vordergrund.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/scp-kapitaen-wieder-wichtig-goetze-empfiehlt-sich-fuer-weitere-startelf-einsaetze-1278874/artikel",
+   "title": "SCP-Kapitän wieder wichtig: Götze empfiehlt sich für weitere Startelf-Einsätze",
+   "link": "https://www.kicker.de/scp-kapitaen-wieder-wichtig-goetze-empfiehlt-sich-fuer-weitere-startelf-einsaetze-1278874/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T14:27:06Z",
+   "teaser": "Zum Aufsteigerduell mit der SV Elversberg muss Trainer Ralf Kettemann sein Team umstellen. Ein deutliches Angebot für einen Job in der Mannschaft gab zuletzt einer der erfahrensten Spieler im Kader ab.",
+   "clubs": [
+    31,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-rettig-kritisiert-hoeness-im-umgang-mit-musiala-empathielos-102.html",
+   "title": "DFB-Boss kritisiert Hoeneß im Umgang mit Musiala",
+   "link": "https://www.sportschau.de/regional/br/br-rettig-kritisiert-hoeness-im-umgang-mit-musiala-empathielos-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-07T13:13:57Z",
+   "teaser": "Der Umgang des FC Bayern mit Jamal Musiala sorgt für Kritik. Der scheidende DFB-Boss Andreas Rettig nimmt besonders Uli Hoeneß in die Pflicht. Zudem berichtet er von einem \"Zwischenfall\" bei Musiala während der WM.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video",
+   "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
+   "link": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video",
+   "source": "kicker",
+   "published": "2026-12-07T11:23:00Z",
+   "teaser": "Sinan Kurt galt einst als eines der größten Talente Deutschlands, doch nach seinem frühen Wechsel zum FC Bayern ging es für den heute 30-Jährigen schnell wieder bergab. Heute leitet er eine Fußball-Schule, wo ihn der kicker zum Interview …",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/in-badelatschen-auf-den-grossglockner-wie-huetter-in-frankfurt-grosses-vollbringt-1278337/artikel",
+   "title": "In Badelatschen auf den Großglockner: Wie Hütter in Frankfurt Großes vollbringt",
+   "link": "https://www.kicker.de/in-badelatschen-auf-den-grossglockner-wie-huetter-in-frankfurt-grosses-vollbringt-1278337/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T10:11:30Z",
+   "teaser": "Adi Hütters Rückkehr nach Frankfurt erweist sich für die Eintracht als Glücksfall. Der erfahrene Trainer vollbringt seit dem Sommer Großes, indem er der Mannschaft eine klare Handschrift verpasst, Intensität vermittelt und dafür sorgt …",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-deniz-undav-mit-beichte-es-faellt-mir-sehr-schwer-zu-lachen-100.html",
+   "title": "Stuttgarts Deniz Undav: \"Fällt mir sehr schwer, zu lachen\"",
+   "link": "https://www.sportschau.de/regional/swr/swr-deniz-undav-mit-beichte-es-faellt-mir-sehr-schwer-zu-lachen-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-07T10:09:10Z",
+   "teaser": "Nach der deutlichen Pleite des VfB Stuttgart bei der SV Elversberg zeigt sich Deniz Undav niedergeschlagen und erstaunlich offen.",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/rettig-offenbart-musiala-vorfall-waehrend-der-wm-und-attackiert-bayern-bosse-1278800/artikel",
+   "title": "Rettig offenbart Musiala-Vorfall während der WM und attackiert Bayern-Bosse",
+   "link": "https://www.kicker.de/rettig-offenbart-musiala-vorfall-waehrend-der-wm-und-attackiert-bayern-bosse-1278800/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T08:01:26Z",
+   "teaser": "Andreas Rettig hat die Verantwortlichen des FC Bayern für ihren Umgang mit Jamal Musiala \"bewusst drastisch\" kritisiert - und einen Zwischenfall bei der WM 2026 preisgegeben.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-und-die-torbilanz-des-grauens-100.html",
+   "title": "Schalke 04 und die Torbilanz des Grauens",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-und-die-torbilanz-des-grauens-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-07T06:38:00Z",
+   "teaser": "Der FC Schalke 04 hat auch im Revierderby gegen Borussia Dortmund keinen Treffer erzielt. So ist der Abstieg nicht zu verhindern.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/geburtstag-zwei-tore-drei-punkte-futkeu-hat-wagners-fruehen-hinweis-genutzt-1278740/artikel",
@@ -252,7 +418,7 @@
    "link": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
    "source": "Sportschau",
    "published": "2026-12-06T23:00:16Z",
-   "teaser": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewchselte Torjäger Patrik Schick",
+   "teaser": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewechselte Torjäger Patrik Schick",
    "clubs": [
     6,
     87
@@ -433,6 +599,19 @@
    "clubs": [
     7,
     9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
+   "title": "Die \"Wagner raus\"-Rufe sind zurück",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T19:21:00Z",
+   "teaser": "Auf das Pokalaus folgt die Niederlage in Augsburg: Der 1. FC Köln zeigt sich zwar verbessert, überzeugt aber nicht alle Anhänger.",
+   "clubs": [
+    95,
+    65
    ],
    "transfer": false
   },
@@ -649,7 +828,7 @@
    "title": "Schicks große Chance auf die Torjägerkanone",
    "link": "https://www.sportschau.de/regional/wdr/wdr-schicks-grosse-chance-auf-die-torjaegerkanone-100.html",
    "source": "Sportschau",
-   "published": "2026-12-06T12:44:18Z",
+   "published": "2026-12-06T12:29:00Z",
    "teaser": "So treffsicher war Patrik Schick lange nicht. Schnappt sich der Leverkusener in dieser Saison endlich auch die Torjägerkanone?",
    "clubs": [
     6
@@ -1037,19 +1216,6 @@
    "clubs": [
     6,
     87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
-   "title": "Die \"Wagner raus\"-Rufe sind zurück",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T19:21:00Z",
-   "teaser": "Auf das Pokalaus folgt die Niederlage in Augsburg: Der 1. FC Köln zeigt sich zwar verbessert, überzeugt aber nicht alle Anhänger.",
-   "clubs": [
-    95,
-    65
    ],
    "transfer": false
   },
@@ -2362,159 +2528,6 @@
     7,
     9
    ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/daghim-tempo-allein-ist-nicht-genug-1277074/artikel",
-   "title": "Daghim: Tempo allein ist nicht genug",
-   "link": "https://www.kicker.de/daghim-tempo-allein-ist-nicht-genug-1277074/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T10:44:49Z",
-   "teaser": "Nach einem überzeugenden Saisonstart hat Hoffenheims Flügelflitzer Adam Daghim stark nachgelassen. Der Däne wird zwar als schnellster Spieler der Bundesliga gelistet, doch der 21-Jährige bringt seine größte Stärke derzeit nur unzureichend …",
-   "clubs": [
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nilsson-erklaert-sich-nach-folgenschwerem-foul-an-urbig-1277096/artikel",
-   "title": "Nilsson erklärt sich nach folgenschwerem Foul an Urbig",
-   "link": "https://www.kicker.de/nilsson-erklaert-sich-nach-folgenschwerem-foul-an-urbig-1277096/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T10:10:18Z",
-   "teaser": "Bayern-Keeper Jonas Urbig musste am Dienstag nach einem Foul von Gustaf Nilsson ausgewechselt werden. Jetzt spricht der Hertha-Stürmer über sein Einsteigen.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/urbig-erleidet-schaedelprellung-1277071/artikel",
-   "title": "Urbig erleidet Schädelprellung",
-   "link": "https://www.kicker.de/urbig-erleidet-schaedelprellung-1277071/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T10:08:57Z",
-   "teaser": "Jonas Urbig war nach dem DFB-Pokal-Achtelfinale das nächste Sorgenkind beim FC Bayern. Jetzt gab der Rekordmeister eine Diagnose bekannt.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-haareziehen-kimmich-lange-gesperrt-fcb-legt-einspruch-ein-102.html",
-   "title": "Bayerns Ersatz-Kapitän Joshua Kimmich für drei Spiele gesperrt",
-   "link": "https://www.sportschau.de/regional/br/br-haareziehen-kimmich-lange-gesperrt-fcb-legt-einspruch-ein-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-02T08:36:36Z",
-   "teaser": "Der FC Bayern muss für drei Bundesliga-Spiele auf Joshua Kimmich verzichten. Das Sportgericht des DFB hat die Sperre im Zuge der Roten Karte gegen den Hamburger SV am Dienstag verkündet.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ulreich-vom-stuermer-ein-unding-so-reinzugehen-1277060/video",
-   "title": "Ulreich: \"Vom Stürmer ein Unding, so reinzugehen\"",
-   "link": "https://www.kicker.de/ulreich-vom-stuermer-ein-unding-so-reinzugehen-1277060/video",
-   "source": "kicker",
-   "published": "2026-12-02T08:32:09Z",
-   "teaser": "Unverhofft kam Sven Ulreich zu einem weiteren Einsatz im Bayern-Tor, nachdem Jonas Urbig verletzt ausgewechselt werden musste. Im Interview sprach der Routinier einerseits über das Foul, andererseits über die außergewöhnliche …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/energiebuendel-tietz-ist-auch-als-zweite-wahl-die-nummer-1-1276900/artikel",
-   "title": "\"Energiebündel\" Tietz ist auch als zweite Wahl die Nummer 1",
-   "link": "https://www.kicker.de/energiebuendel-tietz-ist-auch-als-zweite-wahl-die-nummer-1-1276900/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T05:13:24Z",
-   "teaser": "Trotz Leistungsdellen ist sein Wert für Mainz enorm: Phillip Tietz demonstriert eindrucksvoll, was einen Führungsspieler ausmacht.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zwillingspower-fuehrt-zum-tor-eine-ganz-besondere-koproduktion-1276648/video",
-   "title": "Zwillingspower führt zum Tor: Eine ganz besondere Koproduktion",
-   "link": "https://www.kicker.de/zwillingspower-fuehrt-zum-tor-eine-ganz-besondere-koproduktion-1276648/video",
-   "source": "kicker",
-   "published": "2026-12-01T23:01:00Z",
-   "teaser": "Praktisch, so Zwillinge: Während einer im Mittelfeld den Ball abfängt, kann der andere vorne durchbrechen und treffen. Im zweiten Türchen unseres Video-Adventskalenders zeigen wir, wie so eine Situation in der Bundesliga aussehen kann.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel",
-   "title": "DFB sperrt Kimmich für drei Ligaspiele - Bayern legt Einspruch ein",
-   "link": "https://www.kicker.de/dfb-sperrt-kimmich-fuer-drei-ligaspiele-bayern-legt-einspruch-ein-1276543/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T22:15:00Z",
-   "teaser": "Dass Joshua Kimmich dem FC Bayern nach seiner unnötigen Roten Karte eine Weile fehlen würde, war klar. Am Dienstag hat das DFB-Sportgericht nun das genaue Strafmaß festgelegt - gegen das die Münchner vorgehen wollen.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nicht-wuerdig-verbale-ohrfeigen-nach-koelner-blamage-in-kiel-1276948/artikel",
-   "title": "\"Nicht würdig\": Verbale Ohrfeigen nach Kölner Blamage in Kiel",
-   "link": "https://www.kicker.de/nicht-wuerdig-verbale-ohrfeigen-nach-koelner-blamage-in-kiel-1276948/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T20:00:00Z",
-   "teaser": "Fünf Gegentore schluckt der 1. FC Köln im DFB-Pokal-Achtelfinale bei Holstein Kiel und lässt sich vom Zweitligisten zeitweise vorführen. Das sorgt für deutliche Kritik seitens der Verantwortlichen.",
-   "clubs": [
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schwere-muskelverletzung-mainz-muss-lange-auf-potulski-verzichten-1276901/artikel",
-   "title": "Schwere Muskelverletzung: Mainz muss lange auf Potulski verzichten",
-   "link": "https://www.kicker.de/schwere-muskelverletzung-mainz-muss-lange-auf-potulski-verzichten-1276901/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T15:45:33Z",
-   "teaser": "Kacper Potulski fällt für längere Zeit aus. Der Defensivmann vom 1. FSV Mainz 05 hat sich eine schwere Muskelverletzung zugezogen.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ist-die-drei-spiele-sperre-fuer-kimmich-angemessen-1276892/artikel",
-   "title": "Ist die Drei-Spiele-Sperre für Kimmich angemessen?",
-   "link": "https://www.kicker.de/ist-die-drei-spiele-sperre-fuer-kimmich-angemessen-1276892/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T15:01:24Z",
-   "teaser": "Das Sportgericht des DFB hat Joshua Kimmich für drei Meisterschaftsspiele gesperrt, der FC Bayern muss damit in der Bundesliga bis zur Winterpause ohne den Kapitän auskommen. Hältst du die Strafe für angemessen?",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/rote-sge-zahlen-was-passierte-mit-der-halben-milliarde-aus-kroesches-spielerverkaeufen-1276793/artikel",
-   "title": "Rote SGE-Zahlen: Was passierte mit der halben Milliarde aus Krösches Spielerverkäufen?",
-   "link": "https://www.kicker.de/rote-sge-zahlen-was-passierte-mit-der-halben-milliarde-aus-kroesches-spielerverkaeufen-1276793/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T14:22:37Z",
-   "teaser": "Eintracht-Finanzvorstand Julien Zamberk präsentierte am Dienstag die Finanzkennzahlen zur Saison 2025/26 mit einem neuen Rekordumsatz. Zudem legte er dar, weshalb der langjährige Sportvorstand Markus Krösche in seiner Amtszeit genau …",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/comeback-in-der-u-19-drei-gruende-warum-eichhorn-bei-bayer-noch-warten-muss-1276775/artikel",
-   "title": "Comeback in der U 19: Drei Gründe, warum Eichhorn bei Bayer noch warten muss",
-   "link": "https://www.kicker.de/comeback-in-der-u-19-drei-gruende-warum-eichhorn-bei-bayer-noch-warten-muss-1276775/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T12:19:18Z",
-   "teaser": "Im Testspiel der U 19 gegen Stade Reims gibt Kennet Eichhorn sein Comeback. Zu einem ernsthaften Einsatz in der Liga ist der Weg für das Top-Talent nach einer Stoffwechselstörung aber verständlicherweise noch weit.",
-   "clubs": [],
    "transfer": false
   }
  ]
