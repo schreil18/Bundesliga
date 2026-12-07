@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:06:23Z",
+ "updated": "2026-12-07T07:57:08Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,18 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Antwerpen trennt sich von Compper - Mink muss bei Fortuna Köln gehen",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-07T07:26:14Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    65
+   ],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/geburtstag-zwei-tore-drei-punkte-futkeu-hat-wagners-fruehen-hinweis-genutzt-1278740/artikel",
    "title": "\"Geburtstag, zwei Tore, drei Punkte\": Futkeu hat Wagners frühen Hinweis genutzt",
@@ -38,20 +50,6 @@
    "clubs": [
     6,
     87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
-   "title": "Glück und Guirassy: BVB gewinnt Revierderby auf Schalke",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:03Z",
-   "teaser": "Schalke zeigt nach dem Paderborn-Debakel eine starke Reaktion. Das Derby geht aber an den BVB, der damit wieder Spitzenreiter ist.",
-   "clubs": [
-    7,
-    9,
-    31
    ],
    "transfer": false
   },
@@ -135,7 +133,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-   "title": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
+   "title": "Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
    "link": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
    "source": "Sportschau",
    "published": "2026-12-06T23:01:00Z",
@@ -155,6 +153,18 @@
    "teaser": "Starke erste Halbzeit, dann ein eklatanter Leistungsabfall: Dortmund kommt zu der Erkenntnis, dass allein der Derbysieg zählt.",
    "clubs": [
     7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/als-die-nummer-7-ganz-gelsenkirchen-verzauberte-1277882/video",
+   "title": "Als die Nummer 7 ganz Gelsenkirchen verzauberte",
+   "link": "https://www.kicker.de/als-die-nummer-7-ganz-gelsenkirchen-verzauberte-1277882/video",
+   "source": "kicker",
+   "published": "2026-12-06T23:01:00Z",
+   "teaser": "Die Rückennummer 7 stand auf Schalke einmal für pure Eleganz. Im siebten Türchen unseres Video-Adventskalenders zeigen wir, warum.",
+   "clubs": [
+    9
    ],
    "transfer": false
   },
@@ -338,8 +348,21 @@
    "transfer": false
   },
   {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
+   "title": "Gladbach und die Bedeutungslosigkeit einer Führung",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T21:00:00Z",
+   "teaser": "Alles wie immer bei Borussia Mönchengladbach: In Leverkusen spielte das Team lange gut, führte und verlor dennoch.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/muslic-ich-leide-genauso-wie-sehr-sehr-viele-schalker-1278689/video",
-   "title": "Muslic: \"Ich leide genauso, wie sehr, sehr viele Schalker\"",
+   "title": "Muslic: \"Ich leide genauso wie sehr, sehr viele Schalker\"",
    "link": "https://www.kicker.de/muslic-ich-leide-genauso-wie-sehr-sehr-viele-schalker-1278689/video",
    "source": "kicker",
    "published": "2026-12-06T20:59:13Z",
@@ -440,6 +463,19 @@
    "transfer": true
   },
   {
+   "id": "https://www.kicker.de/muslic-deutlich-wir-muessen-vorne-was-machen-1278579/artikel",
+   "title": "Muslic deutlich: \"Wir müssen vorne was machen\"",
+   "link": "https://www.kicker.de/muslic-deutlich-wir-muessen-vorne-was-machen-1278579/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T18:49:36Z",
+   "teaser": "Schalke 04 hat das Revierderby gegen den BVB verloren - und dennoch war die Stimmung nicht gänzlich am Boden. Trainer Miron Muslic sprach aber auch das größte Problem der Knappen an, während Youri Mulder Wintertransfers ankündigte.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": true
+  },
+  {
    "id": "https://www.kicker.de/das-wird-aufzuarbeiten-sein-bvb-gewinnt-revierderby-auf-schalke-1278609/video",
    "title": "\"Das wird aufzuarbeiten sein\": BVB gewinnt Revierderby auf Schalke",
    "link": "https://www.kicker.de/das-wird-aufzuarbeiten-sein-bvb-gewinnt-revierderby-auf-schalke-1278609/video",
@@ -449,6 +485,20 @@
    "clubs": [
     7,
     9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
+   "title": "Glück und Guirassy: BVB gewinnt Revierderby auf Schalke",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T18:46:00Z",
+   "teaser": "Schalke zeigt nach dem Paderborn-Debakel eine starke Reaktion. Das Derby geht aber an den BVB, der damit wieder Spitzenreiter ist.",
+   "clubs": [
+    7,
+    9,
+    31
    ],
    "transfer": false
   },
@@ -948,19 +998,6 @@
    "clubs": [
     1635,
     81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
-   "title": "Gladbach und die Bedeutungslosigkeit einer Führung",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T19:26:00Z",
-   "teaser": "Alles wie immer bei Borussia Mönchengladbach: In Leverkusen spielte das Team lange gut, führte und verlor dennoch.",
-   "clubs": [
-    6,
-    87
    ],
    "transfer": false
   },
@@ -1832,18 +1869,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Sergio Ramos ein Thema in Bergamo? - Bayern spricht mit Güther",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T07:24:02Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
    "id": "https://www.kicker.de/vier-minuten-die-in-die-bundesliga-geschichte-eingingen-1276959/video",
    "title": "Vier Minuten, die in die Bundesliga-Geschichte eingingen",
    "link": "https://www.kicker.de/vier-minuten-die-in-die-bundesliga-geschichte-eingingen-1276959/video",
@@ -2490,31 +2515,6 @@
    "published": "2026-12-01T12:19:18Z",
    "teaser": "Im Testspiel der U 19 gegen Stade Reims gibt Kennet Eichhorn sein Comeback. Zu einem ernsthaften Einsatz in der Liga ist der Weg für das Top-Talent nach einer Stoffwechselstörung aber verständlicherweise noch weit.",
    "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-medizinischem-notfall-bvb-fan-verstorben-1276815/artikel",
-   "title": "Nach medizinischem Notfall: BVB-Fan verstorben",
-   "link": "https://www.kicker.de/nach-medizinischem-notfall-bvb-fan-verstorben-1276815/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T11:34:00Z",
-   "teaser": "Das Bundesliga-Spitzenspiel zwischen Borussia Dortmund und Bayer Leverkusen wurde von einem medizinischen Notfall überschattet. Wie der BVB nun bekannt gab, ist der betroffene Fan verstorben.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-muss-eine-waffe-sein-wo-matanovic-gleichauf-mit-haaland-ist-1276755/artikel",
-   "title": "\"Das muss eine Waffe sein\": Wo Matanovic gleichauf mit Haaland ist",
-   "link": "https://www.kicker.de/das-muss-eine-waffe-sein-wo-matanovic-gleichauf-mit-haaland-ist-1276755/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T10:57:00Z",
-   "teaser": "Auch, weil sich in einem Aspekt des Spiels sein Mindset geändert hat, performt Freiburgs Stürmer Igor Matanovic zuletzt auf starkem Niveau. In einer Kategorie teilt er sich in den Top-5-Ligen sogar den Bestwert mit dem Superstar von …",
-   "clubs": [
-    112
-   ],
    "transfer": false
   }
  ]
