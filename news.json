@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:47:46Z",
+ "updated": "2026-12-07T00:06:23Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,469 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/geburtstag-zwei-tore-drei-punkte-futkeu-hat-wagners-fruehen-hinweis-genutzt-1278740/artikel",
+   "title": "\"Geburtstag, zwei Tore, drei Punkte\": Futkeu hat Wagners frühen Hinweis genutzt",
+   "link": "https://www.kicker.de/geburtstag-zwei-tore-drei-punkte-futkeu-hat-wagners-fruehen-hinweis-genutzt-1278740/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T23:30:00Z",
+   "teaser": "Des einen Leid ist des anderen Freud. Dieses umgedrehte Sprichwort traf an diesem Sonntag auf Noel Futkeu zu. Das Elversberger Geburtstagskind schwang sich inmitten der Stuttgarter Slapstick-Einlagen zum großen Strahlemann auf. Lob und …",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
+   "title": "Schick trifft drei Mal ins Gladbacher Herz",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:04Z",
+   "teaser": "Borussia Mönchengladbach verpasst in Leverkusen greifbare Punkte. Gastgeber Bayer wachte extrem spät auf - dank der Einwechslung von Patrick Schick.",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
+   "title": "Glück und Guirassy: BVB gewinnt Revierderby auf Schalke",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:03Z",
+   "teaser": "Schalke zeigt nach dem Paderborn-Debakel eine starke Reaktion. Das Derby geht aber an den BVB, der damit wieder Spitzenreiter ist.",
+   "clubs": [
+    7,
+    9,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+   "title": "Ulreich rettet die Bayern gegen starke Paderborner",
+   "link": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:03Z",
+   "teaser": "Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
+   "clubs": [
+    40,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+   "title": "Frankfurt schlägt Bremen und schleicht sich oben ran",
+   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:02Z",
+   "teaser": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
+   "title": "Kölner Patzer verhelfen Augsburg zum Sieg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:02Z",
+   "teaser": "Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
+   "clubs": [
+    95,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
+   "title": "Hamburger SV crasht Thorups Debüt bei Union Berlin",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:01Z",
+   "teaser": "Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
+   "clubs": [
+    80,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
+   "title": "Mainz stoppt Leipzigs Ballermänner",
+   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:01Z",
+   "teaser": "Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
+   "clubs": [
+    1635,
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
+   "title": "Hoffenheim punktet beim Top-Team aus Freiburg",
+   "link": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:01Z",
+   "teaser": "Im Baden-Württemberg-Duell zwischen dem SC Freiburg und der TSG Hoffenheim gibt es Highlights am Fließband - einen Sieger gibt es aber nicht.",
+   "clubs": [
+    112,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
+   "title": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
+   "link": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:00Z",
+   "teaser": "Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-beim-bvb-zaehlt-nur-der-derbysieg-100.html",
+   "title": "Beim BVB zählt nur der Derbysieg",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-beim-bvb-zaehlt-nur-der-derbysieg-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:01:00Z",
+   "teaser": "Starke erste Halbzeit, dann ein eklatanter Leistungsabfall: Dortmund kommt zu der Erkenntnis, dass allein der Derbysieg zählt.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-schlaegt-bremen-und-bleibt-auf-kurs-europa,video-bundesliga-eintracht-frankfurt-werder-bremen-zusammenfassung-100.html",
+   "title": "Frankfurt schlägt Bremen und bleibt auf Kurs Europa",
+   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-schlaegt-bremen-und-bleibt-auf-kurs-europa,video-bundesliga-eintracht-frankfurt-werder-bremen-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:49Z",
+   "teaser": "Eintracht Frankfurt schnuppert weiter Europapokalluft. Nach 0:1-Rückstand in der Anfangsphase bringt ausgerechnet ein Bremer Eigentor den Wendepunkt.",
+   "clubs": [
+    91,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-bayerns-zittersieg-gegen-paderborn,video-bundesliga-fc-bayern-muenchen-sc-paderborn-zusammenfassung-100.html",
+   "title": "Ulreich rettet Bayerns Zittersieg gegen Paderborn",
+   "link": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-bayerns-zittersieg-gegen-paderborn,video-bundesliga-fc-bayern-muenchen-sc-paderborn-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:42Z",
+   "teaser": "Die Bayern haben sich gegen einen frechen Aufsteiger aus Paderborn vor allem dank ihres dritten Torwarts zu einem knappen Sieg gearbeitet.",
+   "clubs": [
+    40,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-ueberrumpelt-leipzig-zum-schluss,video-bundesliga-rb-leipzig-fsv-mainz-05-zusammenfassung-100.html",
+   "title": "Mainz überrumpelt Leipzig zum Schluss",
+   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-ueberrumpelt-leipzig-zum-schluss,video-bundesliga-rb-leipzig-fsv-mainz-05-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:37Z",
+   "teaser": "Der 1.FSV Mainz 05 bleibt der Angstgegner von RB Leipzig und durch den Auswärtssieg auch im fünften Gastspiel in Folge in Leipzig ohne Niederlage.",
+   "clubs": [
+    1635,
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hsv-mit-lucky-punch-bei-union-berlin,video-bundesliga-1-fc-union-berlin-hamburger-sv-zusammenfassung-100.html",
+   "title": "HSV mit Lucky Punch bei Union Berlin",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hsv-mit-lucky-punch-bei-union-berlin,video-bundesliga-1-fc-union-berlin-hamburger-sv-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:35Z",
+   "teaser": "Beim Debüt von Trainer Jess Thorup kassiert Union Berlin in der Bundesliga gegen den Hamburger SV in der Nachspielzeit den K.o.",
+   "clubs": [
+    80,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-zittert-sich-zum-derbysieg,video-bundesliga-schalke-04-borussia-dortmund-zusammenfassung-100.html",
+   "title": "Borussia Dortmund zittert sich zum Derbysieg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-zittert-sich-zum-derbysieg,video-bundesliga-schalke-04-borussia-dortmund-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:32Z",
+   "teaser": "Der FC Schalke 04 bekommt im eigenen Stadion weiterhin keine Tore zustande. Borussia Dortmund \"bedankt\" sich im Revierderby dafür und nimmt durch ein frühes Tor den Sieg mit.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/koeln-schlaegt-sich-in-augsburg-selbst,video-bundesliga-fc-augsburg-1-fc-koeln-zusammenfassung-100.html",
+   "title": "Köln schlägt sich in Augsburg selbst",
+   "link": "https://www.sportschau.de/fussball/bundesliga/koeln-schlaegt-sich-in-augsburg-selbst,video-bundesliga-fc-augsburg-1-fc-koeln-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:31Z",
+   "teaser": "Ein Eigentor und ein abgefälschter Schuss besiegeln die späte Niederlage des 1. FC Köln in der Bundesliga beim FC Augsburg.",
+   "clubs": [
+    95,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
+   "title": "Schicks später Joker-Dreierpack schockt Gladbach",
+   "link": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:16Z",
+   "teaser": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewchselte Torjäger Patrik Schick",
+   "clubs": [
+    6,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/elversberg-duepiert-desolate-stuttgarter,video-bundesliga-sv-elversberg-vfb-stuttgart-zusammenfassung-100.html",
+   "title": "Elversberg düpiert desolate Stuttgarter",
+   "link": "https://www.sportschau.de/fussball/bundesliga/elversberg-duepiert-desolate-stuttgarter,video-bundesliga-sv-elversberg-vfb-stuttgart-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:11Z",
+   "teaser": "Die SV Elversberg feiert vor heimischer Kulisse einen Kantersieg gegen den VfB Stuttgart und profitiert dabei von der fehleranfälligen Defensive der Gäste.",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-nimmt-punkt-aus-freiburg-mit,video-bundesliga-sc-freiburg-tsg-1899-hoffenheim-zusammenfassung-100.html",
+   "title": "Hoffenheim nimmt Punkt aus Freiburg mit",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-nimmt-punkt-aus-freiburg-mit,video-bundesliga-sc-freiburg-tsg-1899-hoffenheim-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T23:00:07Z",
+   "teaser": "Der Erfolgslauf des SC Freiburg in der Bundesliga erhält im Südwest-Duell mit 1899 Hoffenheim einen kleinen Dämpfer.",
+   "clubs": [
+    112,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kovac-ueber-personelle-ausfaelle-ein-sehr-merkwuerdiges-spiel-1278735/artikel",
+   "title": "Kovac über personelle Ausfälle: \"Ein sehr merkwürdiges Spiel\"",
+   "link": "https://www.kicker.de/kovac-ueber-personelle-ausfaelle-ein-sehr-merkwuerdiges-spiel-1278735/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T22:53:52Z",
+   "teaser": "Nach dem Derbysieg über den FC Schalke 04 äußerte sich Dortmunds Trainer Niko Kovac zu den Ausfällen in seinem Team - und lobte vor allem einen kurzfristig eingesprungenen Spieler.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoeness-nicht-das-gefuehl-dass-wir-uns-die-dinge-zu-schoen-reden-1278738/video",
+   "title": "Hoeneß: \"Nicht das Gefühl, dass wir uns die Dinge zu schön reden\"",
+   "link": "https://www.kicker.de/hoeness-nicht-das-gefuehl-dass-wir-uns-die-dinge-zu-schoen-reden-1278738/video",
+   "source": "kicker",
+   "published": "2026-12-06T22:28:15Z",
+   "teaser": "Der VfB Stuttgart verliert in Elversberg mit 2:5 und ist noch immer nicht richtig in der Saison angekommen. Aus Sicht von Trainer Sebastian Hoeneß müssen die Probleme jetzt intern aufgearbeitet werden.",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/top-joker-mainzer-trio-und-retter-ulreich-die-kicker-elf-des-12-spieltags-1278656/slideshow",
+   "title": "Top-Joker, Mainzer Trio und Retter Ulreich: Die kicker-Elf des 12. Spieltags",
+   "link": "https://www.kicker.de/top-joker-mainzer-trio-und-retter-ulreich-die-kicker-elf-des-12-spieltags-1278656/slideshow",
+   "source": "kicker",
+   "published": "2026-12-06T21:47:28Z",
+   "teaser": "Einige Spieler haben es in dieser Bundesliga-Saison 2026/27 schon mehr als zweimal in die Auswahl der Spieltagsbesten geschafft. Die Elf des 12. Spieltags aber besteht nur aus Debütanten - darunter Sven Ulreich - und fünf Doppelpackern. …",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/drecksarbeit-mit-einem-laecheln-martel-sorgt-fuer-saisonrekord-1278285/artikel",
+   "title": "\"Drecksarbeit mit einem Lächeln\": Martel sorgt für Saisonrekord",
+   "link": "https://www.kicker.de/drecksarbeit-mit-einem-laecheln-martel-sorgt-fuer-saisonrekord-1278285/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T21:37:47Z",
+   "teaser": "Bei seinem erst dritten Startelfeinsatz für Mainz 05 hat Eric Martel eindrucksvoll gezeigt, dass er diesen Platz nicht mehr hergeben will. Unter anderem mit einem neuen Saisonrekord.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kovac-staerkt-seine-mannschaft-viel-glueck-ist-auch-koennen-1278698/video",
+   "title": "Kovac stärkt seine Mannschaft: \"Viel Glück ist auch Können\"",
+   "link": "https://www.kicker.de/kovac-staerkt-seine-mannschaft-viel-glueck-ist-auch-koennen-1278698/video",
+   "source": "kicker",
+   "published": "2026-12-06T21:17:44Z",
+   "teaser": "BVB-Trainer Niko Kovac spricht nach dem 1:0-Erfolg im Revierderby über die vielen knappen Spiele, die seine Mannschaft in dieser Saison bereits für sich entschieden hat, und bezeichnet dies als eine Qualität seines Teams.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/muslic-ich-leide-genauso-wie-sehr-sehr-viele-schalker-1278689/video",
+   "title": "Muslic: \"Ich leide genauso, wie sehr, sehr viele Schalker\"",
+   "link": "https://www.kicker.de/muslic-ich-leide-genauso-wie-sehr-sehr-viele-schalker-1278689/video",
+   "source": "kicker",
+   "published": "2026-12-06T20:59:13Z",
+   "teaser": "Schalke-Trainer Miron Muslic hadert mit der Chancenverwertung seiner Mannschaft. Auch beim 0:1 gegen den BVB gelang den Knappen wieder kein Treffer in der heimischen Veltins-Arena.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/undav-steht-intern-in-der-kritik-es-prasselt-viel-auf-mich-ein-1278668/artikel",
+   "title": "Undav steht intern in der Kritik: \"Es prasselt viel auf mich ein\"",
+   "link": "https://www.kicker.de/undav-steht-intern-in-der-kritik-es-prasselt-viel-auf-mich-ein-1278668/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T20:37:01Z",
+   "teaser": "Beim VfB Stuttgart rennen sie derzeit alle ihrer Form hinterher - allen voran Deniz Undav. Der Kapitän ließ jetzt durchblicken, dass er auch intern in der Kritik steht.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/leipzigs-problem-hinten-nicht-ganz-dicht-1278456/artikel",
+   "title": "Leipzigs Problem: Hinten nicht ganz dicht",
+   "link": "https://www.kicker.de/leipzigs-problem-hinten-nicht-ganz-dicht-1278456/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T20:28:13Z",
+   "teaser": "Die 1:3-Heimniederlage gegen den FSV Mainz 05 hat auch aufgezeigt, dass bei RB Leipzig die Balance zwischen Offensive und Defensive noch optimiert werden muss.",
+   "clubs": [
+    1635,
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wo-thorup-aktuell-besonders-gefragt-ist-1278420/artikel",
+   "title": "Wo Thorup aktuell besonders gefragt ist",
+   "link": "https://www.kicker.de/wo-thorup-aktuell-besonders-gefragt-ist-1278420/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T20:10:44Z",
+   "teaser": "Der Auftritt von Union Berlin am Samstag war vernünftig, aber einmal mehr sprangen keine Punkte heraus. Die Misere hat viel mit dem fehlenden Selbstvertrauen zu tun - und was dieses auslöst.",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoeness-das-werde-ich-ganz-sicher-nicht-tun-1278611/artikel",
+   "title": "Hoeneß: \"Das werde ich ganz sicher nicht tun\"",
+   "link": "https://www.kicker.de/hoeness-das-werde-ich-ganz-sicher-nicht-tun-1278611/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T20:06:50Z",
+   "teaser": "Mit einem Sieg bei Aufsteiger SV Elversberg hätte der VfB Stuttgart seinen Blick vorsichtig weiter nach oben richten können. Stattdessen stand eine 2:5-Pleite, die sich die Schwaben nach einer enttäuschenden Vorstellung größtenteils selbst …",
+   "clubs": [
+    16,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wir-sind-keine-muelleimer-muslic-wird-nach-becherwurf-gegen-kovac-deutlich-1278650/video",
+   "title": "\"Wir sind keine Mülleimer\": Muslic wird nach Becherwurf gegen Kovac deutlich",
+   "link": "https://www.kicker.de/wir-sind-keine-muelleimer-muslic-wird-nach-becherwurf-gegen-kovac-deutlich-1278650/video",
+   "source": "kicker",
+   "published": "2026-12-06T19:43:36Z",
+   "teaser": "Nach dem Revierderby äußern sich Schalke-Coach Miron Muslic und BVB-Trainer Niko Kovac zum Becherwurf gegen den Übungsleiter der Schwarz-Gelben und finden dabei deutliche Worte.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fuenf-verletzte-bei-ausschreitungen-vor-revierderby-polizei-ermittelt-1278593/artikel",
+   "title": "Fünf Verletzte bei Ausschreitungen vor Revierderby - Polizei ermittelt",
+   "link": "https://www.kicker.de/fuenf-verletzte-bei-ausschreitungen-vor-revierderby-polizei-ermittelt-1278593/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T18:56:00Z",
+   "teaser": "Vor Anpfiff des Revierderbys zwischen dem FC Schalke 04 und Borussia Dortmund ist es auf der Tribüne der Veltins-Arena zu gewalttätigen Ausschreitungen zwischen den rivalisierenden Fan-Lagern gekommen. Fünf Personen wurden verletzt, S04 …",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/muslic-geradeheraus-ganz-ehrlich-dann-weisst-du-woran-das-liegt-1278579/artikel",
+   "title": "Muslic geradeheraus: \"Ganz ehrlich, dann weißt du, woran das liegt\"",
+   "link": "https://www.kicker.de/muslic-geradeheraus-ganz-ehrlich-dann-weisst-du-woran-das-liegt-1278579/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T18:49:36Z",
+   "teaser": "Schalke 04 hat das Revierderby gegen den BVB verloren - und dennoch war die Stimmung nicht gänzlich am Boden. Trainer Miron Muslic sprach aber auch das größte Problem der Knappen an, während Youri Mulder Wintertransfers ankündigte.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/das-wird-aufzuarbeiten-sein-bvb-gewinnt-revierderby-auf-schalke-1278609/video",
+   "title": "\"Das wird aufzuarbeiten sein\": BVB gewinnt Revierderby auf Schalke",
+   "link": "https://www.kicker.de/das-wird-aufzuarbeiten-sein-bvb-gewinnt-revierderby-auf-schalke-1278609/video",
+   "source": "kicker",
+   "published": "2026-12-06T18:47:03Z",
+   "teaser": "Borussia Dortmund gewann das Revierderby auf Schalke mit 1:0. Die kicker-Reporter Patrick Kleinmann, Toni Lieto und Christian Woop analysieren die Partie gemeinsam.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kampf-gegen-die-panik-koeln-ringt-mit-sich-selbst-1278322/artikel",
+   "title": "Kampf gegen die Panik: Köln ringt mit sich selbst",
+   "link": "https://www.kicker.de/kampf-gegen-die-panik-koeln-ringt-mit-sich-selbst-1278322/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T18:38:08Z",
+   "teaser": "Erst das Pokaldebakel, nun die Niederlage in Augsburg: Beim 1. FC Köln liegt mancher Nerv schon wieder blank. Doch dem Traditionsklub täte eine nüchterne Betrachtung der Gesamtsituation gut.",
+   "clubs": [
+    95,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/weiter-erschreckend-harmlos-schalke-hadert-mit-der-abschlussschwaeche-1278534/artikel",
+   "title": "Weiter erschreckend harmlos: Schalke hadert mit der Abschlussschwäche",
+   "link": "https://www.kicker.de/weiter-erschreckend-harmlos-schalke-hadert-mit-der-abschlussschwaeche-1278534/artikel",
+   "source": "kicker",
+   "published": "2026-12-06T17:59:10Z",
+   "teaser": "Schalke 04 bäumt sich gegen den BVB am Ende auf, bekommt den Ball aber einfach nicht über die Linie. Das Chancenplus kann die Enttäuschung im Lager der Gelsenkirchener daher nur sehr bedingt lindern.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/live-trotz-0-3-hoeness-verzichtet-vorerst-auf-wechsel-1277227/artikel",
    "title": "LIVE! Trotz 0:3: Hoeneß verzichtet vorerst auf Wechsel",
@@ -51,20 +514,6 @@
    "clubs": [
     16,
     198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
-   "title": "BVB gewinnt Revierderby gegen Schalke mit Glück und Guirassy",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T16:27:53Z",
-   "teaser": "Schalke zeigt nach dem Paderborn-Debakel eine starke Reaktion. Das Revierderby geht dennoch an den BVB.",
-   "clubs": [
-    7,
-    9,
-    31
    ],
    "transfer": false
   },
@@ -166,6 +615,19 @@
    "teaser": "Patrik Schick schnürte am Samstag gegen Gladbach einen Dreierpack - erstmals aber als Joker. Dies gelang vor ihm 14 Spielern, einer schlug dabei gleich fünfmal zu.",
    "clubs": [
     87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-schade-aber-vielleicht-gerecht-sc-freiburg-zufrieden-mit-einem-punkt-gegen-hoffenheim-100.html",
+   "title": "\"Schade, aber vielleicht gerecht\" - SC Freiburg zufrieden nach Remis",
+   "link": "https://www.sportschau.de/regional/swr/swr-schade-aber-vielleicht-gerecht-sc-freiburg-zufrieden-mit-einem-punkt-gegen-hoffenheim-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-06T11:30:50Z",
+   "teaser": "Der SC Freiburg muss sich gegen die TSG Hoffenheim mit einem Punkt begnügen, ist nach einer anstrengenden Woche dennoch nicht unzufrieden.",
+   "clubs": [
+    112,
+    175
    ],
    "transfer": false
   },
@@ -490,19 +952,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-   "title": "Frankfurt schlägt Bremen und schleicht sich oben ran",
-   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T19:32:54Z",
-   "teaser": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
    "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
    "title": "Gladbach und die Bedeutungslosigkeit einer Führung",
    "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
@@ -647,32 +1096,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
-   "title": "Hamburger SV crasht Thorups Debüt bei Union Berlin",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T17:40:04Z",
-   "teaser": "Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
-   "clubs": [
-    80,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-   "title": "Kölner Patzer verhelfen Augsburg zum Sieg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T17:29:57Z",
-   "teaser": "Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
    "id": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
    "title": "Live hören: Eintracht Frankfurt gegen Werder Bremen - Bundesliga",
    "link": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
@@ -682,19 +1105,6 @@
    "clubs": [
     91,
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
-   "title": "Schick trifft drei Mal ins Gladbacher Herz",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T17:11:54Z",
-   "teaser": "Borussia Mönchengladbach verpasst in Leverkusen greifbare Punkte. Gastgeber Bayer wachte extrem spät auf - dank der Einwechslung von Patrick Schick.",
-   "clubs": [
-    6,
-    87
    ],
    "transfer": false
   },
@@ -746,32 +1156,6 @@
    "clubs": [
     91,
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
-   "title": "Mainz stoppt Leipzigs Ballermänner",
-   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T16:29:25Z",
-   "teaser": "Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
-   "title": "Hoffenheim punktet beim Top-Team aus Freiburg",
-   "link": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T16:26:14Z",
-   "teaser": "Im Baden-Württemberg-Duell zwischen dem SC Freiburg und der TSG Hoffenheim gibt es Highlights am Fließband - einen Sieger gibt es aber nicht.",
-   "clubs": [
-    112,
-    175
    ],
    "transfer": false
   },
@@ -1090,19 +1474,6 @@
    "source": "kicker",
    "published": "2026-12-04T21:53:07Z",
    "teaser": "Sven Ulreich überragte gegen den SC Paderborn und wurde von den Fans des FC Bayern entsprechend gefeiert. Aus München berichtet kicker-Reporter Mario Krischel.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
-   "title": "Ulreich rettet die Bayern gegen starke Paderborner",
-   "link": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-04T21:48:06Z",
-   "teaser": "Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
    "clubs": [
     40,
     31
@@ -2143,357 +2514,6 @@
    "teaser": "Auch, weil sich in einem Aspekt des Spiels sein Mindset geändert hat, performt Freiburgs Stürmer Igor Matanovic zuletzt auf starkem Niveau. In einer Kategorie teilt er sich in den Top-5-Ligen sogar den Bestwert mit dem Superstar von …",
    "clubs": [
     112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/erneuter-rueckschlag-karetsas-fehlt-dem-bvb-mindestens-im-pokal-1276474/artikel",
-   "title": "Erneuter Rückschlag: Karetsas fehlt dem BVB mindestens im Pokal",
-   "link": "https://www.kicker.de/erneuter-rueckschlag-karetsas-fehlt-dem-bvb-mindestens-im-pokal-1276474/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T10:01:36Z",
-   "teaser": "Die Leidensgeschichte von Konstantinos Karetsas will nicht aufhören. Nach zwei verletzungsbedingten Pausen zu Beginn der Saison muss Borussia Dortmund nun wieder auf den Griechen verzichten.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rbb/rbb-fussball-bundesliga-mit-thorup-will-union-die-zeit-zurueckdrehen-100.html",
-   "title": "Mit Thorup will Union die Zeit zurückdrehen",
-   "link": "https://www.sportschau.de/regional/rbb/rbb-fussball-bundesliga-mit-thorup-will-union-die-zeit-zurueckdrehen-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-01T09:22:48Z",
-   "teaser": "Jess Thorup ließ bei seiner Vorstellung keinen Zweifel daran, dass Union Berlin unter ihm wieder defensivstark agieren soll. Seine Statistik aus der Zeit in Augsburg deutet auf klassischen Union-Fußball.",
-   "clubs": [
-    95,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/heute-vor-drei-jahren-heuer-fernandes-absurdes-eigentor-im-stadtderby-1275417/video",
-   "title": "Heute vor drei Jahren: Heuer Fernandes' absurdes Eigentor im Stadtderby",
-   "link": "https://www.kicker.de/heute-vor-drei-jahren-heuer-fernandes-absurdes-eigentor-im-stadtderby-1275417/video",
-   "source": "kicker",
-   "published": "2026-12-01T09:22:43Z",
-   "teaser": "Der HSV ist in der Saison 2023/24 eine Mannschaft, die ganz nach Handschrift von Trainer Tim Walter mutig von hinten aufbauen will. Nur manchmal ist das mit dem Mut so eine Sache.",
-   "clubs": [
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hitzige-debatte-in-mainz-und-ein-ungehoerter-appell-gegen-die-spaltung-1276703/artikel",
-   "title": "Hitzige Debatte in Mainz - und ein ungehörter Appell gegen die Spaltung",
-   "link": "https://www.kicker.de/hitzige-debatte-in-mainz-und-ein-ungehoerter-appell-gegen-die-spaltung-1276703/artikel",
-   "source": "kicker",
-   "published": "2026-12-01T06:17:40Z",
-   "teaser": "Die umstrittenen Satzungsänderungen bei Mainz 05 werden abgelehnt. Doch die Diskussion und die Reaktionen offenbaren deutliche interne Gräben.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/der-kurioseste-platzverweis-der-bundesliga-1276637/video",
-   "title": "Der kurioseste Platzverweis der Bundesliga?",
-   "link": "https://www.kicker.de/der-kurioseste-platzverweis-der-bundesliga-1276637/video",
-   "source": "kicker",
-   "published": "2026-11-30T23:01:00Z",
-   "teaser": "Eine Nummer 1 hat einen Job: Tore verhindern. Im ersten Türchen unseres kicker-Adventskalenders zeigen wir, was passieren kann, wenn ein Torhüter stattdessen versucht, ein Tor zu erzielen.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/thorups-warnung-an-die-spieler-dann-kriegst-du-probleme-1276681/video",
-   "title": "Thorups Warnung an die Spieler: \"Dann kriegst du Probleme\"",
-   "link": "https://www.kicker.de/thorups-warnung-an-die-spieler-dann-kriegst-du-probleme-1276681/video",
-   "source": "kicker",
-   "published": "2026-11-30T21:03:50Z",
-   "teaser": "Der Däne Jess Thorup ist neuer Trainer von Union Berlin. Bei seiner Vorstellung hat er ein klares Bild von sich als Coach gezeichnet und den Spielern klare Grenzen gesteckt.",
-   "clubs": [
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/dank-conference-league-mainz-05-meldet-rekordumsatz-1276658/artikel",
-   "title": "Dank Conference League: Mainz 05 meldet Rekordumsatz",
-   "link": "https://www.kicker.de/dank-conference-league-mainz-05-meldet-rekordumsatz-1276658/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T20:08:44Z",
-   "teaser": "Auf der Mitgliederversammlung am Montagabend vermeldet Mainz 05 bei den Einnahmen eine Bestmarke. Der Gewinn 2025/26 bewegt sich knapp oberhalb der schwarzen Null.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoffenheimer-nickerchen-und-nackenschlaege-1276511/artikel",
-   "title": "Hoffenheimer Nickerchen und Nackenschläge",
-   "link": "https://www.kicker.de/hoffenheimer-nickerchen-und-nackenschlaege-1276511/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T19:33:17Z",
-   "teaser": "Die TSG Hoffenheim kassiert in nur 40 Minuten vier Gegentore, verliert das Spiel und einen weiteren Verteidiger. So kämpft Trainer Christian Ilzer gegen die Unwägbarkeiten und die drohende Krise an.",
-   "clubs": [
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/eine-vielschichtige-bvb-niederlage-mit-folgen-was-in-dieser-woche-auf-dem-spiel-steht-1276446/artikel",
-   "title": "Eine vielschichtige BVB-Niederlage mit Folgen: Was in dieser Woche auf dem Spiel steht",
-   "link": "https://www.kicker.de/eine-vielschichtige-bvb-niederlage-mit-folgen-was-in-dieser-woche-auf-dem-spiel-steht-1276446/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T18:19:40Z",
-   "teaser": "Die Aufarbeitung der ersten Liganiederlage von Borussia Dortmund ist kompliziert, denn allein mit Schiedsrichterkritik ist sie nicht zu erklären. Nun wartet auf den Klub eine ganz sensible Woche, die bereits über die Wertung der BVB-Saison …",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/herthas-adewumi-im-eins-gegen-eins-zum-eckpfeiler-1276538/artikel",
-   "title": "Herthas Adewumi: Im Eins-gegen-eins zum Eckpfeiler",
-   "link": "https://www.kicker.de/herthas-adewumi-im-eins-gegen-eins-zum-eckpfeiler-1276538/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T17:45:44Z",
-   "teaser": "Am Dienstag gastiert Hertha BSC im Achtelfinale des DFB-Pokals beim FC Bayern München. Dabei setzt Trainer Stefan Leitl auch auf die zuletzt so überzeugende Offensive und damit auch auf Oluwaseun Adewumi, der mittlerweile eine wichtige …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/umfrage-gehoert-pyrotechnik-fuer-dich-zur-fankultur-1275632/artikel",
-   "title": "Umfrage: Gehört Pyrotechnik für dich zur Fankultur?",
-   "link": "https://www.kicker.de/umfrage-gehoert-pyrotechnik-fuer-dich-zur-fankultur-1275632/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T17:00:00Z",
-   "teaser": "Das Thema Pyrotechnik sorgt für gespaltene Meinungen. Gerade in den Ultra-Szenen heißt es immer wieder, dass sie zur Fankultur dazugehört. Wie denkst du darüber?",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/eine-herkulesaufgabe-wo-thorup-bei-union-als-erstes-anpacken-moechte-1276619/video",
-   "title": "\"Eine Herkulesaufgabe\": Wo Thorup bei Union als Erstes anpacken möchte",
-   "link": "https://www.kicker.de/eine-herkulesaufgabe-wo-thorup-bei-union-als-erstes-anpacken-moechte-1276619/video",
-   "source": "kicker",
-   "published": "2026-11-30T15:31:38Z",
-   "teaser": "Jess Thorup ist der neue Coach bei Union Berlin. kicker-Reporter Jannis Klimburg war bei der ersten Pressekonferenz dabei und teilt seinen ersten Eindruck des Neuen an der Seitenlinie.",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/thorup-ich-werde-nicht-der-beste-freund-der-spieler-sein-1276585/artikel",
-   "title": "Thorup: \"Ich werde nicht der beste Freund der Spieler sein\"",
-   "link": "https://www.kicker.de/thorup-ich-werde-nicht-der-beste-freund-der-spieler-sein-1276585/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T15:12:22Z",
-   "teaser": "Union Berlins neuer Trainer Jess Thorup erklärt, wie er in erster Instanz sein Team wieder auf Kurs bringen möchte. Das Engagement in Köpenick hatte offenbar eine längere Vorlaufzeit.",
-   "clubs": [
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/bundesliga-tabelle-sorgt-fuer-novum-1276476/artikel",
-   "title": "Bundesliga-Tabelle sorgt für Novum",
-   "link": "https://www.kicker.de/bundesliga-tabelle-sorgt-fuer-novum-1276476/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T15:12:19Z",
-   "teaser": "Nach dem Leverkusener Sieg in Dortmund ringen gleich fünf Teams Kopf an Kopf um Platz 1. Das gab es so spät in einer Bundesliga-Saison noch nie.",
-   "clubs": [
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel",
-   "title": "\"Erwartungen mehr als erfüllt\": Maza verlängert bei Bayer bis 2031",
-   "link": "https://www.kicker.de/erwartungen-mehr-als-erfuellt-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T14:44:30Z",
-   "teaser": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04 Leverkusen vorzeitig um ein weiteres Jahr. Der neue Kontrakt läuft bis 2031.",
-   "clubs": [
-    6
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/werder-verurteilt-rassistische-vorfaelle-und-koerperliche-uebergriffe-1276589/artikel",
-   "title": "Werder verurteilt rassistische Vorfälle und körperliche Übergriffe",
-   "link": "https://www.kicker.de/werder-verurteilt-rassistische-vorfaelle-und-koerperliche-uebergriffe-1276589/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T14:20:24Z",
-   "teaser": "Beim 3:3 von Werder Bremen gegen Borussia Mönchengladbach kam es im Weserstadion zu rassistischen Vorfällen und körperlichen Übergriffen. Die Norddeutschen verurteilen das und sind an der Aufarbeitung dran.",
-   "clubs": [
-    87,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/paderborns-tigges-bestaetigt-krasse-ansage-mit-qualitativ-hochwertigen-momenten-1276540/artikel",
-   "title": "Paderborns Tigges bestätigt \"krasse Ansage\" mit \"qualitativ hochwertigen Momenten\"",
-   "link": "https://www.kicker.de/paderborns-tigges-bestaetigt-krasse-ansage-mit-qualitativ-hochwertigen-momenten-1276540/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T13:43:33Z",
-   "teaser": "Der Sportchef lobt seine Leidenschaft, der Trainer seine Einstellung. In dieser Form ist Steffen Tigges ein wesentlicher Faktor für das Spiel des SC Paderborn. Aller Konkurrenz zum Trotz.",
-   "clubs": [
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/deal-noch-am-montag-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel",
-   "title": "Deal noch am Montag: Maza verlängert bei Bayer bis 2031",
-   "link": "https://www.kicker.de/deal-noch-am-montag-maza-verlaengert-bei-bayer-bis-2031-1276559/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T12:44:00Z",
-   "teaser": "Ibrahim Maza verlängert seinen Vertrag bei Bayer 04. Der neue Kontrakt läuft bis 2031. Der Deal wird noch am Montag über die Bühne gehen.",
-   "clubs": [
-    6
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/viel-mehr-als-eine-nervensaege-warum-roessing-lelesiit-erst-jetzt-in-den-fokus-rueckt-1276498/artikel",
-   "title": "Viel mehr als eine Nervensäge: Warum Rössing-Lelesiit erst jetzt in den Fokus rückt",
-   "link": "https://www.kicker.de/viel-mehr-als-eine-nervensaege-warum-roessing-lelesiit-erst-jetzt-in-den-fokus-rueckt-1276498/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T12:12:39Z",
-   "teaser": "Vor knapp zwei Jahren, im Januar 2025, verpflichtete der HSV Alexander Rössing-Lelesiit zu einem Zeitpunkt, da der Norweger nur Insidern ein Begriff war. Seit dem zurückliegenden Wochenende ist der 19-Jährige bundesweit in den Mittelpunkt …",
-   "clubs": [
-    100
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html",
-   "title": "Jess Thorup wird neuer Trainer von Union Berlin",
-   "link": "https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html",
-   "source": "Sportschau",
-   "published": "2026-11-30T10:50:38Z",
-   "teaser": "Nach der Trennung von Mauro Lustrinelli hat der 1. FC Union einen neuen Trainer gefunden: Der Däne Jess Thorup übernimmt das Amt und soll die Köpenicker zum Klassenerhalt in der Fußball-Bundesliga führen.",
-   "clubs": [
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/die-suche-nach-guten-nachrichten-beim-fc-bayern-geht-erst-mal-weiter-1276527/video",
-   "title": "\"Die Suche nach guten Nachrichten beim FC Bayern geht erst mal weiter\"",
-   "link": "https://www.kicker.de/die-suche-nach-guten-nachrichten-beim-fc-bayern-geht-erst-mal-weiter-1276527/video",
-   "source": "kicker",
-   "published": "2026-11-30T10:41:44Z",
-   "teaser": "Vor dem DFB-Pokal-Spiel gegen Hertha BSC ist der FC Bayern auf der Suche nach \"guten Nachrichten\". kicker-Reporter Mario Krischel war an der Säbener Straße und gibt aktuelle Einblicke nach der Pressekonferenz mit Vincent Kompany.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schalkes-saisonstart-des-grauens-und-was-dennoch-hoffnung-macht-1276466/artikel",
-   "title": "Schalkes Saisonstart des Grauens - und was dennoch Hoffnung macht",
-   "link": "https://www.kicker.de/schalkes-saisonstart-des-grauens-und-was-dennoch-hoffnung-macht-1276466/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T10:37:19Z",
-   "teaser": "Schalke taumelt nach dem 1:8 in Paderborn Richtung Negativrekorde - ausgerechnet vor dem Revierderby gegen den BVB. Doch trotz der erschreckenden Zahlen gibt es für Miron Muslic und Co. einen Hoffnungsschimmer.",
-   "clubs": [
-    7,
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wie-der-spielerentwickler-kompany-die-misere-nutzen-kann-1276484/artikel",
-   "title": "Wie der \"Spielerentwickler\" Kompany die Misere nutzen kann",
-   "link": "https://www.kicker.de/wie-der-spielerentwickler-kompany-die-misere-nutzen-kann-1276484/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T10:21:27Z",
-   "teaser": "Der FC Bayern muss im Pokal gegen Hertha liefern, mit wem auch immer. Trainer Vincent Kompany sieht eine Chance.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/leitl-blickt-auf-bayern-zeit-zurueck-war-zu-schlecht-um-da-mitzuhalten-1276495/video",
-   "title": "Leitl blickt auf Bayern-Zeit zurück: \"War zu schlecht, um da mitzuhalten\"",
-   "link": "https://www.kicker.de/leitl-blickt-auf-bayern-zeit-zurueck-war-zu-schlecht-um-da-mitzuhalten-1276495/video",
-   "source": "kicker",
-   "published": "2026-11-30T10:19:16Z",
-   "teaser": "Hertha-Coach Stefan Leitl spricht auf der Pressekonferenz vor dem Duell mit dem FC Bayern über die aktuelle Situation der Münchener und blickt auf seine persönliche Zeit bei den Bayern zurück.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-haetten-mehr-verdient-gehabt-topspiel-trauma-des-sc-freiburg-haelt-an-100.html",
-   "title": "Topspiel-Trauma des SC Freiburg hält an",
-   "link": "https://www.sportschau.de/regional/swr/swr-haetten-mehr-verdient-gehabt-topspiel-trauma-des-sc-freiburg-haelt-an-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-30T09:58:05Z",
-   "teaser": "Dem SC Freiburg fehlt nur eine Minute, um das Topspiel gegen RB Leipzig zu gewinnen und zumindest vorübergehend auf Platz eins der Bundesliga zu springen. Die Breisgauer sind frustriert, aber stolz.",
-   "clubs": [
-    1635,
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompanys-comeback-ranking-olise-entscheidung-am-nachmittag-1276441/artikel",
-   "title": "Kompanys Comeback-Ranking - Olise-Entscheidung am Nachmittag",
-   "link": "https://www.kicker.de/kompanys-comeback-ranking-olise-entscheidung-am-nachmittag-1276441/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T09:34:11Z",
-   "teaser": "Nach Hamburg ist vor Hertha: Entspannung ist beim FC Bayern nicht in Sicht. Zumindest bei Michael Olise besteht Hoffnung.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-kommentar-muslic-hat-schon-aufgegeben-100.html",
-   "title": "Muslic hat bei Schalke schon aufgegeben",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-kommentar-muslic-hat-schon-aufgegeben-100.html",
-   "source": "Sportschau",
-   "published": "2026-11-30T09:14:00Z",
-   "teaser": "Das Desaster von Paderborn hat bei Schalke 04 Gräben aufgerissen. Miron Muslic hat seine Grundsätze aufgegeben. Ein Kommentar.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-sind-die-bundesliga-trainer-der-saison-2026-27-902978/slideshow",
-   "title": "Das sind die Bundesliga-Trainer der Saison 2026/27",
-   "link": "https://www.kicker.de/das-sind-die-bundesliga-trainer-der-saison-2026-27-902978/slideshow",
-   "source": "kicker",
-   "published": "2026-11-30T09:08:22Z",
-   "teaser": "Wer steht bei den 18 Bundesligisten in der Saison 2026/27 an der Seitenlinie? Eine Übersicht - samt Vertragslaufzeiten ...",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/eine-anspruchsvolle-aufgabe-thorup-wird-trainer-von-union-berlin-1276204/artikel",
-   "title": "\"Eine anspruchsvolle Aufgabe\": Thorup wird Trainer von Union Berlin",
-   "link": "https://www.kicker.de/eine-anspruchsvolle-aufgabe-thorup-wird-trainer-von-union-berlin-1276204/artikel",
-   "source": "kicker",
-   "published": "2026-11-30T09:05:28Z",
-   "teaser": "Union Berlin hat schnell den Nachfolger von Mauro Lustrinelli präsentiert. Jess Thorup, einst Trainer des FC Augsburg, übernimmt ab sofort das Ruder der Köpenicker.",
-   "clubs": [
-    95,
-    80
    ],
    "transfer": false
   }
