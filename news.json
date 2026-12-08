@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:45:34Z",
+ "updated": "2026-12-08T07:36:01Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,19 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/acht-punkte-vorsprung-auf-die-bayern-und-ein-4-0-zum-feiern-1278814/video",
+   "title": "Acht Punkte Vorsprung auf die Bayern und ein 4:0 zum Feiern",
+   "link": "https://www.kicker.de/acht-punkte-vorsprung-auf-die-bayern-und-ein-4-0-zum-feiern-1278814/video",
+   "source": "kicker",
+   "published": "2026-12-07T23:01:00Z",
+   "teaser": "2012 durfte Borussia Dortmund zum bislang letzten Mal die Meisterschale in die Höhe stemmen. Zum Abschluss gab es am 34. Spieltag nochmals polnische Fußballfestspiele.",
+   "clubs": [
+    40,
+    7
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/mit-und-ohne-fuellkrug-die-neuner-diskrepanz-bei-werder-1278943/artikel",
    "title": "Mit und ohne Füllkrug: Die Neuner-Diskrepanz bei Werder",
@@ -2514,19 +2527,6 @@
    "clubs": [
     9,
     31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/lichtblick-vor-dem-derby-becker-zurueck-im-schalker-mannschaftstraining-1277124/artikel",
-   "title": "Lichtblick vor dem Derby: Becker zurück im Schalker Mannschaftstraining",
-   "link": "https://www.kicker.de/lichtblick-vor-dem-derby-becker-zurueck-im-schalker-mannschaftstraining-1277124/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T11:30:19Z",
-   "teaser": "Timo Becker hat seine Fuß-Verletzung auskuriert und nahm am Mittwochvormittag wieder am Mannschaftstraining des FC Schalke 04 teil. Gerade rechtzeitig für das Revierderby gegen Erzrivale Dortmund.",
-   "clubs": [
-    7,
-    9
    ],
    "transfer": false
   }
