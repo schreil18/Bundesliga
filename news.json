@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:36:01Z",
+ "updated": "2026-12-08T19:45:27Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,136 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/regional/rb/rb-werder-bremen-muss-erneut-auf-mitchell-weiser-verzichten-102.html",
+   "title": "Verletzungspech: Mitchell Weiser fehlt Werder erneut wochenlang",
+   "link": "https://www.sportschau.de/regional/rb/rb-werder-bremen-muss-erneut-auf-mitchell-weiser-verzichten-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-08T17:15:10Z",
+   "teaser": "Für den Rest des Jahres fällt der Mittelfeldmann aufgrund von einer muskulären Verletzung aus. Nach einer langen Verletzung hatte er erst im September sein Comeback gefeiert.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Antwerpen trennt sich von Compper - Bleibt Alisson in Liverpool?",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T16:26:02Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/linksruck-in-koeln-die-zwickmuehle-mit-der-schokoladenseite-1279062/artikel",
+   "title": "Linksruck in Köln: Die Zwickmühle mit der Schokoladenseite",
+   "link": "https://www.kicker.de/linksruck-in-koeln-die-zwickmuehle-mit-der-schokoladenseite-1279062/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T15:35:15Z",
+   "teaser": "Wenn der 1. FC Köln angreift, dann ist der Überraschungseffekt oft gering. Während die linke Seite glänzt und prominent bestückt ist, fällt die rechte Seite ab. Das hat gute Gründe.",
+   "clubs": [
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ex-profi-kraaz-rueckt-in-engsten-beraterkreis-um-eintracht-sportvorstand-chatzialexiou-1279195/artikel",
+   "title": "Ex-Profi Kraaz rückt in engsten Beraterkreis um Eintracht-Sportvorstand Chatzialexiou",
+   "link": "https://www.kicker.de/ex-profi-kraaz-rueckt-in-engsten-beraterkreis-um-eintracht-sportvorstand-chatzialexiou-1279195/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T14:48:29Z",
+   "teaser": "Der frühere Bundesligaprofi Armin Kraaz, ein Eintracht-Urgestein, nimmt ab sofort eine noch wichtigere Rolle ein als bislang bekannt: als Teil des Hauptausschusses im Aufsichtsrat. Eine nur auf den ersten Blick überraschende Entscheidung.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/leszczynski-und-hack-zurueck-in-gladbachs-training-honorat-fehlt-1279185/artikel",
+   "title": "Leszczynski und Hack zurück in Gladbachs Training - Honorat fehlt",
+   "link": "https://www.kicker.de/leszczynski-und-hack-zurueck-in-gladbachs-training-honorat-fehlt-1279185/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T14:15:08Z",
+   "teaser": "Alexander Blessin durfte sich zum Auftakt in die vorletzte Trainingswoche des Jahres über drei neue Teilnehmer im Mannschaftstraining freuen. Neben Jan Leszczynski und Robin Hack wirkte auch Fritz Fleck wieder mit. Ganz ohne neue Ausfälle …",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wolf-ich-bin-mit-meiner-saison-sehr-zufrieden-1279111/artikel",
+   "title": "Wolf: \"Ich bin mit meiner Saison sehr zufrieden\"",
+   "link": "https://www.kicker.de/wolf-ich-bin-mit-meiner-saison-sehr-zufrieden-1279111/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T13:29:58Z",
+   "teaser": "Er spielte Champions League mit dem BVB, bestritt fünf Länderspiele und gehört beim FC Augsburg zu den Routiniers. Wie es für Marius Wolf nach dieser Saison weitergeht, ist allerdings offen.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schmetgens-bei-werder-nicht-mehr-nur-standby-spieler-1279157/artikel",
+   "title": "Schmetgens bei Werder: Nicht mehr nur Standby-Spieler",
+   "link": "https://www.kicker.de/schmetgens-bei-werder-nicht-mehr-nur-standby-spieler-1279157/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T12:14:50Z",
+   "teaser": "Vom Kadermitglied \"17 bis 20\" bis in die Werder-Rekordliste: Mick Schmetgens gelang der Sprung in die Bundesliga - und am Wochenende seine dortige Torpremiere.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fuehrung-erwartet-mindestens-vier-punkte-muslic-muss-jetzt-liefern-1279106/artikel",
+   "title": "Führung erwartet mindestens vier Punkte: Muslic muss jetzt liefern",
+   "link": "https://www.kicker.de/fuehrung-erwartet-mindestens-vier-punkte-muslic-muss-jetzt-liefern-1279106/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T10:22:17Z",
+   "teaser": "Auch nach zehn sieglosen Pflichtspielen in Folge steht der FC Schalke 04 zu seinem Trainer, doch Miron Muslic braucht nun dringend kurzfristigen sportlichen Erfolg. Die Vereinsbosse erwarten aus den restlichen beiden Spielen dieses Jahres …",
+   "clubs": [
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel",
+   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
+   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T09:48:34Z",
+   "teaser": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
+   "clubs": [
+    65
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/leihabbruch-freiburg-holt-ben-farhat-vom-ksc-zurueck-1278991/artikel",
+   "title": "Leihabbruch: Freiburg holt Ben Farhat vom KSC \"zurück\"",
+   "link": "https://www.kicker.de/leihabbruch-freiburg-holt-ben-farhat-vom-ksc-zurueck-1278991/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T09:30:42Z",
+   "teaser": "Der SC Freiburg hält große Stücke auf Louey Ben Farhat - und holt den erst im Sommer fest vom Karlsruher SC verpflichteten Mittelfeldmann nun vorzeitig fest in den eigenen Kader.",
+   "clubs": [
+    112
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/bei-boey-bleiben-grosse-zweifel-1278383/artikel",
+   "title": "Bei Boey bleiben große Zweifel",
+   "link": "https://www.kicker.de/bei-boey-bleiben-grosse-zweifel-1278383/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T08:12:26Z",
+   "teaser": "Er sollte längst weg sein, die aktuelle Personalnot hat jedoch sogar Sacha Boey wieder in die Startelf des FC Bayern gespült. Eine Chance, die der Rechtsverteidiger beim 1:0 gegen Paderborn sportlich nicht nutzen konnte.",
+   "clubs": [
+    40,
+    31
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/acht-punkte-vorsprung-auf-die-bayern-und-ein-4-0-zum-feiern-1278814/video",
    "title": "Acht Punkte Vorsprung auf die Bayern und ein 4:0 zum Feiern",
@@ -94,18 +224,6 @@
     9
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Antwerpen trennt sich von Compper - Holt Freiburg Ben Farhat schon im Winter?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T16:30:00Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    112
-   ],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/verstaerkung-fuer-gladbach-schroeders-kriterien-bei-der-suche-1278958/artikel",
@@ -2407,126 +2525,6 @@
    "clubs": [
     87,
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/el-khannouss-die-rueckkehr-des-stuttgarter-spassfussballers-1277160/artikel",
-   "title": "El Khannouss: Die Rückkehr des Stuttgarter Spaßfußballers",
-   "link": "https://www.kicker.de/el-khannouss-die-rueckkehr-des-stuttgarter-spassfussballers-1277160/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T17:52:18Z",
-   "teaser": "Während sich die Kollegen abmühen, zeigt Bilal El Khannouss im DFB-Pokal gegen Dynamo Dresden Leichtigkeit und Spielfreude. Hat der VfB seine Idealposition gefunden?",
-   "clubs": [
-    16
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/chatzialexiou-klare-vorstellung-wie-man-eine-eintracht-dna-ausbauen-kann-1277267/video",
-   "title": "Chatzialexiou: \"Klare Vorstellung, wie man eine Eintracht-DNA ausbauen kann\"",
-   "link": "https://www.kicker.de/chatzialexiou-klare-vorstellung-wie-man-eine-eintracht-dna-ausbauen-kann-1277267/video",
-   "source": "kicker",
-   "published": "2026-12-02T17:06:53Z",
-   "teaser": "Der neue Sportvorstand der Eintracht Frankfurt, Joti Chatzialexiou spricht bei seiner Vorstellung über die Rückkehr in seine Heimat und die \"Eintracht-DNA\".",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/chatzialexious-plaedoyer-gegen-hotelzimmer-und-fuer-mehr-eintracht-verbundenheit-1277189/artikel",
-   "title": "Chatzialexious Plädoyer gegen Hotelzimmer und für mehr Eintracht-Verbundenheit",
-   "link": "https://www.kicker.de/chatzialexious-plaedoyer-gegen-hotelzimmer-und-fuer-mehr-eintracht-verbundenheit-1277189/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T16:50:01Z",
-   "teaser": "Der \"Frankfurter Bub\" Joti Chatzialexiou ist zurück bei Eintracht Frankfurt. Bei der Vorstellung des neuen Sportvorstands wird deutlich, dass er einiges anders machen wird als sein Vorgänger Markus Krösche.",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/umstellung-im-aerzteteam-gladbach-holt-kilian-mueller-wohlfahrt-1277255/artikel",
-   "title": "Umstellung im Ärzteteam: Gladbach holt Kilian Müller-Wohlfahrt",
-   "link": "https://www.kicker.de/umstellung-im-aerzteteam-gladbach-holt-kilian-mueller-wohlfahrt-1277255/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T16:21:43Z",
-   "teaser": "Borussia Mönchengladbach baut sein Ärzteteam um und hat sich einen prominenten Namen ins Boot geholt: Kilian Müller-Wohlfahrt.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dreistuendiger-schalker-krisengipfel-kapitaene-demonstrieren-geschlossenheit-1277223/artikel",
-   "title": "Dreistündiger Schalker Krisengipfel - Kapitäne demonstrieren Geschlossenheit",
-   "link": "https://www.kicker.de/dreistuendiger-schalker-krisengipfel-kapitaene-demonstrieren-geschlossenheit-1277223/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T15:31:38Z",
-   "teaser": "Das 1:8 in Paderborn im Allgemeinen und die Wutrede von Trainer Miron Muslic im Besonderen haben auf Schalke einiges durcheinandergewirbelt. Die drei Kapitäne demonstrierten am Mittwoch auf außergewöhnliche Weise Geschlossenheit.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-bayern-einspruch-dfb-laesst-kimmich-noch-zappeln-1277235/artikel",
-   "title": "Nach Bayern-Einspruch: DFB lässt Kimmich noch zappeln",
-   "link": "https://www.kicker.de/nach-bayern-einspruch-dfb-laesst-kimmich-noch-zappeln-1277235/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T15:21:54Z",
-   "teaser": "Erst in der kommenden Woche wird das DFB-Sportgericht über Bayerns Einspruch gegen Joshua Kimmichs Drei-Spiele-Sperre befinden. Eine andere Verhandlung steigt schon am Freitag.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-liga-rechnet-mit-klarem-pro-501-1277031/artikel",
-   "title": "Die Liga rechnet mit klarem \"Pro 50+1\"",
-   "link": "https://www.kicker.de/die-liga-rechnet-mit-klarem-pro-501-1277031/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T15:09:08Z",
-   "teaser": "Wenn am Donnerstag die 36 Klubs aus Bundesliga und 2. Liga zusammentreffen, geht es vor allem um die Positionierung zu 50+1. Doch auch ein anderes Politikum steht zumindest informell auf der Agenda.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ulreich-mir-war-es-ein-bisschen-unangenehm-1277064/artikel",
-   "title": "Ulreich: \"Mir war es ein bisschen unangenehm\"",
-   "link": "https://www.kicker.de/ulreich-mir-war-es-ein-bisschen-unangenehm-1277064/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T14:41:37Z",
-   "teaser": "Oft kommt Sven Ulreich beim FC Bayern nicht mehr zum Zug, wird jetzt aber wieder gebraucht - und genießt das volle Vertrauen.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schwerer-schlag-fuer-stuttgart-kalenderjahr-fuer-chabot-gelaufen-1277187/artikel",
-   "title": "Schwerer Schlag für Stuttgart: Kalenderjahr für Chabot gelaufen",
-   "link": "https://www.kicker.de/schwerer-schlag-fuer-stuttgart-kalenderjahr-fuer-chabot-gelaufen-1277187/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T14:26:55Z",
-   "teaser": "Rund um den Pokal-Erfolg gegen Dynamo Dresden bangte der VfB Stuttgart um gleich zwei Innenverteidiger. Die Diagnosen fielen nun unterschiedlich aus.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bemerkenswertes-interview-zu-dritt-ich-konnte-zwei-tage-nicht-schlafen-1277172/video",
-   "title": "Bemerkenswertes Interview zu dritt: \"Ich konnte zwei Tage nicht schlafen\"",
-   "link": "https://www.kicker.de/bemerkenswertes-interview-zu-dritt-ich-konnte-zwei-tage-nicht-schlafen-1277172/video",
-   "source": "kicker",
-   "published": "2026-12-02T13:16:34Z",
-   "teaser": "Die 1:8-Pleite gegen SC Paderborn sorgte beim Schalker Kapitän Kenan Karaman für einige schlaflose Nächste. Die Aufarbeitung der Niederlage hatte ein Gespräch zwischen Trainer Miron Muslic und den drei Kapitänen zur Folge.",
-   "clubs": [
-    9,
-    31
    ],
    "transfer": false
   }
