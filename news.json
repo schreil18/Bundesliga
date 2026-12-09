@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:42:37Z",
+ "updated": "2026-12-09T18:50:11Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,244 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/warum-schick-nach-bayerns-slavia-pleite-warnt-1279550/artikel",
+   "title": "Warum Schick nach Bayerns Slavia-Pleite warnt",
+   "link": "https://www.kicker.de/warum-schick-nach-bayerns-slavia-pleite-warnt-1279550/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T16:52:46Z",
+   "teaser": "Er führt die Torschützenliste der Bundesliga an, in der Bayer 04 nur einen Punkt hinter dem FC Bayern rangiert. Dennoch nutzte Patrik Schick die Pleite der Münchner gegen Slavia Prag nicht zum Angriff auf den Rekordmeister, sondern als …",
+   "clubs": [
+    40,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel",
+   "title": "\"Noch viel Potenzial\": VfB verlängert langfristig mit Spalt",
+   "link": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T16:43:38Z",
+   "teaser": "Der VfB Stuttgart hat den Vertrag mit Yanik Spalt vorzeitig bis 2031 verlängert. Für den 19-Jährigen ist es der krönende Abschluss eines besonderen Jahres.",
+   "clubs": [
+    16
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/an-diesen-neuen-strohhalm-klammern-sich-die-schalker-im-jahresendspurt-1279587/artikel",
+   "title": "An diesen neuen Strohhalm klammern sich die Schalker im Jahresendspurt",
+   "link": "https://www.kicker.de/an-diesen-neuen-strohhalm-klammern-sich-die-schalker-im-jahresendspurt-1279587/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T16:36:32Z",
+   "teaser": "Um den eigenen Ansprüchen und vor allem den Erwartungen der Vereinsbosse nun endlich gerecht zu werden, muss Schalke 04 das Kalenderjahr ohne weitere Niederlage abschließen. Vor dem Spiel in Hamburg hat Trainer Miron Muslic erklärt, an …",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ribery-anekdote-von-rummenigge-waere-ein-neuer-transfer-weltrekord-gewesen-1279591/video",
+   "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
+   "link": "https://www.kicker.de/ribery-anekdote-von-rummenigge-waere-ein-neuer-transfer-weltrekord-gewesen-1279591/video",
+   "source": "kicker",
+   "published": "2026-12-09T16:30:58Z",
+   "teaser": "Im Rahmen der Wiedereröffnung des Bayern-Museums wurden Franck Ribery und Arjen Robben in die Hall of Fame des Vereins aufgenommen. Während der Laudatio plauderte Karl-Heinz Rummenigge eine spannende Anekdote von damals aus.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/legt-bayern-nach-hainer-waren-noch-nie-gluecklich-mit-wintertransfers-1279581/video",
+   "title": "Legt Bayern nach? Hainer:\"Waren noch nie glücklich mit Wintertransfers\"",
+   "link": "https://www.kicker.de/legt-bayern-nach-hainer-waren-noch-nie-gluecklich-mit-wintertransfers-1279581/video",
+   "source": "kicker",
+   "published": "2026-12-09T15:57:43Z",
+   "teaser": "Der FC Bayern schleppt sich verletzungsgebeutelt in Richtung Jahresende. Die Rufe nach Wintertransfers werden immer lauter. Münchens Präsident Herber Hainer reagiert defensiv.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/aus-der-hessenliga-in-die-bundesliga-jetzt-ruhen-die-hoffnungen-auf-tuersteher-maluze-1279419/artikel",
+   "title": "Aus der Hessenliga in die Bundesliga: Jetzt ruhen die Hoffnungen auf \"Türsteher\" Maluze",
+   "link": "https://www.kicker.de/aus-der-hessenliga-in-die-bundesliga-jetzt-ruhen-die-hoffnungen-auf-tuersteher-maluze-1279419/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T15:44:02Z",
+   "teaser": "Mit drei Bundesligaeinsätzen ist Jeremiaha Maluze in der Beletage noch ein weitgehend unbeschriebenes Blatt. Das könnte sich nun ändern. Viel spricht dafür, dass der Verteidiger im Jahresendspurt den verletzten Robin Koch vertritt.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/capaldo-nothelfer-statt-luxus-1279566/artikel",
+   "title": "Capaldo: Nothelfer statt Luxus",
+   "link": "https://www.kicker.de/capaldo-nothelfer-statt-luxus-1279566/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T15:32:44Z",
+   "teaser": "Warmed Omari wird nach seinem Syndesmoseriss am Freitag operiert, der HSV muss im letzten Heimspiel dieses Kalenderjahres am Freitag gegen Schalke wieder improvisieren - und Nicolas Capaldo, der Matchwinner vom 2:1-Sieg in Berlin, kommt …",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/neuer-trainer-neue-hoffnung-die-dreierkette-koennte-querfelds-rettungsanker-sein-1279490/artikel",
+   "title": "Neuer Trainer, neue Hoffnung: Die Dreierkette könnte Querfelds Rettungsanker sein",
+   "link": "https://www.kicker.de/neuer-trainer-neue-hoffnung-die-dreierkette-koennte-querfelds-rettungsanker-sein-1279490/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T14:26:09Z",
+   "teaser": "Leopold Querfeld hat seinen Stammplatz bei Union Berlin verloren. Doch nun könnte der Österreicher unter Jess Thorup wieder zu mehr Spielminuten gelangen.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/ndr/omari-schock-beim-hsv-vor-schalke-spiel-verteidiger-fehlt-monatelang,hsv-2522.html",
+   "title": "Fußball-Bundesliga: HSV monatelang ohne Verteidiger Warmed Omari",
+   "link": "https://www.sportschau.de/regional/ndr/omari-schock-beim-hsv-vor-schalke-spiel-verteidiger-fehlt-monatelang,hsv-2522.html",
+   "source": "Sportschau",
+   "published": "2026-12-09T13:53:50Z",
+   "teaser": "Der 26-Jährige zog sich eine Sprunggelenksverletzung zu und vergrößert die Sorgen von Trainer Merlin Polzin vor der Partie am Freitag gegen Schalke.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-adi-huetters-rueckkehr-nach-gladbach-andere-farben-andere-welten-100.html",
+   "title": "Adi Hütters Rückkehr nach Mönchengladbach",
+   "link": "https://www.sportschau.de/regional/hr/hr-adi-huetters-rueckkehr-nach-gladbach-andere-farben-andere-welten-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-09T12:31:49Z",
+   "teaser": "Vor fünf Jahren zog es Adi Hütter von Eintracht Frankfurt zu Borussia Mönchengladbach, weil es schien, als könne er als Trainer dort mehr erreichen. Im Jahre 2026 ist Hütter wieder zurück in Frankfurt - und die Voraussetzungen sind …",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/gladbachs-machino-letzte-chance-vor-dem-schichtwechsel-1279499/artikel",
+   "title": "Gladbachs Machino: Letzte Chance vor dem Schichtwechsel?",
+   "link": "https://www.kicker.de/gladbachs-machino-letzte-chance-vor-dem-schichtwechsel-1279499/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T12:21:10Z",
+   "teaser": "Der Zeitpunkt rückt näher, dass Tim Kleindienst wieder bereit ist für die Gladbacher Startelf. Bei Vertreter Shuto Machino fehlt es am nötigen Output.",
+   "clubs": [
+    87
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/medina-entschuldigung-bei-fans-und-team-aber-nicht-bei-gruda-1279481/artikel",
+   "title": "Medina: Entschuldigung bei Fans und Team, aber nicht bei Gruda",
+   "link": "https://www.kicker.de/medina-entschuldigung-bei-fans-und-team-aber-nicht-bei-gruda-1279481/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T12:05:40Z",
+   "teaser": "Nach seinem Ausraster inklusive Roter Karte gegen Leipzigs Brajan Gruda darf Leverkusens Facundo Medina in der Europa League gegen Besiktas spielen. Zuvor äußerte sich der argentinische Nationalspieler erstmals über seine Attacke, ohne …",
+   "clubs": [
+    1635,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/geduldsprobe-und-gelassenheit-so-laeuft-das-stage-comeback-1279473/artikel",
+   "title": "Geduldsprobe und Gelassenheit: So läuft das Stage-Comeback",
+   "link": "https://www.kicker.de/geduldsprobe-und-gelassenheit-so-laeuft-das-stage-comeback-1279473/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T11:12:03Z",
+   "teaser": "Sechs Monate waren als Ausfallzeit veranschlagt, doch Jens Stage könnte schon früher zurückkehren. Das ist der Plan mit dem Werder-Leader.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/omari-ausfall-trifft-den-hsv-hart-1279476/artikel",
+   "title": "Omari-Ausfall trifft den HSV hart",
+   "link": "https://www.kicker.de/omari-ausfall-trifft-den-hsv-hart-1279476/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T11:05:21Z",
+   "teaser": "Das dramatische Verletzungspech bleibt eine Konstante in dieser Hinserie beim Hamburger SV. Nun hat es Warmed Omari erwischt. Der Innenverteidiger hat sich am Dienstag im Training verletzt, Mittwoch verkündeten die Hanseaten die bittere …",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-dem-debakel-gegen-slavia-verspielt-bayern-nun-auch-die-playoffs-1279405/artikel",
+   "title": "Nach dem Debakel gegen Slavia: Verspielt Bayern nun auch die Playoffs?",
+   "link": "https://www.kicker.de/nach-dem-debakel-gegen-slavia-verspielt-bayern-nun-auch-die-playoffs-1279405/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T07:40:48Z",
+   "teaser": "Der FC Bayern hat seine Ausgangslage in der Champions League durch das Heim-Debakel gegen Slavia drastisch verschlechtert. Wie stehen die Aussichten der Kompany-Elf nun, was den weiteren Verlauf der Turnierphase betrifft? Hier geht es zu …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nur-noch-zwei-vor-grifo-die-10-meistausgewechselten-spieler-der-bl-geschichte-1278706/slideshow",
+   "title": "Nur noch zwei vor Grifo: Die 10 meistausgewechselten Spieler der BL-Geschichte",
+   "link": "https://www.kicker.de/nur-noch-zwei-vor-grifo-die-10-meistausgewechselten-spieler-der-bl-geschichte-1278706/slideshow",
+   "source": "kicker",
+   "published": "2026-12-09T06:01:02Z",
+   "teaser": "Oft ist die Rede von goldenen Jokern. Diejenigen, die ein Spiel nach ihrer Einwechslung verändern. Ebenso gibt's Startelfkandidaten, die für genau diese Ersatzmänner oftmals Platz gemacht haben. Vincenzo Grifo etwa hat sich mit seiner 158. …",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/top-8-fuer-bayern-in-weiter-ferne-simuliere-hier-den-rest-der-cl-ligaphase-1279392/artikel",
+   "title": "Top 8 für Bayern in weiter Ferne: Simuliere hier den Rest der CL-Ligaphase",
+   "link": "https://www.kicker.de/top-8-fuer-bayern-in-weiter-ferne-simuliere-hier-den-rest-der-cl-ligaphase-1279392/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T05:49:56Z",
+   "teaser": "Der FC Bayern hat in der Champions League den nächsten herben Dämpfer kassiert, die Top 8 ist dadurch in noch weitere Ferne gerückt. Wo landet der FC Bayern am Ende? Im kicker-Tabellenrechner kannst du die restliche Ligaphase in der …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-legendaersten-neun-minuten-der-bundesliga-geschichte-1278695/video",
+   "title": "Die legendärsten neun Minuten der Bundesliga-Geschichte",
+   "link": "https://www.kicker.de/die-legendaersten-neun-minuten-der-bundesliga-geschichte-1278695/video",
+   "source": "kicker",
+   "published": "2026-12-08T23:01:00Z",
+   "teaser": "In neun Minuten kann einiges passieren. Zum Beispiel kann in neun Minuten ein Spieler gleich fünfmal treffen. Im neunten Türchen unseres Video-Adventskalenders zeigen wir euch genau das.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kimmich-nicht-der-moment-sich-selbst-anzuluegen-1279369/video",
+   "title": "Kimmich: \"Nicht der Moment, sich selbst anzulügen\"",
+   "link": "https://www.kicker.de/kimmich-nicht-der-moment-sich-selbst-anzuluegen-1279369/video",
+   "source": "kicker",
+   "published": "2026-12-08T22:52:13Z",
+   "teaser": "Joshua Kimmich fand nach der 3:5-Niederlage gegen Slavia Prag klare Worte in der Mixed Zone.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kompany-wir-haben-etwas-zu-loesen-sonst-passiert-das-nicht-1279350/artikel",
+   "title": "Kompany: \"Wir haben etwas zu lösen, sonst passiert das nicht\"",
+   "link": "https://www.kicker.de/kompany-wir-haben-etwas-zu-loesen-sonst-passiert-das-nicht-1279350/artikel",
+   "source": "kicker",
+   "published": "2026-12-08T22:50:01Z",
+   "teaser": "Die Bayern mussten am Dienstag eine herbe 3:5-Schlappe in der Champions League gegen den krassen Außenseiter Slavia Prag hinnehmen. Vincent Kompany analysierte die Partie in aller Ruhe und will die große Aufarbeitung hinter verschlossenen …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.sportschau.de/regional/rb/rb-werder-bremen-muss-erneut-auf-mitchell-weiser-verzichten-102.html",
    "title": "Verletzungspech: Mitchell Weiser fehlt Werder erneut wochenlang",
@@ -2281,250 +2519,6 @@
    "clubs": [
     7,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/blessin-das-kind-ist-in-den-brunnen-gefallen-1277523/artikel",
-   "title": "Blessin: \"Das Kind ist in den Brunnen gefallen\"",
-   "link": "https://www.kicker.de/blessin-das-kind-ist-in-den-brunnen-gefallen-1277523/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T15:17:25Z",
-   "teaser": "Das Pokal-Aus hallt bei Borussia Mönchengladbach noch in den Köpfen, da wartet mit Bayer 04 Leverkusen am Samstag schon die nächste knackige Aufgabe in der Bundesliga. Trainer Alexander Blessin gibt sich vor dem Rhein-Derby dennoch …",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/revierderby-auf-schalke-wie-geht-s-aus-1277547/artikel",
-   "title": "Revierderby auf Schalke: Wie geht's aus?",
-   "link": "https://www.kicker.de/revierderby-auf-schalke-wie-geht-s-aus-1277547/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T15:16:09Z",
-   "teaser": "Am Sonntagnachmittag steigt auf Schalke das mit Spannung erwartete Revierderby. Kann Königsblau dann Rivale Borussia Dortmund ärgern?",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/polzin-ist-krank-vuskovic-wohl-fit-fabio-vieira-vor-startelf-comeback-1277513/artikel",
-   "title": "Polzin ist krank - Vuskovic wohl fit, Fabio Vieira vor Startelf-Comeback",
-   "link": "https://www.kicker.de/polzin-ist-krank-vuskovic-wohl-fit-fabio-vieira-vor-startelf-comeback-1277513/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T15:05:43Z",
-   "teaser": "Nicht der etwas kränkelnde Merlin Polzin, sondern Assistent Loic Favé tauchte überraschend auf der Spieltags-Pressekonferenz vor dem Auswärtsspiel des Hamburger SV bei Union Berlin auf. Und gab Einblick in diverse Personalien.",
-   "clubs": [
-    80,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/kommen-die-wagner-raus-rufe-zurueck,bundesliga-update-ausblick-spieltag-12-100.html",
-   "title": "Sportschau Fußball-Podcast: Kommen die \"Wagner raus\"-Rufe zurück?",
-   "link": "https://www.sportschau.de/kommen-die-wagner-raus-rufe-zurueck,bundesliga-update-ausblick-spieltag-12-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-03T14:50:03Z",
-   "teaser": "Kantersieg gegen Elversberg, Pokalblamage in Kiel – der 1. FC Köln kommt nicht zur Ruhe, zweifelt aber nicht am Trainer. Anders als viele Fans.",
-   "clubs": [
-    65,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-baumann-suzuki-eggestein-fuenf-fakten-zum-suedwestduell-sc-freiburg-gegen-hoffenheim-100.html",
-   "title": "Südwestduell der Gegensätze: Freiburg empfängt Hoffenheim in der Bundesliga",
-   "link": "https://www.sportschau.de/regional/swr/swr-baumann-suzuki-eggestein-fuenf-fakten-zum-suedwestduell-sc-freiburg-gegen-hoffenheim-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-03T14:14:30Z",
-   "teaser": "Der SC Freiburg ist im Flow, die TSG Hoffenheim findet sich im Tabellenkeller wieder. Am 12. Spieltag kommt es in der Fußball-Bundesliga zum direkten Aufeinandertreffen.",
-   "clubs": [
-    112,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/thiounes-wunschzettel-zu-weihnachten-der-name-steht-drauf-1277525/artikel",
-   "title": "Thiounes Wunschzettel zu Weihnachten: \"Der Name steht drauf\"",
-   "link": "https://www.kicker.de/thiounes-wunschzettel-zu-weihnachten-der-name-steht-drauf-1277525/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T14:08:27Z",
-   "teaser": "Niclas Füllkrug soll beim SV Werder Bremen bleiben - auch für Daniel Thioune hat diese Personalie Priorität. Und doch verweist der Coach auf das \"Dreiparteienspiel\".",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/501-debatte-mehrheit-der-profiklubs-folgt-liga-vorschlag-1277509/artikel",
-   "title": "50+1-Debatte: Mehrheit der Profiklubs folgt Liga-Vorschlag",
-   "link": "https://www.kicker.de/501-debatte-mehrheit-der-profiklubs-folgt-liga-vorschlag-1277509/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T14:00:00Z",
-   "teaser": "30 Klubs haben sich für den Vorschlag des Liga-Präsidiums in der 50+1-Debatte ausgesprochen. Der kicker kennt die Hintergründe zur Mitgliederversammlung am Donnerstag in Frankfurt/Main.",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/thorup-beschwoert-den-teamgeist-fuer-mich-ist-die-mannschaft-der-star-1277504/artikel",
-   "title": "Thorup beschwört den Teamgeist: \"Für mich ist die Mannschaft der Star\"",
-   "link": "https://www.kicker.de/thorup-beschwoert-den-teamgeist-fuer-mich-ist-die-mannschaft-der-star-1277504/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T13:57:18Z",
-   "teaser": "Jess Thorup hat viele positive erste Eindrücke gesammelt. Der neue Chefcoach wollte aber noch nicht verraten, in welchem System sein Team am Samstag auflaufen wird.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/so-eng-war-der-titelkampf-seit-34-jahren-nicht-mehr,bundesliga-kampf-meisterschaft-100.html",
-   "title": "So eng war der Titelkampf seit 34 Jahren nicht mehr",
-   "link": "https://www.sportschau.de/fussball/bundesliga/so-eng-war-der-titelkampf-seit-34-jahren-nicht-mehr,bundesliga-kampf-meisterschaft-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-03T13:03:33Z",
-   "teaser": "Die Bayern schwächeln, an der Spitze der Fußball-Bundesliga ist es eng. Doch wer kann den Münchnern den Titel streitig machen? Die fünf Teams im Meistercheck.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-bundesliga-quiz-zum-12-spieltag-1277505/artikel",
-   "title": "Das Bundesliga-Quiz zum 12. Spieltag",
-   "link": "https://www.kicker.de/das-bundesliga-quiz-zum-12-spieltag-1277505/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T13:00:20Z",
-   "teaser": "Wie gut bist du auf den 12. Spieltag der Bundesliga-Saison 2026/27 vorbereitet?",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/michel-ich-kann-vielen-mannschaften-helfen-1277117/artikel",
-   "title": "Michel: \"Ich kann vielen Mannschaften helfen\"",
-   "link": "https://www.kicker.de/michel-ich-kann-vielen-mannschaften-helfen-1277117/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T12:16:10Z",
-   "teaser": "Mit 36 Jahren wirkt Sven Michel in der jungen Mannschaft des SC Paderborn fast wie ein Anachronismus. Doch helfen kann der Stürmer seiner Mannschaft erwiesenermaßen nach wie vor. Wie lange noch?",
-   "clubs": [
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/die-sportschau-am-sonntag-mit-der-bundesliga,livestream-sportschau-am-sonntag-spaet-122.html",
-   "title": "Livestream: Die Sportschau am Sonntag mit der Bundesliga",
-   "link": "https://www.sportschau.de/die-sportschau-am-sonntag-mit-der-bundesliga,livestream-sportschau-am-sonntag-spaet-122.html",
-   "source": "Sportschau",
-   "published": "2026-12-03T11:00:44Z",
-   "teaser": "Die Sportschau am Sonntag mit den Sonntagsspielen der Bundesliga.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-lobt-ulreich-das-sehen-die-anderen-nicht-1277458/video",
-   "title": "Kompany lobt Ulreich: \"Das sehen die anderen nicht\"",
-   "link": "https://www.kicker.de/kompany-lobt-ulreich-das-sehen-die-anderen-nicht-1277458/video",
-   "source": "kicker",
-   "published": "2026-12-03T10:36:49Z",
-   "teaser": "Sven Ulreich wird im Spiel gegen Paderborn für die Bayern zwischen den Pfosten stehen. Für Coach Vincent Kompany ist das kein Grund zur Sorge.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-winter-transfers-beim-fcb-wo-der-schuh-besonders-drueckt-102.html",
-   "title": "Winter-Transfers beim FCB? Wo der Schuh besonders drückt",
-   "link": "https://www.sportschau.de/regional/br/br-winter-transfers-beim-fcb-wo-der-schuh-besonders-drueckt-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-03T10:29:36Z",
-   "teaser": "Der FC Bayern steckt in einer der größten Personalkrisen seiner jüngeren Vergangenheit. Die meisten der Ausfälle können irgendwie abgefangen werden - bis auf eine.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/kompany-laesst-nur-eine-sache-offen-update-zu-bayerns-verletzten-1277451/video",
-   "title": "Kompany lässt nur eine Sache offen: Update zu Bayerns Verletzten",
-   "link": "https://www.kicker.de/kompany-laesst-nur-eine-sache-offen-update-zu-bayerns-verletzten-1277451/video",
-   "source": "kicker",
-   "published": "2026-12-03T10:21:35Z",
-   "teaser": "Die angespannte Personallage beim FC Bayern ist auch vor dem Spiel gegen Paderborn das große Thema. Unser kicker-Reporter Mario Krischel ordnet die Lage ein.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/freund-zu-einspruch-gegen-kimmich-sperre-hoffen-dass-die-vernunft-siegt-1277449/video",
-   "title": "Freund zu Einspruch gegen Kimmich-Sperre: \"Hoffen, dass die Vernunft siegt\"",
-   "link": "https://www.kicker.de/freund-zu-einspruch-gegen-kimmich-sperre-hoffen-dass-die-vernunft-siegt-1277449/video",
-   "source": "kicker",
-   "published": "2026-12-03T10:17:54Z",
-   "teaser": "Auf der Pressekonferenz vor dem Spiel gegen Paderborn spricht Christian Freund über den Einspruch gegen die Sperre von Joshua Kimmich und hofft, dass das Strafmaß gesenkt wird.",
-   "clubs": [
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel",
-   "title": "Kompanys Optionen für den Schlussspurt - und die Punkte bei Paderborn",
-   "link": "https://www.kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T09:40:56Z",
-   "teaser": "Nach dem 6:1 gegen Hertha BSC geht es für den FC Bayern am Freitagabend weiter gegen den SC Paderborn. Einem jungen Stürmer winkt die nächste Chance.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/urbig-faellt-gegen-paderborn-aus-einsatz-von-upamecano-wackelt-1277150/artikel",
-   "title": "Urbig fällt gegen Paderborn aus - Einsatz von Upamecano wackelt",
-   "link": "https://www.kicker.de/urbig-faellt-gegen-paderborn-aus-einsatz-von-upamecano-wackelt-1277150/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T09:12:29Z",
-   "teaser": "Nicht nur Jonas Urbig, sondern auch Dayot Upamecano hat den 6:1-Kantersieg im Pokal-Achtelfinale gegen Hertha BSC nicht unbeschadet überstanden. Nun steht fest, dass zumindest Urbig definitiv nicht spielen kann.",
-   "clubs": [
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/drei-dreierpacks-alle-gegen-denselben-gegner-1277139/video",
-   "title": "Drei Dreierpacks - alle gegen denselben Gegner",
-   "link": "https://www.kicker.de/drei-dreierpacks-alle-gegen-denselben-gegner-1277139/video",
-   "source": "kicker",
-   "published": "2026-12-03T05:38:54Z",
-   "teaser": "Kommen Stürmer neu in die Bundesliga, kann die Eingewöhnungszeit manchmal etwas dauern. Nicht so beim BVB, denn der lässt seine neuen Knipser einfach gegen den FC Augsburg ran. Unser drittes Türchen im Adventskalender.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-causa-fuellkrug-bremen-steht-mit-west-ham-im-losen-kontakt-1277279/artikel",
-   "title": "Die Causa Füllkrug: Bremen steht mit West Ham im \"losen Kontakt\"",
-   "link": "https://www.kicker.de/die-causa-fuellkrug-bremen-steht-mit-west-ham-im-losen-kontakt-1277279/artikel",
-   "source": "kicker",
-   "published": "2026-12-02T19:02:55Z",
-   "teaser": "Beim jüngsten 3:3 gegen Borussia Mönchengladbach hat Werder Bremen erneut Comeback-Qualitäten bewiesen. Niclas Füllkrug traf spät - nun hoffen die Hanseaten auf mehr als nur eine Saison mit dem Nationalspieler.",
-   "clubs": [
-    87,
-    134
    ],
    "transfer": false
   }
