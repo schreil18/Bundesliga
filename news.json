@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:50:11Z",
+ "updated": "2026-12-10T08:13:33Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,53 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/heimstaerke-als-vorbild-fuehlt-sich-elversberg-bald-auch-in-der-fremde-heimisch-1279469/artikel",
+   "title": "Heimstärke als Vorbild: Fühlt sich Elversberg bald auch in der Fremde heimisch?",
+   "link": "https://www.kicker.de/heimstaerke-als-vorbild-fuehlt-sich-elversberg-bald-auch-in-der-fremde-heimisch-1279469/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T07:53:41Z",
+   "teaser": "Zu Hause ist Aufsteiger Elversberg eine kleine Macht, auswärts meist nur ein Punktelieferant. Das soll sich in Paderborn ändern - auch dank Torjäger Noel Futkeu, der immer besser in Schwung kommt.",
+   "clubs": [
+    31,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/aus-der-eigenen-haelfte-bremens-magische-nummer-10-1279261/video",
+   "title": "Aus der eigenen Hälfte: Bremens magische Nummer 10",
+   "link": "https://www.kicker.de/aus-der-eigenen-haelfte-bremens-magische-nummer-10-1279261/video",
+   "source": "kicker",
+   "published": "2026-12-09T23:01:00Z",
+   "teaser": "Ein Zauberfuß aus Brasilien begeisterte die Bremer-Fans über mehrere Jahre - und ein Geniestreich bleibt bis heute unvergessen. Diesen zeigen wir euch heute im zehnten Türchen unseres Video-Adventskalenders.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-dem-curda-schock-reagieren-ist-moeglich-auch-kompensieren-1279450/artikel",
+   "title": "Nach dem Curda-Schock: Reagieren ist möglich - auch kompensieren?",
+   "link": "https://www.kicker.de/nach-dem-curda-schock-reagieren-ist-moeglich-auch-kompensieren-1279450/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T21:48:01Z",
+   "teaser": "Mit dem 25-jährigen Außenbahnspieler fehlt dem Aufsteiger ein echter Leistungsträger. Wie gehen die Ostwestfalen auf und neben dem Platz mit dem Verletzten um?",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/vorwuerfe-und-ein-juristisch-kniffliger-teil-ruecktritt-neue-unruhe-in-gladbach-1279647/artikel",
+   "title": "Vorwürfe und ein juristisch kniffliger Teil-Rücktritt: Neue Unruhe in Gladbach",
+   "link": "https://www.kicker.de/vorwuerfe-und-ein-juristisch-kniffliger-teil-ruecktritt-neue-unruhe-in-gladbach-1279647/artikel",
+   "source": "kicker",
+   "published": "2026-12-09T20:54:01Z",
+   "teaser": "Bei Borussia Mönchengladbach geht es drunter und drüber - neben der sportlichen Misere rumort es auch in der Führungsebene. Jetzt sorgt ein Teil-Rücktritt im Aufsichtsrat für Unruhe.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/warum-schick-nach-bayerns-slavia-pleite-warnt-1279550/artikel",
    "title": "Warum Schick nach Bayerns Slavia-Pleite warnt",
@@ -2474,51 +2521,6 @@
    "teaser": "Jonas Urbig ist bei den Bayern der designierte Nachfolger von Manuel Neuer. Der 23-Jährige macht trotz aller Vergleiche aber klar, dass er seinen eigenen Weg gehen will.",
    "clubs": [
     40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-thema-tresoldi-und-die-perspektive-beim-fc-bayern-1277549/artikel",
-   "title": "Das Thema Tresoldi - und die Perspektive beim FC Bayern",
-   "link": "https://www.kicker.de/das-thema-tresoldi-und-die-perspektive-beim-fc-bayern-1277549/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T17:05:11Z",
-   "teaser": "Nicolo Tresoldi setzt seine rasante Entwicklung in Brügge fort und weckt Begehrlichkeiten. Sogar beim FC Bayern - mit einem Aber.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/blessin-aus-im-pokal-kotzt-mich-an-1277569/video",
-   "title": "Blessin: Aus im Pokal \"kotzt mich an\"",
-   "link": "https://www.kicker.de/blessin-aus-im-pokal-kotzt-mich-an-1277569/video",
-   "source": "kicker",
-   "published": "2026-12-03T16:24:11Z",
-   "teaser": "Alexander Blessin fordert nach dem Pokalaus gegen den SV Darmstadt seine Mannschaft auf, wieder fokussierten Fußball zu spielen. Das Ausscheiden hängt ihm noch immer nach.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/profiklubs-bekennen-sich-mehrheitlich-zu-501,profiklubs-mehrheitlich-fuer-50plus1-100.html",
-   "title": "Bei zwei Gegenstimmen: Profiklubs bekennen sich mehrheitlich zu 50+1",
-   "link": "https://www.sportschau.de/fussball/profiklubs-bekennen-sich-mehrheitlich-zu-501,profiklubs-mehrheitlich-fuer-50plus1-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-03T15:56:01Z",
-   "teaser": "Die deutschen Profiklubs haben sich im Dauerstreit um \"50+1\" mit einer klaren Mehrheit zur Investorenregel bekannt.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/mehr-druck-geht-nicht-die-grosse-derby-vorschau-zu-schalke-gegen-bvb-1277550/video",
-   "title": "Mehr Druck geht nicht: Die große Derby-Vorschau zu Schalke gegen BVB",
-   "link": "https://www.kicker.de/mehr-druck-geht-nicht-die-grosse-derby-vorschau-zu-schalke-gegen-bvb-1277550/video",
-   "source": "kicker",
-   "published": "2026-12-03T15:23:26Z",
-   "teaser": "Bei \"Was geht, Bundesliga?\" sprechen wir in der großen Vorschau auf Revierderby mit Gerald Asamoah und kicker-Reporter Patrick Kleinmann über die Ausgangssituation beider Klubs.",
-   "clubs": [
-    7,
-    9
    ],
    "transfer": false
   }
