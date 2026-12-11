@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:57:01Z",
+ "updated": "2026-12-11T17:59:53Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,249 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/undav-antwortet-spoettisch-auf-matthaeus-kritik-endlich-weiss-ich-woran-es-liegt-1280215/artikel",
+   "title": "Undav antwortet spöttisch auf Matthäus-Kritik: \"Endlich weiß ich, woran es liegt\"",
+   "link": "https://www.kicker.de/undav-antwortet-spoettisch-auf-matthaeus-kritik-endlich-weiss-ich-woran-es-liegt-1280215/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T17:51:36Z",
+   "teaser": "In einem am Freitag veröffentlichten kicker-Interview hat Lothar Matthäus das Auftreten von Deniz Undav gerügt. Wenige Stunden später reagierte der VfB-Kapitän auf die Kritik des Rekordnationalspielers.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bayerns-naechstes-fragezeichen-fehlt-olise-bei-der-wiedergutmachung-1280185/artikel",
+   "title": "Bayerns nächstes Fragezeichen: Fehlt Olise bei der Wiedergutmachung?",
+   "link": "https://www.kicker.de/bayerns-naechstes-fragezeichen-fehlt-olise-bei-der-wiedergutmachung-1280185/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T15:16:00Z",
+   "teaser": "Am Sonntag geht es für den FC Bayern darum, sich bei der TSG Hoffenheim für die Königsklassen-Blamage gegen Slavia Prag zu rehabilitieren. Ob Michael Olise bei der Wiedergutmachung helfen kann, ist allerdings fraglich.",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kabinen-drama-und-kapitaens-frage-bei-undav-die-gruende-fuer-die-vfb-krise-1280177/video",
+   "title": "Kabinen-Drama und Kapitäns-Frage bei Undav: Die Gründe für die VfB-Krise",
+   "link": "https://www.kicker.de/kabinen-drama-und-kapitaens-frage-bei-undav-die-gruende-fuer-die-vfb-krise-1280177/video",
+   "source": "kicker",
+   "published": "2026-12-11T14:59:02Z",
+   "teaser": "Beim VfB Stuttgart wird es ungemütlich kurz vor der Winterpause. In unserer neuen Folge \"Was geht, Bundesliga?\" sprechen wir mit Stuttgart-Experte George Moissidis über die Gründe der Krise, falsche Entscheidungen und die Auswirkungen auf …",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/demichelis-will-el-mala-mit-einem-startelf-debuetanten-stoppen-1280169/artikel",
+   "title": "Demichelis will El Mala mit einem Startelf-Debütanten stoppen",
+   "link": "https://www.kicker.de/demichelis-will-el-mala-mit-einem-startelf-debuetanten-stoppen-1280169/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T14:54:55Z",
+   "teaser": "Wegen zweier Ausfälle in der Innenverteidigung muss Leipzigs Trainer Martin Demichelis improvisieren - und wird beim Gastspiel in Köln einen Startelf-Debütanten ins Rennen schicken.",
+   "clubs": [
+    1635,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/werder-vor-dem-jahresausklang-wir-schwimmen-zwischen-den-welten-1280166/artikel",
+   "title": "Werder vor dem Jahresausklang: \"Wir schwimmen zwischen den Welten\"",
+   "link": "https://www.kicker.de/werder-vor-dem-jahresausklang-wir-schwimmen-zwischen-den-welten-1280166/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T14:35:00Z",
+   "teaser": "Dritter gegen Sechster - in Bremen steigt gegen Leverkusen das Topspiel dieses 13. Bundesliga-Spieltags: Wo steht Werder rund um die beiden letzten Partien in 2026?",
+   "clubs": [
+    6,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wagner-ueber-koelner-stimmungs-achterbahn-das-kennen-wir-1280165/video",
+   "title": "Wagner über Kölner Stimmungs-Achterbahn: \"Das kennen wir\"",
+   "link": "https://www.kicker.de/wagner-ueber-koelner-stimmungs-achterbahn-das-kennen-wir-1280165/video",
+   "source": "kicker",
+   "published": "2026-12-11T14:08:46Z",
+   "teaser": "In Köln werden nach Niederlagen schnell kritische Stimmen spürbar und nach Siegen genauso schnell euphorische. Wie es René Wagner aktuell verspürt erklärte der Effzeh-Trainer auf der Pressekonferenz.",
+   "clubs": [
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/video/als-sich-union-gegen-stuttgart-in-die-bundesliga-mauerte,historie-union-berlin-vfb-stuttgart-100.html",
+   "title": "Als sich Union gegen Stuttgart in die Bundesliga mauerte",
+   "link": "https://www.sportschau.de/video/als-sich-union-gegen-stuttgart-in-die-bundesliga-mauerte,historie-union-berlin-vfb-stuttgart-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-11T13:53:04Z",
+   "teaser": "Der VfB Stuttgart und Union Berlin treffen in der Bundesliga am 13. Spieltag aufeinander und blicken auf eine hitzige Relegation in der Saison 2019 zurück.",
+   "clubs": [
+    16,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
+   "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
+   "link": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-11T13:26:21Z",
+   "teaser": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/matthaeus-mit-harter-kritik-am-vfb-und-undav-1280136/video",
+   "title": "Matthäus mit harter Kritik am VfB und Undav",
+   "link": "https://www.kicker.de/matthaeus-mit-harter-kritik-am-vfb-und-undav-1280136/video",
+   "source": "kicker",
+   "published": "2026-12-11T13:24:46Z",
+   "teaser": "Lothar Matthäus sprach im Interview mit dem kicker über die aktuelle Situation beim VfB Stuttgart und dessen Kapitän Deniz Undav.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-verletzungen-beim-bvb-manes-chance-birgt-ein-risiko-100.html",
+   "title": "Verletzungen beim BVB - Manes Chance birgt ein Risiko",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-verletzungen-beim-bvb-manes-chance-birgt-ein-risiko-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-11T13:22:00Z",
+   "teaser": "Der BVB hat personelle Probleme. Filippo Manes überzeugende Leistungen sind daher Gold wert. Aber auch da gibt es ein Problem.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel",
+   "title": "\"Etwas, das ihn stört\": Köln-Kapitän Schwäbe ist weiter fraglich",
+   "link": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T13:14:00Z",
+   "teaser": "Seit zwei Wochen wird Torhüter Marvin Schwäbe von Rückenproblemen geplagt. Die sind auch vor dem Heimspiel gegen RB Leipzig noch nicht vollends überwunden.",
+   "clubs": [
+    1635,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/naechster-ausfall-in-der-vfb-abwehr-fuer-hendriks-ist-das-jahr-gelaufen-1280137/artikel",
+   "title": "Nächster Ausfall in der VfB-Abwehr: Für Hendriks ist das Jahr gelaufen",
+   "link": "https://www.kicker.de/naechster-ausfall-in-der-vfb-abwehr-fuer-hendriks-ist-das-jahr-gelaufen-1280137/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T13:10:53Z",
+   "teaser": "Die Niederlage in der Champions League gegen Lille OSC tat nicht nur aufgrund der sportlichen Situation weh. Mit Ramon Hendriks beklagt der VfB Stuttgart einen weiteren Ausfall in der Defensive.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/matthaeus-leidet-mit-gladbach-will-gar-nicht-an-einen-abstieg-denken-1280148/video",
+   "title": "Matthäus leidet mit Gladbach: \"Will gar nicht an einen Abstieg denken\"",
+   "link": "https://www.kicker.de/matthaeus-leidet-mit-gladbach-will-gar-nicht-an-einen-abstieg-denken-1280148/video",
+   "source": "kicker",
+   "published": "2026-12-11T13:07:02Z",
+   "teaser": "Borussia Mönchengladbach ist diese Saison in akuter Abstiegsnot. Weltmeister Lothar Matthäus leidet mit seinem Ex-Verein mit.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Quansah spielt sich in den Fokus von Top-Klubs - Lewandowski-Gerüchte haltlos",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T12:57:39Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel",
+   "title": "Das ist dran an den Bayern-Gerüchten um Lewandowski und Choupo-Moting",
+   "link": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T12:47:40Z",
+   "teaser": "Reagiert der FC Bayern auf die Verletzungsmisere mit Januar-Transfers oder nicht? Gibt er im Gegenteil sogar Spieler ab, die nicht zum Zug kommen? Der kicker gibt einen kleinen Überblick.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/wir-waren-in-der-falle-hellmann-zum-eintracht-jahr-2026-1279201/video",
+   "title": "\"Wir waren in der Falle\": Hellmann zum Eintracht-Jahr 2026",
+   "link": "https://www.kicker.de/wir-waren-in-der-falle-hellmann-zum-eintracht-jahr-2026-1279201/video",
+   "source": "kicker",
+   "published": "2026-12-11T09:05:47Z",
+   "teaser": "Eintracht-Boss Axel Hellmann sprach mit kicker-Reporter Julian Franzke exklusiv über das Fußballjahr 2026, in dem Eintracht Frankfurt mit Inkonstanz zu kämpfen hatte, Trainerwechsel vollzog, die nicht funktionierten und mit Neu-Trainer Adi …",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/das-bundesliga-quiz-zum-13-spieltag-1280046/artikel",
+   "title": "Das Bundesliga-Quiz zum 13. Spieltag",
+   "link": "https://www.kicker.de/das-bundesliga-quiz-zum-13-spieltag-1280046/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T08:49:42Z",
+   "teaser": "Wie gut bist du auf den 13. Spieltag der Bundesliga-Saison 2026/27 vorbereitet?",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kramaric-auf-der-pirsch-wer-am-haeufigsten-gegen-bayern-in-der-bundesliga-traf-880977/slideshow",
+   "title": "Kramaric auf der Pirsch: Wer am häufigsten gegen Bayern in der Bundesliga traf",
+   "link": "https://www.kicker.de/kramaric-auf-der-pirsch-wer-am-haeufigsten-gegen-bayern-in-der-bundesliga-traf-880977/slideshow",
+   "source": "kicker",
+   "published": "2026-12-11T05:48:54Z",
+   "teaser": "Lange war Marco Reus der gefährlichste aktive BL-Spieler gegen den FC Bayern. Inzwischen hat Hoffenheims Andrej Kramaric den Ex-Dortmunder abgelöst. Bis zum Allzeit-Rekord fehlt jedoch noch einiges - und ein Spieler hat sogar mehr Tore als …",
+   "clubs": [
+    40,
+    7,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-hsv-gegen-fc-schalke-04-heute-live-im-free-tv-und-stream-1279570/artikel",
+   "title": "Wer überträgt HSV gegen FC Schalke 04 heute live im Free-TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-hsv-gegen-fc-schalke-04-heute-live-im-free-tv-und-stream-1279570/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T05:00:00Z",
+   "teaser": "Zum Auftakt des 13. Spieltags duellieren sich der Hamburger SV und Schalke 04. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fairplay-award-statt-elfmeter-die-bundesliga-vor-dem-var-1278732/video",
+   "title": "Fairplay-Award statt Elfmeter: Die Bundesliga vor dem VAR",
+   "link": "https://www.kicker.de/fairplay-award-statt-elfmeter-die-bundesliga-vor-dem-var-1278732/video",
+   "source": "kicker",
+   "published": "2026-12-10T23:01:00Z",
+   "teaser": "In Zeiten vor dem VAR half den Schiedsrichtern der Bundesliga manchmal auch die Fairness der Spieler. Im elften Türchen unseres Video-Adventskalenders zeigen wir euch ein Beispiel dafür.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/blessin-appell-an-schiedsrichter-es-geht-mir-nur-um-die-fairness-1279938/video",
    "title": "Blessin-Appell an Schiedsrichter: \"Es geht mir nur um die Fairness\"",
@@ -48,6 +291,18 @@
     87
    ],
    "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-100.html",
+   "title": "Frankfurt erwartet Biegen und Brechen bei der Borussia",
+   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-10T16:34:34Z",
+   "teaser": "Adi Hütter kehrt mit Eintracht Frankfurt an seine alte Wirkungsstätte zurück. Sonderlich emotional wird der Abend aber wohl nicht, dafür erwartet Hütter einen Tabellenletzten, der eigentlich ganz woanders stehen müsste.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/wie-der-bvb-die-infektionswelle-stoppen-will-und-wo-die-grenzen-liegen-1279840/artikel",
@@ -482,16 +737,6 @@
     134
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Antwerpen trennt sich von Compper - Bleibt Alisson in Liverpool?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T16:26:02Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/linksruck-in-koeln-die-zwickmuehle-mit-der-schokoladenseite-1279062/artikel",
@@ -2264,257 +2509,6 @@
    "source": "kicker",
    "published": "2026-12-04T21:53:07Z",
    "teaser": "Sven Ulreich überragte gegen den SC Paderborn und wurde von den Fans des FC Bayern entsprechend gefeiert. Aus München berichtet kicker-Reporter Mario Krischel.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-zollt-bvb-respekt-und-spricht-ueber-vorbild-kovac-1277861/video",
-   "title": "Muslic zollt BVB Respekt und spricht über \"Vorbild\" Kovac",
-   "link": "https://www.kicker.de/muslic-zollt-bvb-respekt-und-spricht-ueber-vorbild-kovac-1277861/video",
-   "source": "kicker",
-   "published": "2026-12-04T21:39:55Z",
-   "teaser": "Miron Muslic sprach vor dem Revierderby über den Respekt, den er dem BVB und dessen Trainer Niko Kovac entgegenbringt.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/als-gladbach-leverkusen-ein-halbes-dutzend-einschenkte,historie-leverkusen-gladbach-100.html",
-   "title": "Als Gladbach Leverkusen ein halbes Dutzend einschenkte",
-   "link": "https://www.sportschau.de/fussball/bundesliga/als-gladbach-leverkusen-ein-halbes-dutzend-einschenkte,historie-leverkusen-gladbach-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-04T21:39:20Z",
-   "teaser": "Seit 2010 hat Leverkusen in der Bundesliga nicht mehr sechs oder mehr Gegentore bekommen. Die Mannschaft der das damals gelang? Borussia Mönchengladbach, mit einem 18-jährigen Patrick Herrmann, dem bei seinem Startelf-Debüt ein Doppelpack …",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-vor-heimspiel-gegen-bremen-wie-adi-huetter-das-eintracht-feuer-entfacht-hat-100.html",
-   "title": "Wie Adi Hütter das Eintracht-Feuer entfacht hat",
-   "link": "https://www.sportschau.de/regional/hr/hr-vor-heimspiel-gegen-bremen-wie-adi-huetter-das-eintracht-feuer-entfacht-hat-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-04T20:14:53Z",
-   "teaser": "In angemessener Ruhe hat Adi Hütter die Eintracht mit mutigen Entscheidungen zurück in die Spur gebracht. Die Mannschaft macht wieder Spaß. Gegen Bremen aber wird die zurückgewonnene Wehrhaftigkeit auf eine harte Probe gestellt.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ulreich-ueberholt-butt-die-aeltesten-bayern-spieler-der-bundesliga-1118454/slideshow",
-   "title": "Ulreich überholt Butt: Die ältesten Bayern-Spieler der Bundesliga",
-   "link": "https://www.kicker.de/ulreich-ueberholt-butt-die-aeltesten-bayern-spieler-der-bundesliga-1118454/slideshow",
-   "source": "kicker",
-   "published": "2026-12-04T19:31:47Z",
-   "teaser": "Durch die Verletzungen von Manuel Neuer und Jonas Urbig kommt Sven Ulreich für den FC Bayern in der Bundesliga nochmal zum Einsatz. Damit macht der 38-Jährige einen Sprung im Ranking der ältesten Bayern-Spieler. Die Top 10 zum Durchklicken …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-sc-paderborn-07,audiostream-bayern-muenchen-gegen-sc-paderborn-07-100.html",
-   "title": "Live hören: Bayern München gegen SC Paderborn 07 - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-sc-paderborn-07,audiostream-bayern-muenchen-gegen-sc-paderborn-07-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-04T19:15:00Z",
-   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 04.12.2026 um 20:30 Uhr. SC Paderborn 07 spielt in München.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/was-thioune-an-den-bremer-comeback-qualitaeten-nervt-1277680/artikel",
-   "title": "Was Thioune an den Bremer Comeback-Qualitäten nervt",
-   "link": "https://www.kicker.de/was-thioune-an-den-bremer-comeback-qualitaeten-nervt-1277680/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T18:56:22Z",
-   "teaser": "Der SV Werder Bremen beeindruckt mit einem Bundesliga-Rekord - und doch würde sich Coach Daniel Thioune das Ganze künftig etwas anders wünschen.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/demichelis-verteidigt-sich-nein-nein-nein-niemals-1277879/video",
-   "title": "Demichelis verteidigt sich: \"Nein, nein, nein, niemals\"",
-   "link": "https://www.kicker.de/demichelis-verteidigt-sich-nein-nein-nein-niemals-1277879/video",
-   "source": "kicker",
-   "published": "2026-12-04T18:44:04Z",
-   "teaser": "Leverkusens Facundo Medina ging im Pokalspiel gegen RB Leipzig auf Brajan Gruda los und kassierte eine saftige Sperre. RB-Coach Martin Demechelis spricht nun über seine Aussagen direkt nach Abpfiff.",
-   "clubs": [
-    1635,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/live-folgt-das-naechste-schuetzenfest-bayern-empfaengt-mit-karl-und-boey-paderborn-1277063/artikel",
-   "title": "LIVE! Folgt das nächste Schützenfest? Bayern empfängt mit Karl und Boey Paderborn",
-   "link": "https://www.kicker.de/live-folgt-das-naechste-schuetzenfest-bayern-empfaengt-mit-karl-und-boey-paderborn-1277063/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T18:31:04Z",
-   "teaser": "Mit einem 6:1 im Pokal meldete sich der FC Bayern nach drei sieglosen Partien beeindruckend zurück. Nun soll es in der Liga wieder laufen. Doch auch der SC Paderborn fackelte bei der 8:1-Demontage des FC Schalke 04 ein Feuerwerk ab. Folgt …",
-   "clubs": [
-    40,
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-mutter-aller-derbys-die-besten-revierderbys-im-ranking-1277585/video",
-   "title": "\"Die Mutter aller Derbys\": Die besten Revierderbys im Ranking",
-   "link": "https://www.kicker.de/die-mutter-aller-derbys-die-besten-revierderbys-im-ranking-1277585/video",
-   "source": "kicker",
-   "published": "2026-12-04T17:51:55Z",
-   "teaser": "Das Revierderby schrieb schon so einige spektakuläre Geschichten. Die kicker-Reporter Patrick Kleinmann, Toni Lieto und Christian Woop haben die letzten zwölf Duelle mithilfe einer Tier List diskutiert.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/chabots-ausfall-und-die-folgen-wer-ersetzt-den-abwehr-jeff-1277801/artikel",
-   "title": "Chabots Ausfall und die Folgen: Wer ersetzt den Abwehr-Jeff?",
-   "link": "https://www.kicker.de/chabots-ausfall-und-die-folgen-wer-ersetzt-den-abwehr-jeff-1277801/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T17:40:59Z",
-   "teaser": "Er ist in dieser Saison einer der Wenigen, die konstant ihre Leistung abrufen: Doch jetzt fällt Jeff Chabot bis Jahresende aus und wirft die Frage auf, wie die Stuttgarter darauf reagieren werden.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/umfrage-sind-sechs-spiele-sperre-fuer-bayers-medina-gerechtfertigt-1277864/artikel",
-   "title": "Umfrage: Sind sechs Spiele Sperre für Bayers Medina gerechtfertigt?",
-   "link": "https://www.kicker.de/umfrage-sind-sechs-spiele-sperre-fuer-bayers-medina-gerechtfertigt-1277864/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T17:22:19Z",
-   "teaser": "Für seinen Ausraster im DFB-Pokal-Achtelfinale gegen Brajan Gruda wurde Bayer Leverkusens Facundo Medina vom DFB für sechs Pflichtspiele gesperrt. Für dich ein angemessenes Strafmaß?",
-   "clubs": [
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-verteidigt-freie-tage-halte-nichts-von-aktionismus-1277860/video",
-   "title": "Muslic verteidigt freie Tage: \"Halte nichts von Aktionismus\"",
-   "link": "https://www.kicker.de/muslic-verteidigt-freie-tage-halte-nichts-von-aktionismus-1277860/video",
-   "source": "kicker",
-   "published": "2026-12-04T16:52:52Z",
-   "teaser": "Trotz der 1:8-Niederlage in Paderborn hat Schalke-Trainer Miron Muslic die zwei freien Tagen für seine Spieler beibehalten. Das sei schon vor Wochen geplant worden.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-ich-habe-mir-das-einmal-in-18-monaten-herausgenommen-1277857/video",
-   "title": "Muslic: \"Ich habe mir das einmal in 18 Monaten herausgenommen\"",
-   "link": "https://www.kicker.de/muslic-ich-habe-mir-das-einmal-in-18-monaten-herausgenommen-1277857/video",
-   "source": "kicker",
-   "published": "2026-12-04T16:49:33Z",
-   "teaser": "Nach seiner Wutrede vom vergangenen Samstag hat sich Miron Muslic auf Nachfrage unseres kicker-Reporters Toni Lieto noch einmal dazu geäußert und seine Beweggründe erklärt.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193993/bayern-muenchen_sc-paderborn-07/liveticker",
-   "title": "Ab 20.30 Uhr live - Zweites Heimspiel der Woche für Bayern",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193993/bayern-muenchen_sc-paderborn-07/liveticker",
-   "source": "Sportschau",
-   "published": "2026-12-04T16:41:21Z",
-   "teaser": "Die Bundesliga startet mit einem Heimspiel der Bayern in den zwölften. Spieltag. Aufsteiger Paderborn ist zu Gast, die zuletzt Schalke gnadenlos mit 8:1 schlugen. Bayern muss auf den rotgesperrten Kimmich verzichten.",
-   "clubs": [
-    40,
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/leidenschaft-statt-wutrede-wie-muslic-den-blick-aufs-derby-richtet-1277839/video",
-   "title": "Leidenschaft statt Wutrede: Wie Muslic den Blick aufs Derby richtet",
-   "link": "https://www.kicker.de/leidenschaft-statt-wutrede-wie-muslic-den-blick-aufs-derby-richtet-1277839/video",
-   "source": "kicker",
-   "published": "2026-12-04T16:02:10Z",
-   "teaser": "Das 1:8 in Paderborn und die anschließende Wutrede von Schalke-Trainer Miron Muslic hallt weiterhin nach. Doch mittlerweile richten sich die Blicke wieder nach vorne, auf das Revierderby zuhause gegen Dortmund. Dementsprechend zeigte sich …",
-   "clubs": [
-    7,
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/demichelis-mit-klaren-worten-habe-medina-niemals-geschuetzt-1277828/artikel",
-   "title": "Demichelis mit klaren Worten: \"Habe Medina niemals geschützt\"",
-   "link": "https://www.kicker.de/demichelis-mit-klaren-worten-habe-medina-niemals-geschuetzt-1277828/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T16:01:21Z",
-   "teaser": "Zwei Tage nach dem Pokalthriller in Leverkusen hat Leipzigs Trainer Martin Demichelis mit deutlichen Worten auf den Ausraster von Facundo Medina gegen Brajan Gruda und die Rolle von Schiedsrichter Matthias Jöllenbeck reagiert.",
-   "clubs": [
-    1635,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-auf-kuschelkurs-lasse-meine-fuehrungsspieler-nicht-fallen-1277833/artikel",
-   "title": "Muslic auf Kuschelkurs: \"Lasse meine Führungsspieler nicht fallen\"",
-   "link": "https://www.kicker.de/muslic-auf-kuschelkurs-lasse-meine-fuehrungsspieler-nicht-fallen-1277833/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T15:59:38Z",
-   "teaser": "Erstmals seit seiner Wutrede in Paderborn hat sich Schalkes Trainer Miron Muslic öffentlich zu seiner harschen Kritik an der Mannschaft geäußert. Dabei verfolgte er eine auffallend bedächtig-ruhige Linie.",
-   "clubs": [
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/guter-naehrboden-fuer-stuermer-burkardt-und-ebnoutalib-setzen-eine-frankfurter-tradition-fort-1277675/artikel",
-   "title": "\"Guter Nährboden für Stürmer\": Burkardt und Ebnoutalib setzen eine Frankfurter Tradition fort",
-   "link": "https://www.kicker.de/guter-naehrboden-fuer-stuermer-burkardt-und-ebnoutalib-setzen-eine-frankfurter-tradition-fort-1277675/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T15:01:19Z",
-   "teaser": "Beim Top-Spiel zwischen Eintracht Frankfurt und Werder Bremen treffen am Samstagabend drei äußerst erfolgreiche deutsche Nationalspieler aufeinander. Trainer Adi Hütter ist voll des Lobes - und steht vor der Herausforderung, einen Platz …",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetter-lobt-koch-hat-die-mannschaft-absolut-im-griff-1277827/video",
-   "title": "Hütter lobt Koch: \"Hat die Mannschaft absolut im Griff\"",
-   "link": "https://www.kicker.de/huetter-lobt-koch-hat-die-mannschaft-absolut-im-griff-1277827/video",
-   "source": "kicker",
-   "published": "2026-12-04T14:51:20Z",
-   "teaser": "Frankfurts Trainer Adi Hütter spricht auf der Pressekonferenz über seine Führungsspieler, und lobt große Teile seiner Mannschaft nach der Leistung gegen Borussia Dortmund im Pokal.",
-   "clubs": [
-    7,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gegen-paderborn-erneut-im-kader-fc-bayern-bindet-16-jaehrigen-podar-stiube-1277812/artikel",
-   "title": "Gegen Paderborn erneut im Kader: FC Bayern bindet 16-jährigen Podar-Stiube",
-   "link": "https://www.kicker.de/gegen-paderborn-erneut-im-kader-fc-bayern-bindet-16-jaehrigen-podar-stiube-1277812/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T14:43:02Z",
-   "teaser": "David Podar-Stiube bleibt dem FC Bayern länger erhalten. Die Münchner verlängerten den Vertrag mit dem Nachwuchskeeper, der in dieser Saison mit 16 Jahren bereits Profiluft schnuppern durfte, vorzeitig.",
    "clubs": [
     40,
     31
