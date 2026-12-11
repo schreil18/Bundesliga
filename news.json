@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:13:33Z",
+ "updated": "2026-12-11T01:57:01Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,177 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/blessin-appell-an-schiedsrichter-es-geht-mir-nur-um-die-fairness-1279938/video",
+   "title": "Blessin-Appell an Schiedsrichter: \"Es geht mir nur um die Fairness\"",
+   "link": "https://www.kicker.de/blessin-appell-an-schiedsrichter-es-geht-mir-nur-um-die-fairness-1279938/video",
+   "source": "kicker",
+   "published": "2026-12-10T17:42:21Z",
+   "teaser": "Nach einigen strittigen Schiedsrichter-Entscheidungen gegen Borussia Mönchengladbach in den vergangenen Wochen richtet Alexander Blessin einen Appell an die Unparteiischen. Auch einen Anruf bei DFB-Schiri-Chef Knut Kircher schließt er …",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kuenftig-auch-auf-grosser-buehne-exner-und-schwermer-stehen-auf-der-fifa-liste-1279848/artikel",
+   "title": "Künftig auch auf großer Bühne: Exner und Schwermer stehen auf der FIFA-Liste",
+   "link": "https://www.kicker.de/kuenftig-auch-auf-grosser-buehne-exner-und-schwermer-stehen-auf-der-fifa-liste-1279848/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T17:15:00Z",
+   "teaser": "Zwei deutsche Spitzen-Schiedsrichter dürfen sich künftig auf der großen Bühne beweisen: Dr. Florian Exner und Miriam Schwermer stehen auf der FIFA-Liste der Unparteiischen.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/huetters-rueckkehr-nach-gladbach-und-der-letzte-blick-zurueck-ich-wuerde-es-anders-loesen-1279871/artikel",
+   "title": "Hütters Rückkehr nach Gladbach und der letzte Blick zurück: \"Ich würde es anders lösen\"",
+   "link": "https://www.kicker.de/huetters-rueckkehr-nach-gladbach-und-der-letzte-blick-zurueck-ich-wuerde-es-anders-loesen-1279871/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T16:41:03Z",
+   "teaser": "Adi Hütter kehrt erstmals seit seiner Entlassung 2022 beruflich nach Mönchengladbach zurück. Vor dem Duell mit seiner Eintracht blickte der 56-Jährige noch einmal auf den umstrittenen Wechsel vor fünfeinhalb Jahren zurück - und sprach ein …",
+   "clubs": [
+    87
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/wie-der-bvb-die-infektionswelle-stoppen-will-und-wo-die-grenzen-liegen-1279840/artikel",
+   "title": "Wie der BVB die Infektionswelle stoppen will - und wo die Grenzen liegen",
+   "link": "https://www.kicker.de/wie-der-bvb-die-infektionswelle-stoppen-will-und-wo-die-grenzen-liegen-1279840/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T16:15:48Z",
+   "teaser": "Borussia Dortmund kämpft im Jahresendspurt auch mit vielen Krankheitsfällen. Die Gründe - und was der BVB dagegen machen will.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/huetter-ueberrascht-die-statistik-kannte-ich-nicht-1279911/video",
+   "title": "Hütter überrascht: \"Die Statistik kannte ich nicht\"",
+   "link": "https://www.kicker.de/huetter-ueberrascht-die-statistik-kannte-ich-nicht-1279911/video",
+   "source": "kicker",
+   "published": "2026-12-10T15:45:25Z",
+   "teaser": "Frankfurt-Coach Adi Hütter wird vor dem Duell mit Borussia Mönchengladbach von einer Statistik überrascht und hat einen kleinen Einwand.",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bayern-winkt-vereinsrekord-die-laengsten-serien-ohne-auswaertsniederlage-1116596/slideshow",
+   "title": "Bayern winkt Vereinsrekord: Die längsten Serien ohne Auswärtsniederlage",
+   "link": "https://www.kicker.de/bayern-winkt-vereinsrekord-die-laengsten-serien-ohne-auswaertsniederlage-1116596/slideshow",
+   "source": "kicker",
+   "published": "2026-12-10T14:41:19Z",
+   "teaser": "Am kommenden Wochenende können die Bayern einen Vereinsrekord einstellen. Seit Anfang Januar 2025 ist der FCB auswärts ungeschlagen - nur Bayer Leverkusen legte einst eine längere Serie hin.",
+   "clubs": [
+    40,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/baum-erinnert-an-alcacer-tor-gedacht-das-stadion-bricht-zusammen-1279882/video",
+   "title": "Baum erinnert an Alcacer-Tor: \"Gedacht das Stadion bricht zusammen\"",
+   "link": "https://www.kicker.de/baum-erinnert-an-alcacer-tor-gedacht-das-stadion-bricht-zusammen-1279882/video",
+   "source": "kicker",
+   "published": "2026-12-10T14:17:54Z",
+   "teaser": "Auf der Pressekonferenz vor dem Spiel bei Borussia Dortmund spricht FCA-Trainer Manuel Baum über die Stärken des BVB und erinnert an einen Siegtreffer aus dem Jahre 2018.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dfb-weist-bayerns-einspruch-gegen-kimmichs-sperre-ab-1277603/artikel",
+   "title": "DFB weist Bayerns Einspruch gegen Kimmichs Sperre ab",
+   "link": "https://www.kicker.de/dfb-weist-bayerns-einspruch-gegen-kimmichs-sperre-ab-1277603/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T14:04:02Z",
+   "teaser": "Nach seiner Roten Karte in Hamburg war Joshua Kimmich vom DFB für drei Spiele gesperrt worden. Die Bayern legten dagegen Einspruch ein - und hatten keinen Erfolg.",
+   "clubs": [
+    40,
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/posch-in-der-achterbahn-vom-anker-zum-wackelkandidaten-und-zurueck-1279530/artikel",
+   "title": "Posch in der Achterbahn: Vom Anker zum Wackelkandidaten und zurück",
+   "link": "https://www.kicker.de/posch-in-der-achterbahn-vom-anker-zum-wackelkandidaten-und-zurueck-1279530/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T13:18:52Z",
+   "teaser": "Kürzlich noch zweimal in Folge die Note 6, dann plötzlich die beste Saisonleistung: Stefan Posch steht wie kein zweiter Profi sinnbildlich für die Mainzer Schwankungen.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nicht-zu-grosse-toene-spucken-bvb-auf-dem-weg-zur-herbstmeisterschaft-1279859/video",
+   "title": "\"Nicht zu große Töne spucken\": BVB auf dem Weg zur Herbstmeisterschaft",
+   "link": "https://www.kicker.de/nicht-zu-grosse-toene-spucken-bvb-auf-dem-weg-zur-herbstmeisterschaft-1279859/video",
+   "source": "kicker",
+   "published": "2026-12-10T13:16:10Z",
+   "teaser": "Borussia Dortmund muss für den Rest des Jahres auf Gregor Kobel verzichten. Am Samstag soll ein weiterer Schritt Richtung Herbstmeisterschaft gemacht werden. Aus Dortmund berichtet kicker-Reporter Christian Woop.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-top-torwart-kobel-fehlt-dem-bvb-100.html",
+   "title": "Top-Torwart Kobel fehlt dem BVB",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-top-torwart-kobel-fehlt-dem-bvb-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-10T12:39:22Z",
+   "teaser": "Borussia Dortmund muss in den letzten beiden Bundesligaspielen vor Weihnachten auf Gregor Kobel verzichten.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kovac-die-jungs-betreiben-raubbau-an-ihrem-koerper-1279844/video",
+   "title": "Kovac: \"Die Jungs betreiben Raubbau an ihrem Körper\"",
+   "link": "https://www.kicker.de/kovac-die-jungs-betreiben-raubbau-an-ihrem-koerper-1279844/video",
+   "source": "kicker",
+   "published": "2026-12-10T12:39:21Z",
+   "teaser": "Nach dem Sieg gegen Inter Mailand und vor dem Spiel gegen Augsburg spricht BVB-Coach Niko Kovac über die körperliche Belastung, der Mannschaften ausgesetzt sind und die Wichtigkeit der Herbstmeisterschaft.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ein-generalversagen-matthaeus-zaehlt-bayern-an-1279829/artikel",
+   "title": "\"Ein Generalversagen\": Matthäus zählt Bayern an",
+   "link": "https://www.kicker.de/ein-generalversagen-matthaeus-zaehlt-bayern-an-1279829/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T12:35:03Z",
+   "teaser": "Er ist Rekordnationalspieler, Weltmeister und Deutschlands Fußball-Experte Nummer 1. Lothar Matthäus hat sich nach dem 3:5 gegen Slavia Prag zur aktuellen Lage beim FC Bayern geäußert.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kobel-fehlt-dem-bvb-bis-jahresende-1279831/artikel",
+   "title": "Kobel fehlt dem BVB bis Jahresende",
+   "link": "https://www.kicker.de/kobel-fehlt-dem-bvb-bis-jahresende-1279831/artikel",
+   "source": "kicker",
+   "published": "2026-12-10T11:38:31Z",
+   "teaser": "Borussia Dortmund muss in den letzten beiden Spielen des Kalenderjahres auf Torhüter Gregor Kobel verzichten. Der Schweizer hat sich einem Eingriff am Knie unterzogen.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/heimstaerke-als-vorbild-fuehlt-sich-elversberg-bald-auch-in-der-fremde-heimisch-1279469/artikel",
    "title": "Heimstärke als Vorbild: Fühlt sich Elversberg bald auch in der Fremde heimisch?",
@@ -2347,180 +2518,6 @@
    "clubs": [
     40,
     31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/als-matriciani-im-revierderby-zu-goatriciani-wurde-1276584/video",
-   "title": "Als Matriciani im Revierderby zu \"Goatriciani\" wurde",
-   "link": "https://www.kicker.de/als-matriciani-im-revierderby-zu-goatriciani-wurde-1276584/video",
-   "source": "kicker",
-   "published": "2026-12-04T14:40:23Z",
-   "teaser": "Die Saison 2022/23 fand für den FC Schalke 04 mit dem Abstieg ein bitteres Ende. Doch zumindest das Rückspiel gegen den Rivalen Borussia Dortmund dürften die Fans noch in guter Erinnerung behalten. Vor allem wegen eines Schalkers, der sich …",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/warum-guirassy-trotz-kleiner-ladehemmung-unverzichtbar-ist-1277794/artikel",
-   "title": "Warum Guirassy trotz kleiner Ladehemmung unverzichtbar ist",
-   "link": "https://www.kicker.de/warum-guirassy-trotz-kleiner-ladehemmung-unverzichtbar-ist-1277794/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T14:36:21Z",
-   "teaser": "Serhou Guirassy muss bei Borussia Dortmund gerade mehr Fußball arbeiten als spielen. Trainer Niko Kovac sieht darin aber auch eine Chance.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wagner-kann-mit-so-einem-spiel-lange-nicht-leben-1277815/video",
-   "title": "Wagner: \"Kann mit so einem Spiel lange nicht leben\"",
-   "link": "https://www.kicker.de/wagner-kann-mit-so-einem-spiel-lange-nicht-leben-1277815/video",
-   "source": "kicker",
-   "published": "2026-12-04T14:26:27Z",
-   "teaser": "Vor dem Spiel beim FC Augsburg erklärte René Wagner, warum die DFB-Pokal-Niederlage gegen Holstein Kiel nur noch bei ihm im Kopf stattfindet.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/leverkusen-legt-einspruch-ein-martinez-nimmt-fantastischen-medina-in-schutz-1277750/artikel",
-   "title": "Leverkusen legt Einspruch ein - Martinez nimmt \"fantastischen\" Medina in Schutz",
-   "link": "https://www.kicker.de/leverkusen-legt-einspruch-ein-martinez-nimmt-fantastischen-medina-in-schutz-1277750/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T14:16:03Z",
-   "teaser": "Der Platzverweis für Facundo Medina im DFB-Pokal gegen Leipzig hat auch Konsequenzen für die Liga. Bayer Leverkusen ficht die Sperre über je drei Spiele in beiden Wettbewerben an. Gegen Gladbach muss der Argentinier aber definitiv ersetzt …",
-   "clubs": [
-    1635,
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schmied-fehlt-koeln-bis-jahresende-schwaebe-zurueck-zwischen-den-pfosten-1277781/artikel",
-   "title": "Schmied fehlt Köln bis Jahresende - Schwäbe zurück zwischen den Pfosten",
-   "link": "https://www.kicker.de/schmied-fehlt-koeln-bis-jahresende-schwaebe-zurueck-zwischen-den-pfosten-1277781/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T13:57:31Z",
-   "teaser": "Der 1. FC Köln will beim FC Augsburg die 2:5-Pokalklatsche in Kiel vergessen machen. Dafür nicht mit von der Partie sein wird Joel Schmied, der mit einer Muskelverletzung länger fehlen wird. Marvin Schwäbe kehrt hingegen zurück.",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wird-kein-zweites-mal-vorkommen-bvb-gibt-sich-vor-dem-derby-gelassen-1277789/video",
-   "title": "\"Wird kein zweites Mal vorkommen\": BVB gibt sich vor dem Derby gelassen",
-   "link": "https://www.kicker.de/wird-kein-zweites-mal-vorkommen-bvb-gibt-sich-vor-dem-derby-gelassen-1277789/video",
-   "source": "kicker",
-   "published": "2026-12-04T13:33:36Z",
-   "teaser": "Nach dem Pokal-Aus gegen Frankfurt und vor dem Revierderby gegen Schalke vertraut Niko Kovac auf die Dortmunder Stärken. kicker-Reporter Christian Woop berichtet.",
-   "clubs": [
-    7,
-    91,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bundesliga-spendet-vier-millionen-euro-1277698/artikel",
-   "title": "Bundesliga spendet vier Millionen Euro",
-   "link": "https://www.kicker.de/bundesliga-spendet-vier-millionen-euro-1277698/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T10:03:14Z",
-   "teaser": "Die 36 Klubs aus Bundesliga und 2. Bundesliga haben ihr gemeinsames Eintreten für eine freie und offene Gesellschaft bekräftigt. Aus dem Förderfonds der Bundesliga Stiftung kommt zudem eine Spende in Millionen-Höhe.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/trio-um-eilts-in-den-bremer-aufsichtsrat-entsendet-1277687/artikel",
-   "title": "Trio um Eilts in den Bremer Aufsichtsrat entsendet",
-   "link": "https://www.kicker.de/trio-um-eilts-in-den-bremer-aufsichtsrat-entsendet-1277687/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T09:25:07Z",
-   "teaser": "Neben Präsident Philipp Mehrtens wurden Vizepräsidentin Claudia Lasch und auch Werders Ehrenspielführer Dieter Eilts in den Bremer Aufsichtsrat entsendet. Das gab der SVW am Freitagmorgen bekannt.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/vier-minuten-die-in-die-bundesliga-geschichte-eingingen-1276959/video",
-   "title": "Vier Minuten, die in die Bundesliga-Geschichte eingingen",
-   "link": "https://www.kicker.de/vier-minuten-die-in-die-bundesliga-geschichte-eingingen-1276959/video",
-   "source": "kicker",
-   "published": "2026-12-04T05:17:48Z",
-   "teaser": "Im Mai 2001 gehen vier Minuten Bundesliga in die Geschichtsbücher ein. Im vierten Türchen unseres Video-Adventskalenders zeigen wir das wohl legendärste Saisonfinale der Bundesliga.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-sc-paderborn-heute-live-im-tv-und-stream-1276991/artikel",
-   "title": "Wer überträgt FC Bayern München gegen SC Paderborn heute live im TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-fc-bayern-muenchen-gegen-sc-paderborn-heute-live-im-tv-und-stream-1276991/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T05:00:00Z",
-   "teaser": "Nach dem geglückten Viertelfinaleinzug im DFB-Pokal steht für die Bayern das Heimspiel gegen den SC Paderborn an. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/faehrmann-ueber-revierderby-kann-die-ganze-schalker-saison-retten-1277617/video",
-   "title": "Fährmann über Revierderby: \"Kann die ganze Schalker Saison retten\"",
-   "link": "https://www.kicker.de/faehrmann-ueber-revierderby-kann-die-ganze-schalker-saison-retten-1277617/video",
-   "source": "kicker",
-   "published": "2026-12-03T21:08:26Z",
-   "teaser": "Ralf Fährmann freut sich auf das Revierderby zwischen Schalke 04 und Borussia Dortmund. Für den Ex-Keeper kann das Spiel die ganze Saison der Königsblauen retten.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/weiser-kann-einer-der-besten-spieler-in-der-bundesliga-sein-1277557/artikel",
-   "title": "\"Weiser kann einer der besten Spieler in der Bundesliga sein\"",
-   "link": "https://www.kicker.de/weiser-kann-einer-der-besten-spieler-in-der-bundesliga-sein-1277557/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T20:30:20Z",
-   "teaser": "Mitchell Weiser kommt in Frankfurt wieder für einen Werder-Einsatz von Beginn an infrage - genauso wie Rückkehrer Marco Grüll. Oder starten sogar beide zusammen? Und müsste dann ein Doppeltorschütze auf die Bank?",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fc-bayern-will-union-juwel-guether-verpflichten-1277605/artikel",
-   "title": "FC Bayern will Union-Juwel Güther verpflichten",
-   "link": "https://www.kicker.de/fc-bayern-will-union-juwel-guether-verpflichten-1277605/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T19:21:03Z",
-   "teaser": "Im Alter von 16 Jahren hat Linus Güther bereits vier Bundesliga-Einsätze absolviert und sich in den Fokus der Topklubs gespielt. Der FC Bayern München will das Nachwuchs-Juwel von Union Berlin verpflichten - und führt schon seit September …",
-   "clubs": [
-    40,
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/urbig-zu-neuer-vergleichen-will-meine-eigene-identitaet-entwickeln-1277571/artikel",
-   "title": "Urbig zu Neuer-Vergleichen: \"Will meine eigene Identität entwickeln\"",
-   "link": "https://www.kicker.de/urbig-zu-neuer-vergleichen-will-meine-eigene-identitaet-entwickeln-1277571/artikel",
-   "source": "kicker",
-   "published": "2026-12-03T17:59:34Z",
-   "teaser": "Jonas Urbig ist bei den Bayern der designierte Nachfolger von Manuel Neuer. Der 23-Jährige macht trotz aller Vergleiche aber klar, dass er seinen eigenen Weg gehen will.",
-   "clubs": [
-    40
    ],
    "transfer": false
   }
