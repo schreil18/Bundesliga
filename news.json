@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:59:53Z",
+ "updated": "2026-12-12T09:25:17Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,161 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/muslic-erleichtert-so-ein-spiel-haben-uns-heute-wenige-zugetraut-1280305/video",
+   "title": "Muslic erleichtert: \"So ein Spiel haben uns heute wenige zugetraut\"",
+   "link": "https://www.kicker.de/muslic-erleichtert-so-ein-spiel-haben-uns-heute-wenige-zugetraut-1280305/video",
+   "source": "kicker",
+   "published": "2026-12-12T08:07:47Z",
+   "teaser": "Mit 3:1 setzt sich der FC Schalke 04 gegen den HSV durch und feiert im Keller der Bundesliga einen enorm wichtigen Sieg. Trainer Miron Muslic gibt sich nach Abpfiff erleichtert, insbesondere weil Schalke schon im Revierderby gute Ansätze …",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nicht-nur-eine-frage-des-tempos-dortmund-sucht-die-offensive-durchschlagskraft-1280106/artikel",
+   "title": "Nicht nur eine Frage des Tempos: Dortmund sucht die offensive Durchschlagskraft",
+   "link": "https://www.kicker.de/nicht-nur-eine-frage-des-tempos-dortmund-sucht-die-offensive-durchschlagskraft-1280106/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T08:00:06Z",
+   "teaser": "Viel Dominanz, wenig Gefahr: Die erste Hälfte von Borussia Dortmund gegen Inter Mailand offenbarte Probleme in der Entstehung von Torchancen. Auch, weil wichtige Kreative fehlen.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/traum-freistoss-inklusive-als-alcacer-per-dreierpack-den-fca-zerlegte-1201421/video",
+   "title": "Traum-Freistoß inklusive: Als Alcacer per Dreierpack den FCA zerlegte",
+   "link": "https://www.kicker.de/traum-freistoss-inklusive-als-alcacer-per-dreierpack-den-fca-zerlegte-1201421/video",
+   "source": "kicker",
+   "published": "2026-12-12T07:25:31Z",
+   "teaser": "Als Paco Alcacer am 7. Spieltag der Saison 2018/19 den Dortmunder Rasen betritt, konnte noch niemand ahnen, was für ein Spektakel folgen sollte. Nach einer Stunde führt der Gast aus Augsburg noch mit 1:0, am Ende steht ein 4:3 für den BVB …",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-borussia-moenchengladbach-gegen-eintracht-frankfurt-live-im-tv-und-stream-1279599/artikel",
+   "title": "Wer überträgt Borussia Mönchengladbach gegen Eintracht Frankfurt live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-borussia-moenchengladbach-gegen-eintracht-frankfurt-live-im-tv-und-stream-1279599/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T05:00:00Z",
+   "teaser": "Im Samstagabendspiel des 13. Spieltags begegnen sich Borussia Mönchengladbach und Eintracht Frankfurt. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/die-sportschau-vom-freitag-mit-bayern-gegen-koeln,sportschau-am-freitag-re-live-1112-100.html",
+   "title": "Die Sportschau am Freitag in voller Länge",
+   "link": "https://www.sportschau.de/fussball/die-sportschau-vom-freitag-mit-bayern-gegen-koeln,sportschau-am-freitag-re-live-1112-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-11T23:07:37Z",
+   "teaser": "Sehen Sie hier die Sportschau am Freitag mit den Highlights vom Spiel Hamburger SV gegen Schalke 04, der 2. Bundesliga und der Frauen-Bundesliga.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schalkes-12-mann-traumhaft-gekleidet-1279246/video",
+   "title": "Schalkes 12. Mann traumhaft gekleidet",
+   "link": "https://www.kicker.de/schalkes-12-mann-traumhaft-gekleidet-1279246/video",
+   "source": "kicker",
+   "published": "2026-12-11T23:01:00Z",
+   "teaser": "Der zwölfte Mann bekommt ein ganz besonderes Trikot. Die Fans des FC Schalke sind schon öfter mit der einen oder anderen ikonischen Choreo aufgefallen, doch eine bleibt dabei besonders in Erinnerung.",
+   "clubs": [
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schalke-und-das-zweite-fussballwunder-muslic-will-elgert-nicht-enttaeuschen-1280281/artikel",
+   "title": "Schalke und das \"zweite Fußballwunder\": Muslic will Elgert nicht enttäuschen",
+   "link": "https://www.kicker.de/schalke-und-das-zweite-fussballwunder-muslic-will-elgert-nicht-enttaeuschen-1280281/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T22:52:40Z",
+   "teaser": "Exakt drei Monate hat der FC Schalke 04 auf seinen zweiten Saisonsieg warten müssen. Im Anschluss an das 3:1 beim Hamburger SV war die Erleichterung im Lager der Königsblauen groß.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/schalke-schiesst-sich-gegen-hsv-frust-von-der-seele,spielbericht-bundesliga-hamburg-schalke-100.html",
+   "title": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag",
+   "link": "https://www.sportschau.de/fussball/bundesliga/schalke-schiesst-sich-gegen-hsv-frust-von-der-seele,spielbericht-bundesliga-hamburg-schalke-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-11T22:45:02Z",
+   "teaser": "Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg in der Fußball-Bundesliga eingefahren.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-schalker-fuehrungsspieler-haben-ein-zeichen-gesetzt-1280282/video",
+   "title": "\"Die Schalker Führungsspieler haben ein Zeichen gesetzt\"",
+   "link": "https://www.kicker.de/die-schalker-fuehrungsspieler-haben-ein-zeichen-gesetzt-1280282/video",
+   "source": "kicker",
+   "published": "2026-12-11T21:53:55Z",
+   "teaser": "Dem FC Schalke 04 ist mit dem 3:1-Auswärtssieg in Hamburg ein großer Befreiungsschlag gelungen. Reporter Sebastian Wolff erklärt, warum ausgerechnet die zuvor stark kritisierten Führungsspieler ausschlaggebend waren.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
+   "title": "Werder-Profi Deman fällt bis Jahresende aus",
+   "link": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-11T21:03:39Z",
+   "teaser": "Erst kamen die Schmerzen im Fuß, dann noch ein Infekt: Olivier Deman ist schon seit Tagen nicht fit. Vor dem Leverkusen-Spiel fällt Werder nun eine Entscheidung.",
+   "clubs": [
+    6,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/arthur-das-bayer-vorspielen-und-die-werder-zukunft-1280189/artikel",
+   "title": "Arthur, das Bayer-Vorspielen - und die Werder-Zukunft?",
+   "link": "https://www.kicker.de/arthur-das-bayer-vorspielen-und-die-werder-zukunft-1280189/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T20:12:33Z",
+   "teaser": "Leverkusens Leihgabe Arthur ist wieder fit und kehrt zurück in die Werder-Startelf - wo trotzdem ein weiterer Außenverteidiger vorerst ausfällt. Der Brasilianer indes hat in Bremen voll eingeschlagen, womit eine Rückkehr zu seinem …",
+   "clubs": [
+    6,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zehn-punkte-verschenkt-gladbachs-katastrophale-schlussphasen-bilanz-1280155/artikel",
+   "title": "Zehn Punkte verschenkt: Gladbachs katastrophale Schlussphasen-Bilanz",
+   "link": "https://www.kicker.de/zehn-punkte-verschenkt-gladbachs-katastrophale-schlussphasen-bilanz-1280155/artikel",
+   "source": "kicker",
+   "published": "2026-12-11T20:09:07Z",
+   "teaser": "Dass Borussia Mönchengladbach in den vergangenen Wochen gezeigt hat, auch mit Top-Teams wie Dortmund oder Leverkusen mithalten zu können, ist der Mannschaft nicht abzusprechen. Über 90 Minuten bekommen es die Fohlen allerdings nicht auf …",
+   "clubs": [
+    7,
+    6,
+    87
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/undav-antwortet-spoettisch-auf-matthaeus-kritik-endlich-weiss-ich-woran-es-liegt-1280215/artikel",
    "title": "Undav antwortet spöttisch auf Matthäus-Kritik: \"Endlich weiß ich, woran es liegt\"",
@@ -92,7 +247,7 @@
   },
   {
    "id": "https://www.sportschau.de/video/als-sich-union-gegen-stuttgart-in-die-bundesliga-mauerte,historie-union-berlin-vfb-stuttgart-100.html",
-   "title": "Als sich Union gegen Stuttgart in die Bundesliga mauerte",
+   "title": "Als Stuttgarts Abstieg Unions Aufstieg bedeutete",
    "link": "https://www.sportschau.de/video/als-sich-union-gegen-stuttgart-in-die-bundesliga-mauerte,historie-union-berlin-vfb-stuttgart-100.html",
    "source": "Sportschau",
    "published": "2026-12-11T13:53:04Z",
@@ -100,19 +255,6 @@
    "clubs": [
     16,
     80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
-   "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
-   "link": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-11T13:26:21Z",
-   "teaser": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
-   "clubs": [
-    40,
-    175
    ],
    "transfer": false
   },
@@ -198,6 +340,19 @@
     40
    ],
    "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
+   "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
+   "link": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-11T12:08:02Z",
+   "teaser": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/wir-waren-in-der-falle-hellmann-zum-eintracht-jahr-2026-1279201/video",
@@ -2357,161 +2512,6 @@
    "clubs": [
     7,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/war-nicht-schwer-als-lehmann-im-derby-gegen-den-bvb-traf-1255618/video",
-   "title": "\"War nicht schwer\": Als Lehmann im Derby gegen den BVB traf",
-   "link": "https://www.kicker.de/war-nicht-schwer-als-lehmann-im-derby-gegen-den-bvb-traf-1255618/video",
-   "source": "kicker",
-   "published": "2026-12-05T07:42:51Z",
-   "teaser": "Das Revierderby ist ein Spiel, in dem es sich lohnt, auch mal in anderer Rolle zu glänzen. Bestes Beispiel: Jens Lehmann in der Saison 1997/98, der kurzerhand zum Torjäger wurde. Der Treffer im Video - und Lehmanns Interview danach.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/5-0-zum-fuenften-titel-schalkes-historischer-pokalsieg-1277232/video",
-   "title": "5:0 zum fünften Titel: Schalkes historischer Pokalsieg",
-   "link": "https://www.kicker.de/5-0-zum-fuenften-titel-schalkes-historischer-pokalsieg-1277232/video",
-   "source": "kicker",
-   "published": "2026-12-05T06:48:20Z",
-   "teaser": "2011 ereignete sich eines der einseitigsten DFB-Pokal-Finals der Geschichte. Schalke ließ Underdog Duisburg nicht den Hauch einer Chance und sicherte sich den fünften Pokalsieg der Vereinsgeschichte.",
-   "clubs": [
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-eintracht-frankfurt-gegen-werder-bremen-heute-live-im-tv-und-stream-1277802/artikel",
-   "title": "Wer überträgt Eintracht Frankfurt gegen Werder Bremen heute live im TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-eintracht-frankfurt-gegen-werder-bremen-heute-live-im-tv-und-stream-1277802/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T05:00:00Z",
-   "teaser": "Im Bundesliga-Topspiel des 12. Spieltags treffen Eintracht Frankfurt und Werder Bremen aufeinander. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/drama-pur-als-wirtz-das-eroeffnungsspiel-in-der-101-minute-entschied-1246944/video",
-   "title": "Drama pur: Als Wirtz das Eröffnungsspiel in der 101. Minute entschied",
-   "link": "https://www.kicker.de/drama-pur-als-wirtz-das-eroeffnungsspiel-in-der-101-minute-entschied-1246944/video",
-   "source": "kicker",
-   "published": "2026-12-04T23:27:15Z",
-   "teaser": "Wenn ein Team Drama konnte, dann die Leverkusener unter Xabi Alonso. Nach ihrer, in Deutschland, ungeschlagenen Double-Saison eröffnet die Werkself die Spielzeit 24/25 in Gladbach - und liefert direkt wieder Drama pur.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/willenborgs-muenze-streikt-als-baumann-die-platzwahl-entschied-1275739/video",
-   "title": "Willenborgs Münze streikt: Als Baumann die Platzwahl entschied",
-   "link": "https://www.kicker.de/willenborgs-muenze-streikt-als-baumann-die-platzwahl-entschied-1275739/video",
-   "source": "kicker",
-   "published": "2026-12-04T23:25:56Z",
-   "teaser": "Kurioser geht eine Platzwahl wohl kaum: Weil die Münze von Schiedsrichter Frank Willenborg zweimal im Rasen hängen bleibt, müssen die beiden Kapitäne kurzerhand selbst entscheiden.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zweimal-sechs-monate-die-aussergewoehnlichsten-sperren-in-der-bundesliga-1277856/slideshow",
-   "title": "Zweimal sechs Monate: Die außergewöhnlichsten Sperren in der Bundesliga",
-   "link": "https://www.kicker.de/zweimal-sechs-monate-die-aussergewoehnlichsten-sperren-in-der-bundesliga-1277856/slideshow",
-   "source": "kicker",
-   "published": "2026-12-04T23:23:57Z",
-   "teaser": "Leverkusens Facundo Medina ist für seine Schlägerei mit Leipzigs Brajan Gruda im DFB-Pokal wettbewerbsübergreifend für sechs Spiele gesperrt worden. Einige Spieler und Trainer in der Bundesliga-Historie erwischte es aber noch deutlich …",
-   "clubs": [
-    1635,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-springt-kettemann-zur-seite-bin-kein-fan-von-dieser-frage-1277954/video",
-   "title": "Kompany springt Kettemann zur Seite: \"Bin kein Fan von dieser Frage\"",
-   "link": "https://www.kicker.de/kompany-springt-kettemann-zur-seite-bin-kein-fan-von-dieser-frage-1277954/video",
-   "source": "kicker",
-   "published": "2026-12-04T23:19:51Z",
-   "teaser": "Vincent Kompany sprang seinem Trainerkollegen Ralf Kettemann zur Seite und verteidigte die Paderborner gegen Kritik.",
-   "clubs": [
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/was-kettemann-zum-perfekten-spiel-fehlte-1277934/artikel",
-   "title": "Was Kettemann zum \"perfekten Spiel\" fehlte",
-   "link": "https://www.kicker.de/was-kettemann-zum-perfekten-spiel-fehlte-1277934/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T23:15:22Z",
-   "teaser": "Folgt man den xGoals hätte der SC Paderborn 07 mindestens zwei Tore beim FC Bayern verdient gehabt. Am Ende stand beim Aufsteiger allerdings die Null. Zwar überwog bei Trainer Ralf Kettemann der Stolz, dennoch hatte er an der knappen …",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-feiert-ulreich-der-luxus-den-wir-haben-1277950/video",
-   "title": "Kompany feiert Ulreich: \"Der Luxus, den wir haben\"",
-   "link": "https://www.kicker.de/kompany-feiert-ulreich-der-luxus-den-wir-haben-1277950/video",
-   "source": "kicker",
-   "published": "2026-12-04T23:13:10Z",
-   "teaser": "Vincent Kompany lobte nach dem Spiel gegen den SC Paderborn den Matchwinner Sven Ulreich für dessen \"überragende\" Leistung.",
-   "clubs": [
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4200/",
-   "title": "Ab 15.30 Uhr live - Thorup-Debüt bei Union, Gladbach in Leverkusen",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4200/",
-   "source": "Sportschau",
-   "published": "2026-12-04T23:12:05Z",
-   "teaser": "In der Bundesliga sind unter anderem Köln, Hamburg und Freiburg im Einsatz. Jess Torup feiert Debut als Union-Trainer. Mainz ist in Leipzig zu Gast.",
-   "clubs": [
-    1635,
-    6,
-    112,
-    81,
-    87,
-    80,
-    65,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/emotionaler-ulreich-ich-hatte-heute-einen-zweiten-mann-im-tor-1277924/artikel",
-   "title": "Emotionaler Ulreich: \"Ich hatte heute einen zweiten Mann im Tor\"",
-   "link": "https://www.kicker.de/emotionaler-ulreich-ich-hatte-heute-einen-zweiten-mann-im-tor-1277924/artikel",
-   "source": "kicker",
-   "published": "2026-12-04T23:08:58Z",
-   "teaser": "Mit ganz viel Selbstverständnis hat Sven Ulreich dem FC Bayern am Freitagabend den Sieg gegen Paderborn festgehalten, wurde zum Spieler des Spiels ausgezeichnet - und bekam großes Lob von allen Seiten.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-erlebt-man-hier-normalerweise-bei-spielen-gegen-real-oder-psg-1277928/video",
-   "title": "\"Das erlebt man hier normalerweise bei Spielen gegen Real oder PSG\"",
-   "link": "https://www.kicker.de/das-erlebt-man-hier-normalerweise-bei-spielen-gegen-real-oder-psg-1277928/video",
-   "source": "kicker",
-   "published": "2026-12-04T21:53:07Z",
-   "teaser": "Sven Ulreich überragte gegen den SC Paderborn und wurde von den Fans des FC Bayern entsprechend gefeiert. Aus München berichtet kicker-Reporter Mario Krischel.",
-   "clubs": [
-    40,
-    31
    ],
    "transfer": false
   }
