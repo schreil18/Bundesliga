@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:30:47Z",
+ "updated": "2026-12-13T14:58:40Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,147 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/live-kurzweiliger-beginn-in-mainz-matanovic-antwortet-koenigsdoerffer-1280731/artikel",
+   "title": "LIVE! Kurzweiliger Beginn in Mainz: Matanovic antwortet Königsdörffer",
+   "link": "https://www.kicker.de/live-kurzweiliger-beginn-in-mainz-matanovic-antwortet-koenigsdoerffer-1280731/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T14:43:59Z",
+   "teaser": "Mainz 05 fuhr zuletzt zwei Siege in Folge ein und möchte diese Serie gegen Freiburg ausbauen - allerdings liegt der letzte Sieg gegen die Breisgauer schon lange zurück. Zumal der Sport-Club mit breiter Brust anreist.",
+   "clubs": [
+    112,
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fortschritt-trifft-schwachstellen-die-eintracht-bleibt-auf-kurs-1280644/artikel",
+   "title": "Fortschritt trifft Schwachstellen: Die Eintracht bleibt auf Kurs",
+   "link": "https://www.kicker.de/fortschritt-trifft-schwachstellen-die-eintracht-bleibt-auf-kurs-1280644/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T13:12:34Z",
+   "teaser": "Eintracht Frankfurt bleibt auch im achten Spiel in Folge ungeschlagen und mischt weiter im Rennen um Europa mit. Das 2:2 in Gladbach offenbarte allerdings erneut die Schwachstellen der Hessen. Gleichzeitig zeigt sich einmal mehr, was die …",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bvb-trauert-um-theodor-redder-1280684/artikel",
+   "title": "BVB trauert um Theodor Redder",
+   "link": "https://www.kicker.de/bvb-trauert-um-theodor-redder-1280684/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T12:49:37Z",
+   "teaser": "Theodor Redder feierte mit Borussia Dortmund in den Sechzigerjahren die Meisterschaft, den Gewinn des DFB-Pokals und 1966 den ersten deutschen Europapokalsieg. Nun ist der Bäckermeister im Alter von 85 Jahren verstorben.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bobic-geht-undav-an-ich-war-erschrocken-er-hat-ein-paar-kilo-zu-viel-1280679/artikel",
+   "title": "Bobic geht Undav an: \"Ich war erschrocken - er hat ein paar Kilo zu viel\"",
+   "link": "https://www.kicker.de/bobic-geht-undav-an-ich-war-erschrocken-er-hat-ein-paar-kilo-zu-viel-1280679/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T12:37:28Z",
+   "teaser": "Nach Lothar Matthäus übt auch Fredi Bobic deutliche Kritik an VfB-Kapitän Deniz Undav - nicht wegen Autos, sondern wegen dessen \"verdammt schlechten\" körperlichen Zustands.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/der-juengste-geht-voran-mohya-beeindruckt-auch-die-mitspieler-1280610/artikel",
+   "title": "Der Jüngste geht voran: Mohya beeindruckt auch die Mitspieler",
+   "link": "https://www.kicker.de/der-juengste-geht-voran-mohya-beeindruckt-auch-die-mitspieler-1280610/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T11:11:34Z",
+   "teaser": "Wael Mohya ist noch minderjährig, doch das hält ihn nicht auf, bei Borussia Mönchengladbach im Abstiegskampf mit Leistung voranzugehen. Nach dem 2:2 gegen Frankfurt, zu dem er sein viertes Saisontor beisteuerte, sprach der Offensivspieler …",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/meiste-gegentore-gegen-einen-klub-bleibt-baumann-bayerns-lieblingskeeper-1081707/slideshow",
+   "title": "Meiste Gegentore gegen einen Klub: Bleibt Baumann Bayerns Lieblingskeeper?",
+   "link": "https://www.kicker.de/meiste-gegentore-gegen-einen-klub-bleibt-baumann-bayerns-lieblingskeeper-1081707/slideshow",
+   "source": "kicker",
+   "published": "2026-12-13T10:53:16Z",
+   "teaser": "Oliver Baumann hat in seiner langen Bundesliga-Karriere die meisten vom FC Bayern kassiert. Damit stellte er sogar einen neuen Negativ-Rekord auf. Ein Überblick über die Torhüter, die von einem bestimmten Klub die meisten Tore kassiert …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
+   "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-13T09:42:00Z",
+   "teaser": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/baum-die-erste-haelfte-war-aus-meiner-sicht-ein-0-0-spiel-1280592/artikel",
+   "title": "Baum: \"Die erste Hälfte war aus meiner Sicht ein 0:0-Spiel\"",
+   "link": "https://www.kicker.de/baum-die-erste-haelfte-war-aus-meiner-sicht-ein-0-0-spiel-1280592/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T09:06:16Z",
+   "teaser": "Der FC Augsburg reist mit null Punkten und Selbstkritik aus Dortmund ab, kann aber auch Mut schöpfen.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/baumann-treibt-neuer-vor-sich-her-1280597/artikel",
+   "title": "Baumann treibt Neuer vor sich her",
+   "link": "https://www.kicker.de/baumann-treibt-neuer-vor-sich-her-1280597/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T08:14:34Z",
+   "teaser": "Mit dem heutigen Duell gegen den FC Bayern (LIVE! ab 17.30 Uhr bei kicker) kommt Hoffenheims Oliver Baumann seinen Rekordzielen näher. Konkurrent Manuel Neuer, für den er das WM-Tor räumen musste, fehlt weiterhin verletzt. Pikanterweise …",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ist-schalke-schon-ein-endspiel-fuer-gladbach-herr-blessin-1280605/video",
+   "title": "Ist Schalke schon ein Endspiel für Gladbach, Herr Blessin?",
+   "link": "https://www.kicker.de/ist-schalke-schon-ein-endspiel-fuer-gladbach-herr-blessin-1280605/video",
+   "source": "kicker",
+   "published": "2026-12-13T08:13:25Z",
+   "teaser": "Nach dem 2:2 gegen Frankfurt sprach Gladbach-Trainer Alexander Blessin über das Duell im Keller mit Schalke am kommenden Wochenende.",
+   "clubs": [
+    91,
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-tsg-hoffenheim-gegen-bayern-muenchen-heute-live-im-tv-und-stream-1279630/artikel",
+   "title": "Wer überträgt TSG Hoffenheim gegen Bayern München heute live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-tsg-hoffenheim-gegen-bayern-muenchen-heute-live-im-tv-und-stream-1279630/artikel",
+   "source": "kicker",
+   "published": "2026-12-13T06:00:00Z",
+   "teaser": "Nach dem desolaten Königsklassen-Auftritt unter der Woche müssen die Bayern in der Bundesliga gegen Hoffenheim ran. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/13-sekunden-ein-unruehmlicher-rekord-der-bundesliga-1279475/video",
    "title": "13 Sekunden: Ein unrühmlicher Rekord der Bundesliga",
@@ -142,6 +283,19 @@
    "transfer": false
   },
   {
+   "id": "https://www.kicker.de/neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
+   "title": "Neuhaus kritisiert Fehlentscheidung plus Dreifach-Gelb",
+   "link": "https://www.kicker.de/neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T21:27:00Z",
+   "teaser": "Die Gladbacher Borussia kommt nicht vom Fleck, aber gegen Eintracht Frankfurt immerhin zu einem Punkt. Mehr wäre trotz schwacher Phasen möglich gewesen - auch wegen einer Ecke, die es am Ende hätte geben müssen?",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/wagner-gibt-party-befehl-alle-in-der-stadt-bitte-viel-spass-haben-1280543/video",
    "title": "Wagner gibt Party-Befehl: \"Alle in der Stadt bitte viel Spaß haben\"",
    "link": "https://www.kicker.de/wagner-gibt-party-befehl-alle-in-der-stadt-bitte-viel-spass-haben-1280543/video",
@@ -177,19 +331,6 @@
    "clubs": [
     16,
     80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-   "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-12T19:45:00Z",
-   "teaser": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
-   "clubs": [
-    7,
-    95
    ],
    "transfer": false
   },
@@ -286,7 +427,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
-   "title": "FCU-Krise immer schlimmer: VfB Stuttgart kämpft sich gegen 1. FC Union aus der Krise",
+   "title": "Stuttgart kämpft sich gegen Union Berlin aus der Krise",
    "link": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
    "source": "Sportschau",
    "published": "2026-12-12T17:57:09Z",
@@ -329,7 +470,7 @@
    "link": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
    "source": "Sportschau",
    "published": "2026-12-12T17:49:18Z",
-   "teaser": "Der 1. FC Köln hat in der Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel.",
+   "teaser": "Der 1. FC Köln hat in der Fußball-Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel.",
    "clubs": [
     1635,
     65
@@ -338,7 +479,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
-   "title": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung",
+   "title": "BVB schlägt Augsburg und verteidigt die Tabellenführung",
    "link": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
    "source": "Sportschau",
    "published": "2026-12-12T17:41:35Z",
@@ -2374,145 +2515,6 @@
     100
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-fc-schalke-04-gegen-den-bvb-heute-live-im-tv-und-stream-1277852/artikel",
-   "title": "Wer überträgt FC Schalke 04 gegen den BVB heute live im TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-fc-schalke-04-gegen-den-bvb-heute-live-im-tv-und-stream-1277852/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T05:00:00Z",
-   "teaser": "Am 12. Spieltag steht das Revierderby zwischen dem FC Schalke 04 und Borussia Dortmund an. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetter-von-koch-beeindruckt-was-er-geleistet-hat-ist-unfassbar-1278302/video",
-   "title": "Hütter von Koch beeindruckt: \"Was er geleistet hat, ist unfassbar\"",
-   "link": "https://www.kicker.de/huetter-von-koch-beeindruckt-was-er-geleistet-hat-ist-unfassbar-1278302/video",
-   "source": "kicker",
-   "published": "2026-12-05T23:02:53Z",
-   "teaser": "Nach dem Sieg gegen Werder setzte Adi Hütter zu einem Loblied auf seinen Kapitän Robin Koch an. Er sprach über dessen Verletzungsprobleme und unter welchen Schmerzen er zuletzt auflaufen musste.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-nummer-6-des-fc-bayern-die-quer-in-der-luft-stand-1277840/video",
-   "title": "Die Nummer 6 des FC Bayern, die quer in der Luft stand",
-   "link": "https://www.kicker.de/die-nummer-6-des-fc-bayern-die-quer-in-der-luft-stand-1277840/video",
-   "source": "kicker",
-   "published": "2026-12-05T23:01:00Z",
-   "teaser": "Eine Nummer 6 ist oft für ihre Arbeit gegen den Ball bekannt. Der FC Bayern München hatte mal eine, die für das genaue Gegenteil stand. Im sechsten Türchen unseres Video-Adventskalenders zeigen wir ein Beispiel.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/jahres-aus-nach-huetter-loblied-koch-an-der-wade-verletzt-1278274/artikel",
-   "title": "Jahres-Aus nach Hütter-Loblied? Koch an der Wade verletzt",
-   "link": "https://www.kicker.de/jahres-aus-nach-huetter-loblied-koch-an-der-wade-verletzt-1278274/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T22:39:06Z",
-   "teaser": "Robin Koch hat sich in Adi Hütters Augen bärenstark entwickelt seit Anfang Oktober und seiner zwischenzeitlichen Denkpause. Nun aber droht dem Kapitän von Eintracht Frankfurt das Aus für die restlichen Aufgaben im Jahr 2026.",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gladbach-coach-blessin-ohne-als-schlechter-verlierer-dazustehen-1278295/video",
-   "title": "Gladbach-Coach Blessin: \"Ohne als schlechter Verlierer dazustehen, ...\"",
-   "link": "https://www.kicker.de/gladbach-coach-blessin-ohne-als-schlechter-verlierer-dazustehen-1278295/video",
-   "source": "kicker",
-   "published": "2026-12-05T22:33:18Z",
-   "teaser": "Nach dem 1:3 in Leverkusen zeigte Gladbach-Coach Alexander Blessin Unverständnis über die Entscheidung des Referees vor dem Ausgleich.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/werden-sonst-schwierigkeiten-haben-thorup-fordert-mehr-offensivpower-1278294/video",
-   "title": "\"Werden sonst Schwierigkeiten haben\": Thorup fordert mehr Offensivpower",
-   "link": "https://www.kicker.de/werden-sonst-schwierigkeiten-haben-thorup-fordert-mehr-offensivpower-1278294/video",
-   "source": "kicker",
-   "published": "2026-12-05T22:32:51Z",
-   "teaser": "Jess Thorup verlor sein Auftaktspiel mit Union gegen den HSV durch einen späten Gegentreffer. Für die kommenden Wochen sieht er noch großes Verbesserungspotenzial.",
-   "clubs": [
-    80,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193588/fc-schalke-04_borussia-dortmund/liveticker",
-   "title": "Ab 15.30 Uhr live - Revierderby auf Schalke",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193588/fc-schalke-04_borussia-dortmund/liveticker",
-   "source": "Sportschau",
-   "published": "2026-12-05T22:32:35Z",
-   "teaser": "Zeit für das Revierderby! Nach der 1:8-Klatsche in Paderborn muss Schalke gegen den BVB eine Reaktion zeigen. Endspiel für Trainer Miron Muslic?",
-   "clubs": [
-    7,
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gladbach-coach-blessin-mit-knallharter-ansage-an-die-bank-spieler-1278288/video",
-   "title": "Gladbach-Coach Blessin mit knallharter Ansage an die Bank-Spieler",
-   "link": "https://www.kicker.de/gladbach-coach-blessin-mit-knallharter-ansage-an-die-bank-spieler-1278288/video",
-   "source": "kicker",
-   "published": "2026-12-05T22:04:34Z",
-   "teaser": "Gladbach-Trainer Alexander Blessin machte seinen Unmut über die Ersatzspieler deutlich. Der Frage des Reporters wollte er nicht widersprechen.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/unermuedlicher-antreiber-knauff-als-sinnbild-fuer-die-neue-eintracht-1278262/video",
-   "title": "Unermüdlicher Antreiber: Knauff als \"Sinnbild für die neue Eintracht\"",
-   "link": "https://www.kicker.de/unermuedlicher-antreiber-knauff-als-sinnbild-fuer-die-neue-eintracht-1278262/video",
-   "source": "kicker",
-   "published": "2026-12-05T21:04:01Z",
-   "teaser": "Ansgar Knauff lieferte beim Frankfurter Sieg gegen Bremen eine große Energieleistung ab. Damit stand er sinnbildlich für den neuen Spirit in den Reihen der SGE.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/102-ballkontakte-unter-klopps-augen-spielt-sich-knauff-in-die-notizbuecher-der-dfb-verantwortlichen-1278244/artikel",
-   "title": "102 Ballkontakte unter Klopps Augen: Spielt sich Knauff \"in die Notizbücher\" der DFB-Verantwortlichen?",
-   "link": "https://www.kicker.de/102-ballkontakte-unter-klopps-augen-spielt-sich-knauff-in-die-notizbuecher-der-dfb-verantwortlichen-1278244/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T21:00:00Z",
-   "teaser": "Eintracht Frankfurt ist stark drauf und arbeitet sich in der Bundesliga-Tabelle kontinuierlich nach oben. Erneut mittendrin: der mächtig aufdrehende Ansgar Knauff.",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/einen-schritt-voraus-ilzer-moechte-die-luecke-zu-freiburg-einigermassen-schliessen-1278250/video",
-   "title": "\"Einen Schritt voraus\": Ilzer möchte die Lücke zu Freiburg \"einigermaßen schließen\"",
-   "link": "https://www.kicker.de/einen-schritt-voraus-ilzer-moechte-die-luecke-zu-freiburg-einigermassen-schliessen-1278250/video",
-   "source": "kicker",
-   "published": "2026-12-05T20:35:34Z",
-   "teaser": "Christian Ilzer sieht im SC Freiburg ein Vorbild für \"seine\" TSG Hoffenheim. Vor allem an der Stabilität, Woche für Woche abzuliefern, soll sich sein Team \"herantasten\".",
-   "clubs": [
-    112,
-    175
-   ],
-   "transfer": false
   }
  ]
 }
