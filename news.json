@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:25:17Z",
+ "updated": "2026-12-13T01:30:47Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,391 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/13-sekunden-ein-unruehmlicher-rekord-der-bundesliga-1279475/video",
+   "title": "13 Sekunden: Ein unrühmlicher Rekord der Bundesliga",
+   "link": "https://www.kicker.de/13-sekunden-ein-unruehmlicher-rekord-der-bundesliga-1279475/video",
+   "source": "kicker",
+   "published": "2026-12-12T23:31:13Z",
+   "teaser": "Leon Goretzka stellte im Jahr 2019 einen Rekord auf, auf den er nicht stolz sein dürfte. Welchen, seht ihr im Video-Adventskalender in Türchen 13.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/huetter-schwaermt-von-gegner-mohya-grosse-zukunft-vor-sich-1280573/video",
+   "title": "Hütter schwärmt von Gegner Mohya: \"Große Zukunft vor sich\"",
+   "link": "https://www.kicker.de/huetter-schwaermt-von-gegner-mohya-grosse-zukunft-vor-sich-1280573/video",
+   "source": "kicker",
+   "published": "2026-12-12T23:18:38Z",
+   "teaser": "Adi Hütter holte bei seiner Rückkehr nach Gladbach einen Punkt. Nach dem 2:2 lobte der Frankfurter Trainer besonders Fohlen-Talent Wael Mohya.",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/die-sportschau-am-samstag-mit-dortmund-gegen-augsburg,sportschau-am-samstag-re-live-1212-100.html",
+   "title": "Die Sportschau am Samstag in voller Länge",
+   "link": "https://www.sportschau.de/die-sportschau-am-samstag-mit-dortmund-gegen-augsburg,sportschau-am-samstag-re-live-1212-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T23:00:00Z",
+   "teaser": "Sehen Sie hier die Sportschau am Samstag mit den Highlights vom Spiel Borussia Dortmund gegen FC Augsburg, der 2. Bundesliga und der 3. Liga.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gegen-uns-bringt-jeder-seine-schlechteste-leistung-elversbergs-wagner-scherzt-1280572/video",
+   "title": "\"Gegen uns bringt jeder seine schlechteste Leistung\": Elversbergs Wagner scherzt",
+   "link": "https://www.kicker.de/gegen-uns-bringt-jeder-seine-schlechteste-leistung-elversbergs-wagner-scherzt-1280572/video",
+   "source": "kicker",
+   "published": "2026-12-12T22:59:31Z",
+   "teaser": "Nach dem deutlichen Sieg von Elversberg gegen Paderborn hebt SCP-Trainer Ralf Kettemann die gute Leistung von Elversberg hervor und Vincent Wagner stichelt gegen seinen Trainer-Kollegen.",
+   "clubs": [
+    31,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/blessin-lobt-frankfurts-sechser-das-sind-raubtiere-oder-1280570/video",
+   "title": "Blessin lobt Frankfurts Sechser: \"Das sind Raubtiere, oder?\"",
+   "link": "https://www.kicker.de/blessin-lobt-frankfurts-sechser-das-sind-raubtiere-oder-1280570/video",
+   "source": "kicker",
+   "published": "2026-12-12T22:46:14Z",
+   "teaser": "Nach dem Unentschieden gegen Eintracht Frankfurt spricht Gladbach-Trainer Alexander Blessin über die verbesserte Leistung der Mannschaft und die Qualität von Frankfurts zentralen Mittelfeldspielern.",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel",
+   "title": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach",
+   "link": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T22:15:00Z",
+   "teaser": "Inmitten der durchwachsenen Saison von Stuttgarts Deniz Undav geht der öffentliche Streit zwischen dem VfB-Kapitän und Rekordnationalspieler Lothar Matthäus in die dritte Runde. Auch Sportvorstand Fabian Wohlgemuth bezieht Stellung.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/angefuehrt-von-mohya-ein-auftritt-der-hoffnung-machen-darf-1280560/video",
+   "title": "Angeführt von Mohya: \"Ein Auftritt, der Hoffnung machen darf \"",
+   "link": "https://www.kicker.de/angefuehrt-von-mohya-ein-auftritt-der-hoffnung-machen-darf-1280560/video",
+   "source": "kicker",
+   "published": "2026-12-12T22:14:29Z",
+   "teaser": "Gladbach hat gegen Eintracht Frankfurt eine verbesserte Leistung gezeigt und ließ sich diesmal auch von Gegentreffern nicht beirren. kicker-Reporter Dennis Zaremba berichtet.",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/demichelis-angefressen-lassen-den-gegner-zu-einfach-tore-schiessen-1280557/video",
+   "title": "Demichelis angefressen: \"Lassen den Gegner zu einfach Tore schießen\"",
+   "link": "https://www.kicker.de/demichelis-angefressen-lassen-den-gegner-zu-einfach-tore-schiessen-1280557/video",
+   "source": "kicker",
+   "published": "2026-12-12T21:53:04Z",
+   "teaser": "RB Leipzig verlor in der Bundesliga zum zweiten Mal in Folge. Den Grund für das 1:4 in Köln musste Trainer Martin Demichelis gar nicht lange suchen. Sein Team sei schlicht \"gegen den Ball anfällig\".",
+   "clubs": [
+    1635,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/matthaeus-der-bvb-darf-das-wort-meisterschaft-in-den-mund-nehmen-1280553/video",
+   "title": "Matthäus: \"Der BVB darf das Wort 'Meisterschaft' in den Mund nehmen\"",
+   "link": "https://www.kicker.de/matthaeus-der-bvb-darf-das-wort-meisterschaft-in-den-mund-nehmen-1280553/video",
+   "source": "kicker",
+   "published": "2026-12-12T21:40:41Z",
+   "teaser": "Borussia Dortmund grüßt nach dem 4:2 gegen den FC Augsburg weiter von der Tabellenführung. Lothar Matthäus ermutigt den BVB dazu, vom Titel zu träumen.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schiedsrichter-einmaleins-neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
+   "title": "\"Schiedsrichter-Einmaleins\": Neuhaus kritisiert Fehlentscheidung plus Dreifach-Gelb",
+   "link": "https://www.kicker.de/schiedsrichter-einmaleins-neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T21:27:00Z",
+   "teaser": "Die Gladbacher Borussia kommt nicht vom Fleck, aber gegen Eintracht Frankfurt immerhin zu einem Punkt. Mehr wäre trotz schwacher Phasen möglich gewesen - auch wegen einer Ecke, die es am Ende hätte geben müssen?",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wagner-gibt-party-befehl-alle-in-der-stadt-bitte-viel-spass-haben-1280543/video",
+   "title": "Wagner gibt Party-Befehl: \"Alle in der Stadt bitte viel Spaß haben\"",
+   "link": "https://www.kicker.de/wagner-gibt-party-befehl-alle-in-der-stadt-bitte-viel-spass-haben-1280543/video",
+   "source": "kicker",
+   "published": "2026-12-12T21:08:07Z",
+   "teaser": "Köln-Coach René Wagner spricht nach dem deutlichen Sieg gegen Leipzig über den Weg und die Entwicklung der \"jungen\" Mannschaft und richtet einen Appell zum Feiern an die Stadt.",
+   "clubs": [
+    1635,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-grosse-erleichterung-nach-dem-egal-wie-sieg-beim-vfb-stuttgart-100.html",
+   "title": "Große Erleichterung nach dem Egal-wie-Sieg beim VfB Stuttgart",
+   "link": "https://www.sportschau.de/regional/swr/swr-grosse-erleichterung-nach-dem-egal-wie-sieg-beim-vfb-stuttgart-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T21:05:41Z",
+   "teaser": "Der VfB Stuttgart liefert gegen Union Berlin kein Spektakel, doch in der aktuellen Phase zählen für die Schwaben nur Punkte. Entsprechend groß ist nach dem Spiel die Zufriedenheit.",
+   "clubs": [
+    16,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kurz-vor-dem-spiel-gemerkt-hoeness-ueber-die-bankplaetze-der-vfb-kapitaene-1280530/video",
+   "title": "\"Kurz vor dem Spiel gemerkt\": Hoeneß über die Bankplätze der VfB-Kapitäne",
+   "link": "https://www.kicker.de/kurz-vor-dem-spiel-gemerkt-hoeness-ueber-die-bankplaetze-der-vfb-kapitaene-1280530/video",
+   "source": "kicker",
+   "published": "2026-12-12T20:27:58Z",
+   "teaser": "Beim 2:1 gegen Union stand keiner der drei etatmäßigen VfB-Kapitäne in der Startelf. Es sei aber kein Denkzettel für das Trio Deniz Undav, Grischa Prömel und Ermedin Demirovic, stellte Sebastian Hoeneß klar.",
+   "clubs": [
+    16,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
+   "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T19:45:00Z",
+   "teaser": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoeness-verzichtet-auf-undav-es-ging-darum-die-bestmoegliche-mannschaft-auf-den-platz-zu-bringen-1280503/artikel",
+   "title": "Hoeneß verzichtet auf Undav: \"Es ging darum, die bestmögliche Mannschaft auf den Platz zu bringen\"",
+   "link": "https://www.kicker.de/hoeness-verzichtet-auf-undav-es-ging-darum-die-bestmoegliche-mannschaft-auf-den-platz-zu-bringen-1280503/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T19:40:27Z",
+   "teaser": "Der VfB Stuttgart hat die Heimaufgabe gegen ein lange Zeit dezimiertes Union knapp gelöst und den erhofften wie erwarteten Befreiungsschlag gelandet. Ohne Kapitän Deniz Undav auf dem Rasen.",
+   "clubs": [
+    16,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/gladbach-vergeigt-befreiungsschlag-auch-gegen-frankfurt,spielbericht-gladbach-frankfurt-106.html",
+   "title": "Gladbach vergeigt Befreiungsschlag auch gegen Frankfurt",
+   "link": "https://www.sportschau.de/fussball/bundesliga/gladbach-vergeigt-befreiungsschlag-auch-gegen-frankfurt,spielbericht-gladbach-frankfurt-106.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T19:23:33Z",
+   "teaser": "Wieder war Borussia Mönchengladbach nah dran, wieder reichte es nicht zum Sieg: Das Schlusslicht lag gegen Eintracht Frankfurt zweimal vorn, teilte sich aber nur die Punkte.",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dortmunds-3-0-ist-fuer-baum-regelwidrig-nmecha-schubst-fellhauer-weg-1280508/video",
+   "title": "Dortmunds 3:0 ist für Baum regelwidrig: \"Nmecha schubst Fellhauer weg\"",
+   "link": "https://www.kicker.de/dortmunds-3-0-ist-fuer-baum-regelwidrig-nmecha-schubst-fellhauer-weg-1280508/video",
+   "source": "kicker",
+   "published": "2026-12-12T18:57:52Z",
+   "teaser": "Manuel Baum unterlag mit dem FC Augsburg bei Borussia Dortmund 2:4. Dabei fühlte sich die erste Hälfte für ihn \"ein bisschen komisch an\", weil sein Team alle vier Gegentore nach Standards kassierte. Das dritte war aus seiner Sicht sogar …",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoeness-hat-die-zeichen-der-zeit-erkannt-stuttgart-mit-neuem-mut-1280507/video",
+   "title": "\"Hoeneß hat die Zeichen der Zeit erkannt\": Stuttgart mit neuem Mut",
+   "link": "https://www.kicker.de/hoeness-hat-die-zeichen-der-zeit-erkannt-stuttgart-mit-neuem-mut-1280507/video",
+   "source": "kicker",
+   "published": "2026-12-12T18:53:53Z",
+   "teaser": "Der VfB Stuttgart findet mit dem 2:1 gegen Union Berlin in die Erfolgsspur zurück und Trainer Sebastian Hoeneß hat anscheinend die richtigen Schlüsse gefasst. kicker-Reporter Georgios Moissidis berichtet.",
+   "clubs": [
+    16,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zieler-hat-gezeigt-dass-noch-ein-bisschen-was-in-mir-steckt-1280469/artikel",
+   "title": "Zieler: \"Hat gezeigt, dass noch ein bisschen was in mir steckt\"",
+   "link": "https://www.kicker.de/zieler-hat-gezeigt-dass-noch-ein-bisschen-was-in-mir-steckt-1280469/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T18:35:55Z",
+   "teaser": "Bei fast jedem Abschluss war Ron-Robert Zieler im Tor des 1. FC Köln gegen RB Leipzig zur Stelle und zeigte ein ums andere Mal, was ihn als Nummer 2 für den FC so wichtig macht. All das ausgerechnet beim Bundesliga-Heimdebüt in seiner …",
+   "clubs": [
+    1635,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/das-prinzip-ketchup-flasche-dortmunds-neue-starke-waffe-1280494/video",
+   "title": "Das Prinzip Ketchup-Flasche: Dortmunds neue \"starke Waffe\"",
+   "link": "https://www.kicker.de/das-prinzip-ketchup-flasche-dortmunds-neue-starke-waffe-1280494/video",
+   "source": "kicker",
+   "published": "2026-12-12T18:22:06Z",
+   "teaser": "Gegen den FC Augsburg konnte Borussia Dortmund vier Standard-Tore in einer Halbzeit erzielen. Eine Waffe, die für den BVB noch sehr wichtig werden kann. kicker-Reporter Patrick Kleinmann berichtet aus Dortmund.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schlotterbeck-dortmund-noch-nicht-der-primus-aber-unser-kader-wird-noch-besser-1280466/artikel",
+   "title": "Schlotterbeck: Dortmund noch nicht der Primus, aber \"unser Kader wird noch besser\"",
+   "link": "https://www.kicker.de/schlotterbeck-dortmund-noch-nicht-der-primus-aber-unser-kader-wird-noch-besser-1280466/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T18:02:49Z",
+   "teaser": "Der BVB hat durch den 4:2-Sieg gegen Augsburg die Tabellenführung verteidigt. Dass die zweite Halbzeit dabei erneut ziemlich schwach ausfiel, lag für Kapitän Nico Schlotterbeck an der Dortmunder Müdigkeit. Der Innenverteidiger freut sich …",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
+   "title": "FCU-Krise immer schlimmer: VfB Stuttgart kämpft sich gegen 1. FC Union aus der Krise",
+   "link": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T17:57:09Z",
+   "teaser": "Der VfB Stuttgart hat sich mit einem knappen Heimsieg gegen den 1. FC Union aus seiner Ergebniskrise befreit. Die Berliner mussten lange in Unterzahl spielen.",
+   "clubs": [
+    16,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kovac-ueber-die-vier-standard-tore-es-ist-nicht-zu-erklaeren-1280483/video",
+   "title": "Kovac über die vier Standard-Tore: \"Es ist nicht zu erklären\"",
+   "link": "https://www.kicker.de/kovac-ueber-die-vier-standard-tore-es-ist-nicht-zu-erklaeren-1280483/video",
+   "source": "kicker",
+   "published": "2026-12-12T17:55:24Z",
+   "teaser": "BVB-Coach Niko Kovac spricht nach dem Sieg gegen Augsburg über die vier Tore in der ersten Halbzeit und die Schwächephase in Halbzeit Zwei.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
+   "title": "Traumtor Onyeka: SV Elversberg überrollt den SC Paderborn",
+   "link": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T17:53:47Z",
+   "teaser": "Klare Sache im Aufsteiger-Duell der Fußball-Bundesliga: Die SV Elversberg feierte beim SC Paderborn einen deutlichen Auswärtssieg - inklusive Traumtor.",
+   "clubs": [
+    31,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
+   "title": "Mit Moore und El Mala - 1. FC Köln zu schnell für RB Leipzig",
+   "link": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T17:49:18Z",
+   "teaser": "Der 1. FC Köln hat in der Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel.",
+   "clubs": [
+    1635,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+   "title": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung",
+   "link": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T17:41:35Z",
+   "teaser": "Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bayern-wohl-ohne-olise-michael-hat-mit-vielen-vielen-schmerzen-gespielt-1280308/artikel",
+   "title": "Bayern wohl ohne Olise: \"Michael hat mit vielen, vielen Schmerzen gespielt\"",
+   "link": "https://www.kicker.de/bayern-wohl-ohne-olise-michael-hat-mit-vielen-vielen-schmerzen-gespielt-1280308/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T17:16:13Z",
+   "teaser": "In Sinsheim wird der FC Bayern vermutlich auf Michael Olise verzichten müssen. Serge Gnabry steht hingegen vor der Rückkehr.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/urbig-fehlt-bayern-auch-gegen-hoffenheim-1280461/artikel",
+   "title": "Urbig fehlt Bayern auch gegen Hoffenheim",
+   "link": "https://www.kicker.de/urbig-fehlt-bayern-auch-gegen-hoffenheim-1280461/artikel",
+   "source": "kicker",
+   "published": "2026-12-12T17:10:14Z",
+   "teaser": "Der FC Bayern muss auch am Sonntagnachmittag auf Jonas Urbig verzichten. Der Torhüter ist nach seiner Schädelprellung noch nicht vollständig genesen.",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/ndr/hsv-trainer-polzin-nach-dem-schalke-debakel-total-inakzeptabel,hsv-2536.html",
+   "title": "Bundesliga: HSV-Trainer Merlin Polzin nach Schalke-Pleite sauer",
+   "link": "https://www.sportschau.de/regional/ndr/hsv-trainer-polzin-nach-dem-schalke-debakel-total-inakzeptabel,hsv-2536.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T10:38:23Z",
+   "teaser": "Nach dem frühen Schalker Doppelschlag geht Hamburgs Coach mit seinen Spielern hart ins Gericht - und kündigt Konsequenzen an.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-lebt-glaubt-und-trifft-wieder-100.html",
+   "title": "Schalke lebt, glaubt und trifft wieder",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-lebt-glaubt-und-trifft-wieder-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-12T10:12:37Z",
+   "teaser": "Schalke löst mit dem Sieg in Hamburg viele lästige Probleme. Nun spitzt sich alles zu auf das letzte Spiel des Jahres.",
+   "clubs": [
+    100,
+    9
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/muslic-erleichtert-so-ein-spiel-haben-uns-heute-wenige-zugetraut-1280305/video",
    "title": "Muslic erleichtert: \"So ein Spiel haben uns heute wenige zugetraut\"",
@@ -2126,392 +2511,6 @@
    "clubs": [
     112,
     175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schuster-ueber-die-besonderen-charakterzuege-seiner-freiburger-1278242/video",
-   "title": "Schuster über die \"besonderen Charakterzüge\" seiner Freiburger",
-   "link": "https://www.kicker.de/schuster-ueber-die-besonderen-charakterzuege-seiner-freiburger-1278242/video",
-   "source": "kicker",
-   "published": "2026-12-05T20:05:36Z",
-   "teaser": "Nach dem 1:1 in Hoffenheim ging Freiburg-Coach Julian Schuster besonders auf die Charakterzüge seines Teams ein und hatte viel Lob für seine Jungs übrig.",
-   "clubs": [
-    112,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-arena-leuchtet-mal-eine-ganze-woche-gruen-baum-ist-stolz-auf-die-augsburger-woche-1278235/video",
-   "title": "\"Die Arena leuchtet mal eine ganze Woche grün\": Baum ist stolz auf die \"Augsburger Woche\"",
-   "link": "https://www.kicker.de/die-arena-leuchtet-mal-eine-ganze-woche-gruen-baum-ist-stolz-auf-die-augsburger-woche-1278235/video",
-   "source": "kicker",
-   "published": "2026-12-05T19:51:11Z",
-   "teaser": "Der FC Augsburg gewann alle drei Spiele in der englischen Woche. Dementsprechend gab es eine Lobeshymne von Trainer Manuel Baum an seine Spieler.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fischer-bremst-nach-ueberraschung-in-leipzig-nicht-weniger-nicht-mehr-1278234/video",
-   "title": "Fischer bremst nach Überraschung in Leipzig: \"Nicht weniger, nicht mehr\"",
-   "link": "https://www.kicker.de/fischer-bremst-nach-ueberraschung-in-leipzig-nicht-weniger-nicht-mehr-1278234/video",
-   "source": "kicker",
-   "published": "2026-12-05T19:43:12Z",
-   "teaser": "Mainz hat sich aus dem Ergebnistief herausgekämpft und sich mit dem zweiten Sieg in Serie zurückgemeldet. Dementsprechend zufrieden war auch Coach Urs Fischer auf der Pressekonferenz.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/trotz-kompliment-fuer-ilzer-schuster-fordert-eine-regelaenderung-1278195/artikel",
-   "title": "Trotz \"Kompliment\" für Ilzer: Schuster fordert eine Regeländerung",
-   "link": "https://www.kicker.de/trotz-kompliment-fuer-ilzer-schuster-fordert-eine-regelaenderung-1278195/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T19:24:23Z",
-   "teaser": "Der SC Freiburg kam am Samstag auch gegen die TSG Hoffenheim nicht über ein Remis hinaus. Nach dem 1:1 blickte Coach Julian Schuster kritisch auf die Nachspielzeit - und forderte prompt eine Regeländerung.",
-   "clubs": [
-    112,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/friedl-nun-bei-fuenf-die-spieler-mit-den-meisten-eigentoren-der-bundesliga-geschichte-785630/slideshow",
-   "title": "Friedl nun bei fünf: Die Spieler mit den meisten Eigentoren der Bundesliga-Geschichte",
-   "link": "https://www.kicker.de/friedl-nun-bei-fuenf-die-spieler-mit-den-meisten-eigentoren-der-bundesliga-geschichte-785630/slideshow",
-   "source": "kicker",
-   "published": "2026-12-05T19:23:15Z",
-   "teaser": "Werder Bremens Marco Friedl unterlief in Frankfurt ein Eigentor - das fünfte seiner Bundesliga-Karriere. Nur zwei anderen passierte das Missgeschick noch öfter.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/joker-liefern-ab-kann-fuer-bayer-zum-entscheidenden-faktor-werden-1278209/video",
-   "title": "Joker liefern ab: \"Kann für Bayer zum entscheidenden Faktor werden\"",
-   "link": "https://www.kicker.de/joker-liefern-ab-kann-fuer-bayer-zum-entscheidenden-faktor-werden-1278209/video",
-   "source": "kicker",
-   "published": "2026-12-05T19:21:11Z",
-   "teaser": "Auch gegen Gladbach konnte sich die Werkself auf den Impact von der Bank verlassen. Die Joker brachten neuen Schwung in die Partie und waren sogar an den Toren beteiligt.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/demichelis-antwortet-fuer-fischer-sehr-ironische-frage-1278191/video",
-   "title": "Demichelis antwortet für Fischer: \"Sehr ironische Frage\"",
-   "link": "https://www.kicker.de/demichelis-antwortet-fuer-fischer-sehr-ironische-frage-1278191/video",
-   "source": "kicker",
-   "published": "2026-12-05T18:54:30Z",
-   "teaser": "Leipzigs Trainer Martin Demichelis rotierte bei der Niederlage gegen Mainz ordentlich durch. Aus seiner Sicht war das aber nicht der Grund für das 1:3.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schiedsrichter-schroeder-ueber-vuskovic-szene-haette-strafstoss-geben-muessen-1278172/artikel",
-   "title": "Schiedsrichter Schröder über Vuskovic-Szene: \"Hätte Strafstoß geben müssen\"",
-   "link": "https://www.kicker.de/schiedsrichter-schroeder-ueber-vuskovic-szene-haette-strafstoss-geben-muessen-1278172/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T18:36:22Z",
-   "teaser": "Bei der ärgerlichen Niederlage gegen den Hamburger SV hat Union Berlin zwei Elfmeter gegen sich bekommen - und auch einen eigenen kriegen müssen, der allerdings nicht gepfiffen wurde.",
-   "clubs": [
-    80,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
-   "title": "Jetzt live - Frankfurt tut sich schwer gegen kompakte Bremer",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
-   "source": "Sportschau",
-   "published": "2026-12-05T18:31:19Z",
-   "teaser": "Unter der Woche kegelte Eintracht Frankfurt Borussia Dortmund eindrucksvoll aus dem DFB-Pokal - gegen Werder Bremen haben sie bislang mehr Probleme. Die zweite Hälfte läuft.",
-   "clubs": [
-    7,
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/leipzigs-heimserie-reisst-gegen-mainz-generalprobe-geht-in-die-hose-1278177/video",
-   "title": "Leipzigs Heimserie reißt gegen Mainz: \"Generalprobe geht in die Hose\"",
-   "link": "https://www.kicker.de/leipzigs-heimserie-reisst-gegen-mainz-generalprobe-geht-in-die-hose-1278177/video",
-   "source": "kicker",
-   "published": "2026-12-05T18:20:36Z",
-   "teaser": "Leipzigs Serie in der Bundesliga ist im Heimspiel gegen Mainz gerissen. Auch der schöne Treffer von Rocco Reitz konnte daran nichts ändern.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schroeder-sauer-ich-kann-es-einfach-nicht-akzeptieren-1278142/artikel",
-   "title": "Schröder sauer: \"Ich kann es einfach nicht akzeptieren\"",
-   "link": "https://www.kicker.de/schroeder-sauer-ich-kann-es-einfach-nicht-akzeptieren-1278142/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T18:08:57Z",
-   "teaser": "Gladbach hat am Samstag in Leverkusen nach Führung mit 1:3 verloren. Sportdirektor Rouven Schröder war anschließend komplett bedient. Der Grund: eine Schiedsrichterentscheidung vor dem Ausgleichstor.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kessler-staerkt-wagner-den-ruecken-es-kann-nicht-sein-1278146/artikel",
-   "title": "Kessler stärkt Wagner den Rücken: \"Es kann nicht sein ...\"",
-   "link": "https://www.kicker.de/kessler-staerkt-wagner-den-ruecken-es-kann-nicht-sein-1278146/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T17:55:08Z",
-   "teaser": "Nach dem Pokal-Aus in Kiel wollte der 1. FC Köln an diesem Samstag in Augsburg eine Reaktion zeigen, verlor aber 0:2. Das veranlasste einige Fans zum wiederholten Male zu \"Wagner-raus\"-Rufen. Forderungen, die Geschäftsführer Thomas Kessler …",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
-   "title": "Live hören: Eintracht Frankfurt gegen Werder Bremen - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T17:15:00Z",
-   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 18:30 Uhr. Werder Bremen spielt in Frankfurt am Main.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/eine-gewisse-aura-schick-ueberzeugt-als-joker-und-liebt-den-dezember-1278115/artikel",
-   "title": "\"Eine gewisse Aura\": Schick überzeugt als Joker und liebt den Dezember",
-   "link": "https://www.kicker.de/eine-gewisse-aura-schick-ueberzeugt-als-joker-und-liebt-den-dezember-1278115/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T17:10:57Z",
-   "teaser": "Dass Bayer Leverkusen am Samstag mit drei Punkten gegen Gladbach aus dem Spiel ging, lag an einem Mann: Patrik Schick. Der Stürmer erzielte von der Bank kommend drei Tore und stellte seine besondere Beziehung zum Monat Dezember einmal mehr …",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/2-1-in-der-92-minute-capaldo-schiesst-hsv-nach-kaltstart-zum-sieg-1278121/video",
-   "title": "2:1 in der 92. Minute: Capaldo schießt HSV nach \"Kaltstart\" zum Sieg",
-   "link": "https://www.kicker.de/2-1-in-der-92-minute-capaldo-schiesst-hsv-nach-kaltstart-zum-sieg-1278121/video",
-   "source": "kicker",
-   "published": "2026-12-05T16:48:18Z",
-   "teaser": "Erneut war es ein später Treffer, der dem HSV den Sieg bescherte. Diesmal war es ausgerechnet Nicolas Capaldo, der unter der Woche in Argentinien geweilt hatte.",
-   "clubs": [
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-klub-seit-16-jahren-sieglos-die-aktuellen-angstgegner-der-bundesligisten-1277712/slideshow",
-   "title": "Ein Klub seit 16 Jahren sieglos: Die aktuellen Angstgegner der Bundesligisten",
-   "link": "https://www.kicker.de/ein-klub-seit-16-jahren-sieglos-die-aktuellen-angstgegner-der-bundesligisten-1277712/slideshow",
-   "source": "kicker",
-   "published": "2026-12-05T16:36:13Z",
-   "teaser": "Borussia Mönchengladbach wartet seit 14 Spielen gegen Bayer Leverkusen auf einen Sieg. Andere aktuelle Bundesligisten haben noch längere Miseren - ein Überblick.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/live-eintracht-drueckt-werder-zieht-sich-in-eine-art-sechserkette-zurueck-1277094/artikel",
-   "title": "LIVE! Eintracht drückt - Werder zieht sich in eine Art Sechserkette zurück",
-   "link": "https://www.kicker.de/live-eintracht-drueckt-werder-zieht-sich-in-eine-art-sechserkette-zurueck-1277094/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T16:33:26Z",
-   "teaser": "Drei Punkte trennen Eintracht Frankfurt und Werder Bremen vor dem direkten Duell im Bundesliga-Topspiel am frühen Samstagabend. Während die SGE die Lücke schließen möchte, könnten die Bremer sich absetzen.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/unglaubliche-atmosphaere-schalke-fans-stimmen-das-team-ein-1278104/video",
-   "title": "Unglaubliche Atmosphäre: Schalke-Fans stimmen das Team ein",
-   "link": "https://www.kicker.de/unglaubliche-atmosphaere-schalke-fans-stimmen-das-team-ein-1278104/video",
-   "source": "kicker",
-   "published": "2026-12-05T16:04:38Z",
-   "teaser": "Das Abschlusstraining der Schalker vor dem Derby gegen Dortmund besuchten tausende königsblaue Anhänger. Sie machten dem Team die Bedeutung des Spiels nochmals klar.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zehenverletzung-2026-wohl-kein-einsatz-mehr-fuer-scherhant-1278086/artikel",
-   "title": "Zehenverletzung: 2026 wohl kein Einsatz mehr für Scherhant",
-   "link": "https://www.kicker.de/zehenverletzung-2026-wohl-kein-einsatz-mehr-fuer-scherhant-1278086/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T15:34:29Z",
-   "teaser": "Derry Scherhant ist einer der Senkrechtstarter der Saison. Nun bremst den Nationalspieler aber eine Zehenverletzung aus. Freiburg-Coach Julian Schuster erwartet ihn dieses Jahr nicht mehr zurück.",
-   "clubs": [
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/bayer-leverkusen-gegen-borussia-moenchengladbach,audiostream-bayer-leverkusen-gegen-borussia-moenchengladbach-106.html",
-   "title": "Live hören: Bayer Leverkusen gegen Borussia Mönchengladbach - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/bayer-leverkusen-gegen-borussia-moenchengladbach,audiostream-bayer-leverkusen-gegen-borussia-moenchengladbach-106.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T14:15:00Z",
-   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. Borussia Mönchengladbach spielt in Leverkusen.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-tsg-hoffenheim,audiostream-sc-freiburg-gegen-tsg-hoffenheim-100.html",
-   "title": "Live hören: SC Freiburg gegen TSG Hoffenheim - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-tsg-hoffenheim,audiostream-sc-freiburg-gegen-tsg-hoffenheim-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T14:15:00Z",
-   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. TSG Hoffenheim spielt in Freiburg.",
-   "clubs": [
-    112,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/1-fc-union-berlin-gegen-hamburger-sv,audiostream-1-fc-union-berlin-gegen-hamburger-sv-102.html",
-   "title": "Live hören: 1. FC Union Berlin gegen Hamburger SV - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/1-fc-union-berlin-gegen-hamburger-sv,audiostream-1-fc-union-berlin-gegen-hamburger-sv-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T14:15:00Z",
-   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. Hamburger SV spielt in Berlin.",
-   "clubs": [
-    80,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-1-fc-koeln,audiostream-fc-augsburg-gegen-1-fc-koeln-106.html",
-   "title": "Live hören: FC Augsburg gegen 1. FC Köln - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-1-fc-koeln,audiostream-fc-augsburg-gegen-1-fc-koeln-106.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T14:15:00Z",
-   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. 1. FC Köln spielt in Augsburg.",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-1-fsv-mainz-05,audiostream-rb-leipzig-gegen-1-fsv-mainz-05-108.html",
-   "title": "Live hören: RB Leipzig gegen 1. FSV Mainz 05 - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-1-fsv-mainz-05,audiostream-rb-leipzig-gegen-1-fsv-mainz-05-108.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T14:15:00Z",
-   "teaser": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. 1. FSV Mainz 05 spielt in Leipzig.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/12-spieltag-die-konferenz,audiostream-12-spieltag-die-konferenz-138.html",
-   "title": "Live hören: Die Konferenz - 12. Spieltag | Fußball Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/12-spieltag-die-konferenz,audiostream-12-spieltag-die-konferenz-138.html",
-   "source": "Sportschau",
-   "published": "2026-12-05T14:10:00Z",
-   "teaser": "Bundesliga live - alle Spiele am 05.12.2026 um 15:30 Uhr in der Konferenz.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/chancenlos-im-derby-fuenf-fakten-die-schalke-mut-machen-1277454/artikel",
-   "title": "Chancenlos im Derby? Fünf Fakten, die Schalke Mut machen",
-   "link": "https://www.kicker.de/chancenlos-im-derby-fuenf-fakten-die-schalke-mut-machen-1277454/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T09:26:52Z",
-   "teaser": "Für Dortmund wie auch für Schalke ist das Revierderby die beste Gelegenheit zur Wiedergutmachung. Bei den Knappen stellt sich allerdings die Frage, woher sie nach der Schmach in Paderborn überhaupt Zuversicht schöpfen sollen.",
-   "clubs": [
-    7,
-    9,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-skorpion-kick-fuer-die-ewigkeit-als-lazaro-leverkusen-zum-staunen-brachte-1190899/video",
-   "title": "Ein Skorpion-Kick für die Ewigkeit: Als Lazaro Leverkusen zum Staunen brachte",
-   "link": "https://www.kicker.de/ein-skorpion-kick-fuer-die-ewigkeit-als-lazaro-leverkusen-zum-staunen-brachte-1190899/video",
-   "source": "kicker",
-   "published": "2026-12-05T09:17:07Z",
-   "teaser": "Mit einem Skorpion-Kick erzielt Ex-Gladbacher Valentino Lazaro das Tor des Jahres 2020. Ohne Fans im Stadion - und am Ende auch ohne Auswirkungen auf das Ergebnis. Den Treffer zum 3:4-Endstand in Leverkusen wird der Österreicher dennoch …",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/clever-oder-unfair-als-hitz-den-elfmeterpunkt-bearbeitete-1196325/video",
-   "title": "Clever oder unfair? Als Hitz den Elfmeterpunkt bearbeitete",
-   "link": "https://www.kicker.de/clever-oder-unfair-als-hitz-den-elfmeterpunkt-bearbeitete-1196325/video",
-   "source": "kicker",
-   "published": "2026-12-05T08:32:48Z",
-   "teaser": "Im Duell des FC Augsburg mit dem 1. FC Köln 2015 wird Marwin Hitz zum Matchwinner. Er hält einige Male überragend. Was aber im Gedächtnis bleibt ist eine andere Szene.",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/stuttgarts-ende-einer-endlos-langen-woche-1277874/artikel",
-   "title": "Stuttgarts Ende einer \"endlos langen Woche\"",
-   "link": "https://www.kicker.de/stuttgarts-ende-einer-endlos-langen-woche-1277874/artikel",
-   "source": "kicker",
-   "published": "2026-12-05T08:28:01Z",
-   "teaser": "Der VfB Stuttgart ist national seit sechs Spielen ungeschlagen. Die Serie soll in Elversberg ausgebaut werden, um den Anschluss an die internationalen Plätze nicht weiter abreißen zu lassen. Der SVE zollte VfB-Coach Sebastian Hoeneß aber …",
-   "clubs": [
-    16,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/asamoah-der-hass-war-voll-gegen-mich-ich-hab-s-geliebt-1277554/video",
-   "title": "Asamoah: \"Der Hass war voll gegen mich, ich hab's geliebt\"",
-   "link": "https://www.kicker.de/asamoah-der-hass-war-voll-gegen-mich-ich-hab-s-geliebt-1277554/video",
-   "source": "kicker",
-   "published": "2026-12-05T07:56:58Z",
-   "teaser": "Gerald Asamoah spricht über das blamable 1:8 der Schalker gegen den BVB und blickt aufs anstehende Derby. Dabei erinnert er sich auch an seine liebsten Derby-Momente mit Schalke.",
-   "clubs": [
-    7,
-    9
    ],
    "transfer": false
   }
