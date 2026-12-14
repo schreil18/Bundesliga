@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:36:15Z",
+ "updated": "2026-12-14T23:23:32Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,172 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel",
+   "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
+   "link": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T18:05:17Z",
+   "teaser": "Torhüter Marvin Schwäbe wird dem 1. FC Köln auch beim letzten Heimspiel des Jahres fehlen. Der 31-Jährige kuriert seine Rückenprobleme aus.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-bayer-leverkusen-meister-werden-kann-100.html",
+   "title": "Fünf Gründe, warum Bayer Leverkusen Meister werden kann",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-bayer-leverkusen-meister-werden-kann-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-14T15:53:28Z",
+   "teaser": "Fünf Siege in Folge, starke Joker und ein Hauch von 2024: Bayer 04 Leverkusen hat wieder das Zeug, um deutscher Meister zu werden.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/union-sucht-den-heldt-nachfolger-kehrt-kessel-zurueck-1281115/artikel",
+   "title": "Union sucht den Heldt-Nachfolger: Kehrt Kessel zurück?",
+   "link": "https://www.kicker.de/union-sucht-den-heldt-nachfolger-kehrt-kessel-zurueck-1281115/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T14:43:17Z",
+   "teaser": "In der Branche wird Benjamin Kessel als möglicher neuer Sportchef von Union Berlin gehandelt. Der ehemalige Spieler der Eisernen ist seit Sonntag nicht mehr für Zweitligist Eintracht Braunschweig tätig.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-das-k-wort-geht-um-bayern-taumelt-in-die-winterpause-104.html",
+   "title": "Der FC Bayern München taumelt in die Winterpause",
+   "link": "https://www.sportschau.de/regional/br/br-das-k-wort-geht-um-bayern-taumelt-in-die-winterpause-104.html",
+   "source": "Sportschau",
+   "published": "2026-12-14T13:36:16Z",
+   "teaser": "Der FC Bayern München verliert gegen die TSG 1899 Hoffenheim – schon wieder. Die Probleme beim Rekordmeister sind ebenso ersichtlich wie die Gründe – was nichts an den Ergebnissen ändert. Von einer Krise will man aber nichts wissen.",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zwei-problem-positionen-zum-nachbessern-die-wende-unter-thorup-bleibt-aus-1280668/artikel",
+   "title": "Zwei Problem-Positionen zum Nachbessern: Die Wende unter Thorup bleibt aus",
+   "link": "https://www.kicker.de/zwei-problem-positionen-zum-nachbessern-die-wende-unter-thorup-bleibt-aus-1280668/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T12:54:17Z",
+   "teaser": "Union Berlin hängt auch unter dem neuen Trainer Jess Thorup im Tabellenkeller fest. Deswegen wird unter anderem bereits nach einem neuen Stürmer gesucht.",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wird-der-fc-bayern-noch-meister-1281086/artikel",
+   "title": "Wird der FC Bayern noch Meister?",
+   "link": "https://www.kicker.de/wird-der-fc-bayern-noch-meister-1281086/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T11:53:36Z",
+   "teaser": "Der FC Bayern stolpert in Richtung Winterpause und hat schon vier Punkte Rückstand auf Spitzenreiter BVB. Wird er trotzdem noch Meister? Hier geht es zu unserer Umfrage.",
+   "clubs": [
+    40,
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/finales-urteil-dfb-reduziert-medinas-sperre-1279505/artikel",
+   "title": "Finales Urteil: DFB reduziert Medinas Sperre",
+   "link": "https://www.kicker.de/finales-urteil-dfb-reduziert-medinas-sperre-1279505/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T11:16:15Z",
+   "teaser": "Nach seiner Tätlichkeit im Pokal-Spiel gegen RB Leipzig wurde Facundo Medina vom DFB für sechs Spiele wettbewerbsübergreifend gesperrt. Bayer Leverkusen legte Einspruch gegen dieses Urteil ein - mit Erfolg.",
+   "clubs": [
+    1635,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/beraterwechsel-als-zeichen-koeln-geht-im-januar-auf-stuermersuche-1280637/artikel",
+   "title": "Beraterwechsel als Zeichen: Köln geht im Januar auf Stürmersuche",
+   "link": "https://www.kicker.de/beraterwechsel-als-zeichen-koeln-geht-im-januar-auf-stuermersuche-1280637/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T10:07:42Z",
+   "teaser": "Der 1. FC Köln fackelt beim 4:1 gegen Leipzig ein Offensivfeuerwerk ab. Trotzdem intensiviert der Klub seine Suche nach einem neuen Stürmer. Das hängt auch mit dem Fingerzeig für einen Ex-Nationalspieler und der Einwechslung eines …",
+   "clubs": [
+    1635,
+    65
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+   "title": "\"Being Uli Hoeneß\" - So offen spricht seine Familie",
+   "link": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-14T09:07:38Z",
+   "teaser": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ausfall-in-muenchen-regeer-erleidet-gehirnerschuetterung-1280976/artikel",
+   "title": "Ausfall in München: Regeer erleidet Gehirnerschütterung",
+   "link": "https://www.kicker.de/ausfall-in-muenchen-regeer-erleidet-gehirnerschuetterung-1280976/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T07:50:40Z",
+   "teaser": "Nicht nur aufgrund des Resultats schmerzt Werder Bremen die Niederlage gegen Bayer Leverkusen. Youri Regeer zog sich eine Gehirnerschütterung zu.",
+   "clubs": [
+    6,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wir-muessen-aufhoeren-darueber-zu-reden-dass-irgendwer-fehlt-1280981/artikel",
+   "title": "\"Wir müssen aufhören, darüber zu reden, dass irgendwer fehlt\"",
+   "link": "https://www.kicker.de/wir-muessen-aufhoeren-darueber-zu-reden-dass-irgendwer-fehlt-1280981/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T07:46:59Z",
+   "teaser": "Das 1:3 bei der TSG Hoffenheim belegt, wie groß die Probleme des FC Bayern sind. Ersatzkapitän Jonathan Tah fasste seine Analyse in einen Satz - und will vom Thema Ausfälle nichts mehr hören.",
+   "clubs": [
+    40,
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-kaempft-mit-ambivalenter-gefuehlswelt-100.html",
+   "title": "Weihnachts-Euphorie? Eintracht Frankfurt kämpft mit ambivalenter Gefühlswelt",
+   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-kaempft-mit-ambivalenter-gefuehlswelt-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-14T06:13:04Z",
+   "teaser": "Die Richtung stimmt, die Länge der Schritte variiert bei Eintracht Frankfurt aber sehr: Der Punkt in Gladbach lässt Interpretationsspielraum, die Partie am kommenden Wochenende in Leverkusen hat entscheidenden Charakter.",
+   "clubs": [
+    6,
+    91,
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gladbach-und-die-verspielten-punkte-das-ist-definitiv-in-den-koepfen-1280908/artikel",
+   "title": "Gladbach und die verspielten Punkte: \"Das ist definitiv in den Köpfen\"",
+   "link": "https://www.kicker.de/gladbach-und-die-verspielten-punkte-das-ist-definitiv-in-den-koepfen-1280908/artikel",
+   "source": "kicker",
+   "published": "2026-12-14T05:52:19Z",
+   "teaser": "Im fünften Pflichtspiel in Folge verspielt Borussia Mönchengladbach ein Sieg oder ein Remis in der letzten Viertelstunde. Die Reaktion auf den Gegentreffer zum 2:2 gegen Frankfurt war allerdings eine andere als in den Wochen zuvor. Darauf …",
+   "clubs": [
+    91,
+    87
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/die-bundesliga-ist-zurueck-jetzt-die-naechsten-spieltage-simulieren-1218429/artikel",
    "title": "Tabellenrechner: Wer wird Herbstmeister in der Bundesliga?",
@@ -35,6 +201,18 @@
    "clubs": [
     40,
     175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/stuttgarts-14-die-die-bremer-auf-die-palme-brachte-1279287/video",
+   "title": "Stuttgarts 14, die die Bremer auf die Palme brachte",
+   "link": "https://www.kicker.de/stuttgarts-14-die-die-bremer-auf-die-palme-brachte-1279287/video",
+   "source": "kicker",
+   "published": "2026-12-13T23:01:00Z",
+   "teaser": "Dieser Nummer 14 des VfB will Davie Selke an den Kragen. Im 14. Türchen unseres Video-Adventskalenders zeigen wir, warum.",
+   "clubs": [
+    16
    ],
    "transfer": false
   },
@@ -157,12 +335,13 @@
   },
   {
    "id": "https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html",
-   "title": "Abgezockter SC Freiburg siegt im Südwest-Duell beim FSV Mainz 05",
+   "title": "Freiburg dreht Rückstand gegen Mainz und überholt die Bayern",
    "link": "https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html",
    "source": "Sportschau",
    "published": "2026-12-13T23:00:19Z",
    "teaser": "Der SC Freiburg setzt sich am 13. Bundesliga-Spieltag souverän beim 1. FSV Mainz 05 durch. Mann des Spiels auf Seiten der Breisgauer ist Stürmer Igor Matanovic.",
    "clubs": [
+    40,
     112,
     81
    ],
@@ -2350,183 +2529,6 @@
     9
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-nicht-das-gefuehl-dass-wir-uns-die-dinge-zu-schoen-reden-1278738/video",
-   "title": "Hoeneß: \"Nicht das Gefühl, dass wir uns die Dinge zu schön reden\"",
-   "link": "https://www.kicker.de/hoeness-nicht-das-gefuehl-dass-wir-uns-die-dinge-zu-schoen-reden-1278738/video",
-   "source": "kicker",
-   "published": "2026-12-06T22:28:15Z",
-   "teaser": "Der VfB Stuttgart verliert in Elversberg mit 2:5 und ist noch immer nicht richtig in der Saison angekommen. Aus Sicht von Trainer Sebastian Hoeneß müssen die Probleme jetzt intern aufgearbeitet werden.",
-   "clubs": [
-    16,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/top-joker-mainzer-trio-und-retter-ulreich-die-kicker-elf-des-12-spieltags-1278656/slideshow",
-   "title": "Top-Joker, Mainzer Trio und Retter Ulreich: Die kicker-Elf des 12. Spieltags",
-   "link": "https://www.kicker.de/top-joker-mainzer-trio-und-retter-ulreich-die-kicker-elf-des-12-spieltags-1278656/slideshow",
-   "source": "kicker",
-   "published": "2026-12-06T21:47:28Z",
-   "teaser": "Einige Spieler haben es in dieser Bundesliga-Saison 2026/27 schon mehr als zweimal in die Auswahl der Spieltagsbesten geschafft. Die Elf des 12. Spieltags aber besteht nur aus Debütanten - darunter Sven Ulreich - und fünf Doppelpackern. …",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/drecksarbeit-mit-einem-laecheln-martel-sorgt-fuer-saisonrekord-1278285/artikel",
-   "title": "\"Drecksarbeit mit einem Lächeln\": Martel sorgt für Saisonrekord",
-   "link": "https://www.kicker.de/drecksarbeit-mit-einem-laecheln-martel-sorgt-fuer-saisonrekord-1278285/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T21:37:47Z",
-   "teaser": "Bei seinem erst dritten Startelfeinsatz für Mainz 05 hat Eric Martel eindrucksvoll gezeigt, dass er diesen Platz nicht mehr hergeben will. Unter anderem mit einem neuen Saisonrekord.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kovac-staerkt-seine-mannschaft-viel-glueck-ist-auch-koennen-1278698/video",
-   "title": "Kovac stärkt seine Mannschaft: \"Viel Glück ist auch Können\"",
-   "link": "https://www.kicker.de/kovac-staerkt-seine-mannschaft-viel-glueck-ist-auch-koennen-1278698/video",
-   "source": "kicker",
-   "published": "2026-12-06T21:17:44Z",
-   "teaser": "BVB-Trainer Niko Kovac spricht nach dem 1:0-Erfolg im Revierderby über die vielen knappen Spiele, die seine Mannschaft in dieser Saison bereits für sich entschieden hat, und bezeichnet dies als eine Qualität seines Teams.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
-   "title": "Gladbach und die Bedeutungslosigkeit einer Führung",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-und-die-bedeutungslosigkeit-einer-fuehrung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T21:00:00Z",
-   "teaser": "Alles wie immer bei Borussia Mönchengladbach: In Leverkusen spielte das Team lange gut, führte und verlor dennoch.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-ich-leide-genauso-wie-sehr-sehr-viele-schalker-1278689/video",
-   "title": "Muslic: \"Ich leide genauso wie sehr, sehr viele Schalker\"",
-   "link": "https://www.kicker.de/muslic-ich-leide-genauso-wie-sehr-sehr-viele-schalker-1278689/video",
-   "source": "kicker",
-   "published": "2026-12-06T20:59:13Z",
-   "teaser": "Schalke-Trainer Miron Muslic hadert mit der Chancenverwertung seiner Mannschaft. Auch beim 0:1 gegen den BVB gelang den Knappen wieder kein Treffer in der heimischen Veltins-Arena.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/undav-steht-intern-in-der-kritik-es-prasselt-viel-auf-mich-ein-1278668/artikel",
-   "title": "Undav steht intern in der Kritik: \"Es prasselt viel auf mich ein\"",
-   "link": "https://www.kicker.de/undav-steht-intern-in-der-kritik-es-prasselt-viel-auf-mich-ein-1278668/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T20:37:01Z",
-   "teaser": "Beim VfB Stuttgart rennen sie derzeit alle ihrer Form hinterher - allen voran Deniz Undav. Der Kapitän ließ jetzt durchblicken, dass er auch intern in der Kritik steht.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/leipzigs-problem-hinten-nicht-ganz-dicht-1278456/artikel",
-   "title": "Leipzigs Problem: Hinten nicht ganz dicht",
-   "link": "https://www.kicker.de/leipzigs-problem-hinten-nicht-ganz-dicht-1278456/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T20:28:13Z",
-   "teaser": "Die 1:3-Heimniederlage gegen den FSV Mainz 05 hat auch aufgezeigt, dass bei RB Leipzig die Balance zwischen Offensive und Defensive noch optimiert werden muss.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wo-thorup-aktuell-besonders-gefragt-ist-1278420/artikel",
-   "title": "Wo Thorup aktuell besonders gefragt ist",
-   "link": "https://www.kicker.de/wo-thorup-aktuell-besonders-gefragt-ist-1278420/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T20:10:44Z",
-   "teaser": "Der Auftritt von Union Berlin am Samstag war vernünftig, aber einmal mehr sprangen keine Punkte heraus. Die Misere hat viel mit dem fehlenden Selbstvertrauen zu tun - und was dieses auslöst.",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-das-werde-ich-ganz-sicher-nicht-tun-1278611/artikel",
-   "title": "Hoeneß: \"Das werde ich ganz sicher nicht tun\"",
-   "link": "https://www.kicker.de/hoeness-das-werde-ich-ganz-sicher-nicht-tun-1278611/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T20:06:50Z",
-   "teaser": "Mit einem Sieg bei Aufsteiger SV Elversberg hätte der VfB Stuttgart seinen Blick vorsichtig weiter nach oben richten können. Stattdessen stand eine 2:5-Pleite, die sich die Schwaben nach einer enttäuschenden Vorstellung größtenteils selbst …",
-   "clubs": [
-    16,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wir-sind-keine-muelleimer-muslic-wird-nach-becherwurf-gegen-kovac-deutlich-1278650/video",
-   "title": "\"Wir sind keine Mülleimer\": Muslic wird nach Becherwurf gegen Kovac deutlich",
-   "link": "https://www.kicker.de/wir-sind-keine-muelleimer-muslic-wird-nach-becherwurf-gegen-kovac-deutlich-1278650/video",
-   "source": "kicker",
-   "published": "2026-12-06T19:43:36Z",
-   "teaser": "Nach dem Revierderby äußern sich Schalke-Coach Miron Muslic und BVB-Trainer Niko Kovac zum Becherwurf gegen den Übungsleiter der Schwarz-Gelben und finden dabei deutliche Worte.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
-   "title": "Die \"Wagner raus\"-Rufe sind zurück",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-die-wagner-raus-rufe-sind-zurueck-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T19:21:00Z",
-   "teaser": "Auf das Pokalaus folgt die Niederlage in Augsburg: Der 1. FC Köln zeigt sich zwar verbessert, überzeugt aber nicht alle Anhänger.",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fuenf-verletzte-bei-ausschreitungen-vor-revierderby-polizei-ermittelt-1278593/artikel",
-   "title": "Fünf Verletzte bei Ausschreitungen vor Revierderby - Polizei ermittelt",
-   "link": "https://www.kicker.de/fuenf-verletzte-bei-ausschreitungen-vor-revierderby-polizei-ermittelt-1278593/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T18:56:00Z",
-   "teaser": "Vor Anpfiff des Revierderbys zwischen dem FC Schalke 04 und Borussia Dortmund ist es auf der Tribüne der Veltins-Arena zu gewalttätigen Ausschreitungen zwischen den rivalisierenden Fan-Lagern gekommen. Fünf Personen wurden verletzt, S04 …",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-geradeheraus-ganz-ehrlich-dann-weisst-du-woran-das-liegt-1278579/artikel",
-   "title": "Muslic geradeheraus: \"Ganz ehrlich, dann weißt du, woran das liegt\"",
-   "link": "https://www.kicker.de/muslic-geradeheraus-ganz-ehrlich-dann-weisst-du-woran-das-liegt-1278579/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T18:49:36Z",
-   "teaser": "Schalke 04 hat das Revierderby gegen den BVB verloren - und dennoch war die Stimmung nicht gänzlich am Boden. Trainer Miron Muslic sprach aber auch das größte Problem der Knappen an, während Youri Mulder Wintertransfers ankündigte.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": true
   }
  ]
 }
