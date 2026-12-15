@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:23:32Z",
+ "updated": "2026-12-15T17:00:14Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,12 +16,134 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/experten-interview-wann-wird-mission-zum-problem-1280880/artikel",
+   "title": "Experten-Interview: Wann wird Mission zum Problem?",
+   "link": "https://www.kicker.de/experten-interview-wann-wird-mission-zum-problem-1280880/artikel",
+   "source": "kicker",
+   "published": "2026-12-15T16:26:52Z",
+   "teaser": "Evangelikale Netzwerke sind im Fußball präsent, auch im Nachwuchs. Der Sportpsychologe René Paasch erklärt, woran Eltern und Vereine erkennen, ob eine religiöse Ansprache die Entscheidungsfreiheit junger Spieler einschränkt.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bitte-einen-hattrick-gegen-gladbach-fans-mit-wunsch-an-sylla-1281424/video",
+   "title": "\"Bitte einen Hattrick gegen Gladbach\": Fans mit Wunsch an Sylla",
+   "link": "https://www.kicker.de/bitte-einen-hattrick-gegen-gladbach-fans-mit-wunsch-an-sylla-1281424/video",
+   "source": "kicker",
+   "published": "2026-12-15T14:58:23Z",
+   "teaser": "Vor dem Kellerduell gegen Borussia Mönchengladbach hat Schalke-Stürmer Moussa Sylla im Training ordentlich Torschüsse geübt. kicker-Reporter Toni Lieto berichtet.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/auch-im-winter-gilt-kein-augsburger-ist-unverkaeuflich-1281374/artikel",
+   "title": "Auch im Winter gilt: Kein Augsburger ist unverkäuflich",
+   "link": "https://www.kicker.de/auch-im-winter-gilt-kein-augsburger-ist-unverkaeuflich-1281374/artikel",
+   "source": "kicker",
+   "published": "2026-12-15T14:19:02Z",
+   "teaser": "Unabhängig vom Ausgang des Heimspiels gegen den SC Paderborn steht der FC Augsburg sportlich besser da als vor zwölf Monaten, das Gebilde ist gefestigter. Änderungen im Winter sind dennoch nicht ausgeschlossen.",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-mohya-braucht-unterstuetzung-100.html",
+   "title": "Hoffnungsträger Mohya braucht Unterstützung",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-mohya-braucht-unterstuetzung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-15T14:15:00Z",
+   "teaser": "Wael Mohya ist Hoffnungsträger von Borussia Mönchengladbach. Die Rückkehr von Tim Kleindienst soll ihn im Abstiegskampf entlasten.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dortmunds-meyer-763-tage-weg-und-doch-kein-bisschen-wacklig-1281026/artikel",
+   "title": "Dortmunds Meyer: 763 Tage weg und doch kein bisschen wacklig",
+   "link": "https://www.kicker.de/dortmunds-meyer-763-tage-weg-und-doch-kein-bisschen-wacklig-1281026/artikel",
+   "source": "kicker",
+   "published": "2026-12-15T11:27:19Z",
+   "teaser": "Lange musste Alexander Meyer warten, bis er wieder für Borussia Dortmund in der Liga auflaufen durfte. Das tat er gegen Augsburg souverän und muss das in Leipzig wiederholen.",
+   "clubs": [
+    7,
+    1635,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+   "title": "\"Being Uli Hoeneß\" - So offen spricht seine Familie",
+   "link": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-15T11:06:12Z",
+   "teaser": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bremens-bayern-plan-und-die-riesenchance-fuer-wojcik-1281286/artikel",
+   "title": "Bremens Bayern-Plan - und die \"Riesenchance\" für Wojcik",
+   "link": "https://www.kicker.de/bremens-bayern-plan-und-die-riesenchance-fuer-wojcik-1281286/artikel",
+   "source": "kicker",
+   "published": "2026-12-15T10:34:35Z",
+   "teaser": "Kapitän Marco Friedl ist gesperrt, die Bremer wirken von den Ergebnissen her etwas angeschlagen - doch das ist der FC Bayern ja auch. Oder? So geht Werder das letzte Spiel in 2026 an.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bayerns-jahresabschluss-gegen-werder-live-im-free-tv-1281298/artikel",
+   "title": "Bayerns Jahresabschluss gegen Werder live im Free-TV",
+   "link": "https://www.kicker.de/bayerns-jahresabschluss-gegen-werder-live-im-free-tv-1281298/artikel",
+   "source": "kicker",
+   "published": "2026-12-15T09:58:36Z",
+   "teaser": "Weihnachten steht vor der Tür, vorab gibt's für Fußballfans schon mal ein kleines Geschenk: Das Freitagabend-Duell zwischen dem FC Bayern und Werder Bremen wird live im Free-TV zu sehen sein.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Sané vor dem vorzeitigen Aus bei Galatasaray? - Acerbi beendet Karriere",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-15T08:59:58Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/die-15-steht-in-der-luft-der-bvb-mit-der-schale-da-1281020/video",
+   "title": "Die 15 steht in der Luft, der BVB mit der Schale da",
+   "link": "https://www.kicker.de/die-15-steht-in-der-luft-der-bvb-mit-der-schale-da-1281020/video",
+   "source": "kicker",
+   "published": "2026-12-15T05:17:33Z",
+   "teaser": "In München steht diese Nummer 15 mustergültig in der Luft und macht den Deckel drauf - auf dieses Spiel und eigentlich auch auf die Meisterschaft. Im 15. Türchen unseres Video-Adventskalenders zeigen wir Dortmunds Meisterstück.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel",
    "title": "Vorsichtsmaßnahme nach Rückenproblemen: Schwäbe fehlt Köln auch gegen Mainz",
    "link": "https://www.kicker.de/vorsichtsmassnahme-nach-rueckenproblemen-schwaebe-fehlt-koeln-auch-gegen-mainz-1281179/artikel",
    "source": "kicker",
    "published": "2026-12-14T18:05:17Z",
-   "teaser": "Torhüter Marvin Schwäbe wird dem 1. FC Köln auch beim letzten Heimspiel des Jahres fehlen. Der 31-Jährige kuriert seine Rückenprobleme aus.",
+   "teaser": "Torhüter Marvin Schwäbe wird dem 1. FC Köln auch beim letzten Spiel des Jahres fehlen. Der 31-Jährige kuriert seine Rückenprobleme aus.",
    "clubs": [
     81,
     65
@@ -34,6 +156,18 @@
    "link": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-bayer-leverkusen-meister-werden-kann-100.html",
    "source": "Sportschau",
    "published": "2026-12-14T15:53:28Z",
+   "teaser": "Fünf Siege in Folge, starke Joker und ein Hauch von 2024: Bayer 04 Leverkusen hat wieder das Zeug, um deutscher Meister zu werden.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-leverkusen-meister-werden-kann-100.html",
+   "title": "Fünf Gründe, warum Leverkusen Meister werden kann",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-leverkusen-meister-werden-kann-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-14T15:02:00Z",
    "teaser": "Fünf Siege in Folge, starke Joker und ein Hauch von 2024: Bayer 04 Leverkusen hat wieder das Zeug, um deutscher Meister zu werden.",
    "clubs": [
     6
@@ -115,18 +249,6 @@
     65
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
-   "title": "\"Being Uli Hoeneß\" - So offen spricht seine Familie",
-   "link": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-14T09:07:38Z",
-   "teaser": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
   },
   {
    "id": "https://www.kicker.de/ausfall-in-muenchen-regeer-erleidet-gehirnerschuetterung-1280976/artikel",
@@ -1399,16 +1521,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Quansah spielt sich in den Fokus von Top-Klubs - Lewandowski-Gerüchte haltlos",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T12:57:39Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
-  },
-  {
    "id": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel",
    "title": "Das ist dran an den Bayern-Gerüchten um Lewandowski und Choupo-Moting",
    "link": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel",
@@ -2410,123 +2522,6 @@
    "clubs": [
     91,
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-bayerns-zittersieg-gegen-paderborn,video-bundesliga-fc-bayern-muenchen-sc-paderborn-zusammenfassung-100.html",
-   "title": "Ulreich rettet Bayerns Zittersieg gegen Paderborn",
-   "link": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-bayerns-zittersieg-gegen-paderborn,video-bundesliga-fc-bayern-muenchen-sc-paderborn-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:42Z",
-   "teaser": "Die Bayern haben sich gegen einen frechen Aufsteiger aus Paderborn vor allem dank ihres dritten Torwarts zu einem knappen Sieg gearbeitet.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-ueberrumpelt-leipzig-zum-schluss,video-bundesliga-rb-leipzig-fsv-mainz-05-zusammenfassung-100.html",
-   "title": "Mainz überrumpelt Leipzig zum Schluss",
-   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-ueberrumpelt-leipzig-zum-schluss,video-bundesliga-rb-leipzig-fsv-mainz-05-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:37Z",
-   "teaser": "Der 1.FSV Mainz 05 bleibt der Angstgegner von RB Leipzig und durch den Auswärtssieg auch im fünften Gastspiel in Folge in Leipzig ohne Niederlage.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hsv-mit-lucky-punch-bei-union-berlin,video-bundesliga-1-fc-union-berlin-hamburger-sv-zusammenfassung-100.html",
-   "title": "HSV mit Lucky Punch bei Union Berlin",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hsv-mit-lucky-punch-bei-union-berlin,video-bundesliga-1-fc-union-berlin-hamburger-sv-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:35Z",
-   "teaser": "Beim Debüt von Trainer Jess Thorup kassiert Union Berlin in der Bundesliga gegen den Hamburger SV in der Nachspielzeit den K.o.",
-   "clubs": [
-    80,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-zittert-sich-zum-derbysieg,video-bundesliga-schalke-04-borussia-dortmund-zusammenfassung-100.html",
-   "title": "Borussia Dortmund zittert sich zum Derbysieg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-zittert-sich-zum-derbysieg,video-bundesliga-schalke-04-borussia-dortmund-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:32Z",
-   "teaser": "Der FC Schalke 04 bekommt im eigenen Stadion weiterhin keine Tore zustande. Borussia Dortmund \"bedankt\" sich im Revierderby dafür und nimmt durch ein frühes Tor den Sieg mit.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/koeln-schlaegt-sich-in-augsburg-selbst,video-bundesliga-fc-augsburg-1-fc-koeln-zusammenfassung-100.html",
-   "title": "Köln schlägt sich in Augsburg selbst",
-   "link": "https://www.sportschau.de/fussball/bundesliga/koeln-schlaegt-sich-in-augsburg-selbst,video-bundesliga-fc-augsburg-1-fc-koeln-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:31Z",
-   "teaser": "Ein Eigentor und ein abgefälschter Schuss besiegeln die späte Niederlage des 1. FC Köln in der Bundesliga beim FC Augsburg.",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
-   "title": "Schicks später Joker-Dreierpack schockt Gladbach",
-   "link": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:16Z",
-   "teaser": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewechselte Torjäger Patrik Schick",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/elversberg-duepiert-desolate-stuttgarter,video-bundesliga-sv-elversberg-vfb-stuttgart-zusammenfassung-100.html",
-   "title": "Elversberg düpiert desolate Stuttgarter",
-   "link": "https://www.sportschau.de/fussball/bundesliga/elversberg-duepiert-desolate-stuttgarter,video-bundesliga-sv-elversberg-vfb-stuttgart-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:11Z",
-   "teaser": "Die SV Elversberg feiert vor heimischer Kulisse einen Kantersieg gegen den VfB Stuttgart und profitiert dabei von der fehleranfälligen Defensive der Gäste.",
-   "clubs": [
-    16,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-nimmt-punkt-aus-freiburg-mit,video-bundesliga-sc-freiburg-tsg-1899-hoffenheim-zusammenfassung-100.html",
-   "title": "Hoffenheim nimmt Punkt aus Freiburg mit",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-nimmt-punkt-aus-freiburg-mit,video-bundesliga-sc-freiburg-tsg-1899-hoffenheim-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:07Z",
-   "teaser": "Der Erfolgslauf des SC Freiburg in der Bundesliga erhält im Südwest-Duell mit 1899 Hoffenheim einen kleinen Dämpfer.",
-   "clubs": [
-    112,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kovac-ueber-personelle-ausfaelle-ein-sehr-merkwuerdiges-spiel-1278735/artikel",
-   "title": "Kovac über personelle Ausfälle: \"Ein sehr merkwürdiges Spiel\"",
-   "link": "https://www.kicker.de/kovac-ueber-personelle-ausfaelle-ein-sehr-merkwuerdiges-spiel-1278735/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T22:53:52Z",
-   "teaser": "Nach dem Derbysieg über den FC Schalke 04 äußerte sich Dortmunds Trainer Niko Kovac zu den Ausfällen in seinem Team - und lobte vor allem einen kurzfristig eingesprungenen Spieler.",
-   "clubs": [
-    7,
-    9
    ],
    "transfer": false
   }
