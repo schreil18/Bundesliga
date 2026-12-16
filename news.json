@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:00:14Z",
+ "updated": "2026-12-16T07:59:04Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,40 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/mittelstaedt-ueber-undav-jeder-einzelne-steht-hinter-ihm-1281536/artikel",
+   "title": "Mittelstädt über Undav: \"Jeder Einzelne steht hinter ihm\"",
+   "link": "https://www.kicker.de/mittelstaedt-ueber-undav-jeder-einzelne-steht-hinter-ihm-1281536/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T06:49:11Z",
+   "teaser": "Beim VfB Stuttgart rückt man zusammen: Stellvertretend für die Mannschaft stärkt Maximilian Mittelstädt dem formschwachen Deniz Undav demonstrativ den Rücken.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/als-16-tore-zur-kicker-torjaegerkanone-reichten-1281022/video",
+   "title": "Als 16 Tore zur kicker-Torjägerkanone reichten",
+   "link": "https://www.kicker.de/als-16-tore-zur-kicker-torjaegerkanone-reichten-1281022/video",
+   "source": "kicker",
+   "published": "2026-12-15T23:01:00Z",
+   "teaser": "Niclas Füllkrug und Christopher Nkunku reichten in der Bundesliga-Saison 22/23 16 Tore aus, um sich die kicker-Torjägerkanone zu sichern.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel",
+   "title": "Kwasniok und Köln legen Rechtsstreit vorzeitig bei",
+   "link": "https://www.kicker.de/kwasniok-und-koeln-legen-rechtsstreit-vorzeitig-bei-1281499/artikel",
+   "source": "kicker",
+   "published": "2026-12-15T20:11:16Z",
+   "teaser": "Nach seiner Freistellung im März hatten sich Trainer Lukas Kwasniok und der 1. FC Köln zuletzt vor Gericht wiedergesehen. Dieser Konflikt wurde nun beigelegt.",
+   "clubs": [
+    65
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/experten-interview-wann-wird-mission-zum-problem-1280880/artikel",
    "title": "Experten-Interview: Wann wird Mission zum Problem?",
@@ -2485,43 +2519,6 @@
    "clubs": [
     16,
     198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-beim-bvb-zaehlt-nur-der-derbysieg-100.html",
-   "title": "Beim BVB zählt nur der Derbysieg",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-beim-bvb-zaehlt-nur-der-derbysieg-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:00Z",
-   "teaser": "Starke erste Halbzeit, dann ein eklatanter Leistungsabfall: Dortmund kommt zu der Erkenntnis, dass allein der Derbysieg zählt.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/als-die-nummer-7-ganz-gelsenkirchen-verzauberte-1277882/video",
-   "title": "Als die Nummer 7 ganz Gelsenkirchen verzauberte",
-   "link": "https://www.kicker.de/als-die-nummer-7-ganz-gelsenkirchen-verzauberte-1277882/video",
-   "source": "kicker",
-   "published": "2026-12-06T23:01:00Z",
-   "teaser": "Die Rückennummer 7 stand auf Schalke einmal für pure Eleganz. Im siebten Türchen unseres Video-Adventskalenders zeigen wir, warum.",
-   "clubs": [
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-schlaegt-bremen-und-bleibt-auf-kurs-europa,video-bundesliga-eintracht-frankfurt-werder-bremen-zusammenfassung-100.html",
-   "title": "Frankfurt schlägt Bremen und bleibt auf Kurs Europa",
-   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-schlaegt-bremen-und-bleibt-auf-kurs-europa,video-bundesliga-eintracht-frankfurt-werder-bremen-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:00:49Z",
-   "teaser": "Eintracht Frankfurt schnuppert weiter Europapokalluft. Nach 0:1-Rückstand in der Anfangsphase bringt ausgerechnet ein Bremer Eigentor den Wendepunkt.",
-   "clubs": [
-    91,
-    134
    ],
    "transfer": false
   }
