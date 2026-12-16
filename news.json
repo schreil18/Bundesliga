@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:59:04Z",
+ "updated": "2026-12-16T18:52:00Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,137 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/gouweleeuw-mit-emotionalen-worten-kreis-schliesst-sich-fuer-mich-1281739/video",
+   "title": "Gouweleeuw mit emotionalen Worten: \"Kreis schließt sich für mich\"",
+   "link": "https://www.kicker.de/gouweleeuw-mit-emotionalen-worten-kreis-schliesst-sich-fuer-mich-1281739/video",
+   "source": "kicker",
+   "published": "2026-12-16T15:16:58Z",
+   "teaser": "Jeffrey Gouweleeuw beendet überraschend bereits zur Winterpause seine Karriere. Nach langen Jahren in Augsburg richtete er in einer Videobotschaft emotionale Worte an die Fans.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gouweleeuw-vor-dem-abschied-die-bundesliga-rekordspieler-der-18-erstligisten-1009243/slideshow",
+   "title": "Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten",
+   "link": "https://www.kicker.de/gouweleeuw-vor-dem-abschied-die-bundesliga-rekordspieler-der-18-erstligisten-1009243/slideshow",
+   "source": "kicker",
+   "published": "2026-12-16T15:10:43Z",
+   "teaser": "Jeffrey Gouweleeuw beendet am Samstag seine Karriere als amtierender Rekordspieler des FC Augsburg in der Bundesliga. Aber wer hat bei den anderen 17 Bundesligisten die Nase vorn? Ein Überblick.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel",
+   "title": "Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung",
+   "link": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T15:02:46Z",
+   "teaser": "Die Eintracht-Abwehr steht weiterhin nicht sattelfest, in Leverkusen kommt es einmal mehr zur Reifeprüfung. Danach ist Sportvorstand Joti Chatzialexiou gefordert: Wie viele neue Verteidiger sollte er im Winter an Land ziehen?",
+   "clubs": [
+    6
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-fc-augsburg-rekordspieler-gouweleeuw-beendet-karriere-102.html",
+   "title": "Augsburgs Rekordspieler Gouweleeuw beendet zur Winterpause seine Karriere",
+   "link": "https://www.sportschau.de/regional/br/br-fc-augsburg-rekordspieler-gouweleeuw-beendet-karriere-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-16T14:43:00Z",
+   "teaser": "Der Augsburger Jeffrey Gouweleeuw beendet seine aktive Karriere zur Winterpause. Mit 277 Bundesligaspielen für den FCA ist der Innenverteidiger Rekordspieler des Vereins und wird beim letzten Heimspiel dieses Jahres gegen Paderborn …",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/polzins-naechster-umbau-ist-gewollt-1281709/artikel",
+   "title": "Polzins nächster Umbau ist gewollt",
+   "link": "https://www.kicker.de/polzins-naechster-umbau-ist-gewollt-1281709/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T14:34:18Z",
+   "teaser": "Für den HSV geht es nach Wochen und Monaten mit etlichen Ausfällen in Elversberg darum, die vorzeigbare Ausgangslage aufrechtzuerhalten. Die Personalsituation lässt erstmals wieder vereinzelte Optionen zu.",
+   "clubs": [
+    100,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nur-146-einsatzminuten-fuer-trimmel-fuer-mich-ist-das-die-schwierigste-saison-bei-union-1281688/artikel",
+   "title": "Nur 146 Einsatzminuten für Trimmel: \"Für mich ist das die schwierigste Saison bei Union\"",
+   "link": "https://www.kicker.de/nur-146-einsatzminuten-fuer-trimmel-fuer-mich-ist-das-die-schwierigste-saison-bei-union-1281688/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T14:04:02Z",
+   "teaser": "Der 39-Jährige ist aktuell auf dem Platz nicht gefragt, denkt aber trotzdem nicht daran, im Sommer seine Karriere zu beenden. Sein Vertrag bei den Eisernen läuft aus.",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/abschied-am-samstag-gouweleeuw-beendet-karriere-schon-im-winter-1281699/artikel",
+   "title": "Abschied am Samstag: Gouweleeuw beendet Karriere schon im Winter",
+   "link": "https://www.kicker.de/abschied-am-samstag-gouweleeuw-beendet-karriere-schon-im-winter-1281699/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T13:59:05Z",
+   "teaser": "Er ist Bundesliga-Rekordspieler des FC Augsburg und der Niederländer mit den meisten Einsätzen in der Liga-Historie. Obwohl sein Vertrag bis Saisonende gelaufen wäre, beendet Jeff Gouweleeuw am Samstag seine Karriere.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/el-mala-scherzt-bei-moore-frage-eigentlich-hassen-wir-uns-1281695/video",
+   "title": "El Mala scherzt bei Moore-Frage: \"Eigentlich hassen wir uns\"",
+   "link": "https://www.kicker.de/el-mala-scherzt-bei-moore-frage-eigentlich-hassen-wir-uns-1281695/video",
+   "source": "kicker",
+   "published": "2026-12-16T13:20:28Z",
+   "teaser": "Nachdem Said El Mala bereits online deutlich mit Gerüchten aufräumte, es könnte atmosphärische Störungen zwischen ihm und Mikey Moore geben, griff er diese nun scherzhaft nochmals auf.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/an-alter-wirkungsstaette-goetzes-wichtigkeit-mit-wort-und-tat-1281646/artikel",
+   "title": "An alter Wirkungsstätte: Götzes Wichtigkeit mit Wort und Tat",
+   "link": "https://www.kicker.de/an-alter-wirkungsstaette-goetzes-wichtigkeit-mit-wort-und-tat-1281646/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T12:58:48Z",
+   "teaser": "Nach zähen Verletzungsproblemen kam Felix Götze in dieser Saison erst spät in Tritt. Zum Jahresende könnte er nun wieder zu einer zentralen Figur im Spiel des Aufsteigers werden.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/quarterback-veerman-und-der-vorteil-der-kurzen-paesse-1281549/artikel",
+   "title": "Quarterback Veerman und der Vorteil der kurzen Pässe",
+   "link": "https://www.kicker.de/quarterback-veerman-und-der-vorteil-der-kurzen-paesse-1281549/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T10:34:52Z",
+   "teaser": "Spätestens mit den drei Vorlagen gegen den FC Augsburg hat sich Joey Veerman bei Borussia Dortmund in den Vordergrund gespielt. Von einem auffällig unauffälligen Motor und einem überfälligen Schritt.",
+   "clubs": [
+    7,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wehrle-zu-spielerverkaeufen-das-ist-schlichtweg-falsch-1281627/artikel",
+   "title": "Wehrle zu Spielerverkäufen: \"Das ist schlichtweg falsch\"",
+   "link": "https://www.kicker.de/wehrle-zu-spielerverkaeufen-das-ist-schlichtweg-falsch-1281627/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T10:19:42Z",
+   "teaser": "Der VfB Stuttgart und insbesondere Kapitän Deniz Undav bekommen aktuell von allen Seiten Gegenwind. Alexander Wehrle sieht indes keine Krise - und den VfB auch finanziell nicht unter Druck.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/mittelstaedt-ueber-undav-jeder-einzelne-steht-hinter-ihm-1281536/artikel",
    "title": "Mittelstädt über Undav: \"Jeder Einzelne steht hinter ihm\"",
@@ -151,7 +282,7 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Sané vor dem vorzeitigen Aus bei Galatasaray? - Acerbi beendet Karriere",
+   "title": "Timber verlängert bei Arsenal - Sané vor dem vorzeitigen Aus bei Galatasaray?",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-15T08:59:58Z",
@@ -2374,148 +2505,6 @@
    "source": "Sportschau",
    "published": "2026-12-07T10:09:10Z",
    "teaser": "Nach der deutlichen Pleite des VfB Stuttgart bei der SV Elversberg zeigt sich Deniz Undav niedergeschlagen und erstaunlich offen.",
-   "clubs": [
-    16,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/rettig-offenbart-musiala-vorfall-waehrend-der-wm-und-attackiert-bayern-bosse-1278800/artikel",
-   "title": "Rettig offenbart Musiala-Vorfall während der WM und attackiert Bayern-Bosse",
-   "link": "https://www.kicker.de/rettig-offenbart-musiala-vorfall-waehrend-der-wm-und-attackiert-bayern-bosse-1278800/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T08:01:26Z",
-   "teaser": "Andreas Rettig hat die Verantwortlichen des FC Bayern für ihren Umgang mit Jamal Musiala \"bewusst drastisch\" kritisiert - und einen Zwischenfall bei der WM 2026 preisgegeben.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-und-die-torbilanz-des-grauens-100.html",
-   "title": "Schalke 04 und die Torbilanz des Grauens",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-und-die-torbilanz-des-grauens-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-07T06:38:00Z",
-   "teaser": "Der FC Schalke 04 hat auch im Revierderby gegen Borussia Dortmund keinen Treffer erzielt. So ist der Abstieg nicht zu verhindern.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/geburtstag-zwei-tore-drei-punkte-futkeu-hat-wagners-fruehen-hinweis-genutzt-1278740/artikel",
-   "title": "\"Geburtstag, zwei Tore, drei Punkte\": Futkeu hat Wagners frühen Hinweis genutzt",
-   "link": "https://www.kicker.de/geburtstag-zwei-tore-drei-punkte-futkeu-hat-wagners-fruehen-hinweis-genutzt-1278740/artikel",
-   "source": "kicker",
-   "published": "2026-12-06T23:30:00Z",
-   "teaser": "Des einen Leid ist des anderen Freud. Dieses umgedrehte Sprichwort traf an diesem Sonntag auf Noel Futkeu zu. Das Elversberger Geburtstagskind schwang sich inmitten der Stuttgarter Slapstick-Einlagen zum großen Strahlemann auf. Lob und …",
-   "clubs": [
-    16,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
-   "title": "Schick trifft drei Mal ins Gladbacher Herz",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:04Z",
-   "teaser": "Borussia Mönchengladbach verpasst in Leverkusen greifbare Punkte. Gastgeber Bayer wachte extrem spät auf - dank der Einwechslung von Patrick Schick.",
-   "clubs": [
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
-   "title": "Ulreich rettet die Bayern gegen starke Paderborner",
-   "link": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:03Z",
-   "teaser": "Bayern München hat einen knappen Heimsieg gegen den SC Paderborn gefeiert. Der Aufsteiger war einem Punkt ganz nah, vergab aber beste Torchancen - und scheiterte vor allem Torwart Sven Ulreich.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-   "title": "Frankfurt schlägt Bremen und schleicht sich oben ran",
-   "link": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:02Z",
-   "teaser": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-   "title": "Kölner Patzer verhelfen Augsburg zum Sieg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:02Z",
-   "teaser": "Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
-   "clubs": [
-    95,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
-   "title": "Hamburger SV crasht Thorups Debüt bei Union Berlin",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:01Z",
-   "teaser": "Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
-   "clubs": [
-    80,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
-   "title": "Mainz stoppt Leipzigs Ballermänner",
-   "link": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:01Z",
-   "teaser": "Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
-   "clubs": [
-    1635,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
-   "title": "Hoffenheim punktet beim Top-Team aus Freiburg",
-   "link": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:01Z",
-   "teaser": "Im Baden-Württemberg-Duell zwischen dem SC Freiburg und der TSG Hoffenheim gibt es Highlights am Fließband - einen Sieger gibt es aber nicht.",
-   "clubs": [
-    112,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-   "title": "Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
-   "link": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-06T23:01:00Z",
-   "teaser": "Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
    "clubs": [
     16,
     198
