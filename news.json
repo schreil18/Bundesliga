@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:08:21Z",
+ "updated": "2026-12-17T14:34:53Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,161 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel",
+   "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zurück - Matsima fehlt",
+   "link": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T14:16:32Z",
+   "teaser": "Beim Jahresabschluss gegen den SC Paderborn muss der FC Augsburg ohne Chrislain Matsima auskommen. Jeffrey Gouweleeuw hingegen wird im Kader stehen und könnte damit zu seinem Karriereende noch einmal auflaufen.",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/kompany-es-geht-nicht-um-aenderungen-1281943/artikel",
+   "title": "Kompany: \"Es geht nicht um Änderungen\"",
+   "link": "https://www.kicker.de/kompany-es-geht-nicht-um-aenderungen-1281943/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T13:23:07Z",
+   "teaser": "Der FC Bayern will raus aus der Krise, aber wie? Trainer Vincent Kompany bleibt natürlich optimistisch.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wir-werden-besser-elversbergs-entwicklung-ist-noch-lange-nicht-abgeschlossen-1281533/artikel",
+   "title": "\"Wir werden besser\": Elversbergs Entwicklung ist noch lange nicht abgeschlossen",
+   "link": "https://www.kicker.de/wir-werden-besser-elversbergs-entwicklung-ist-noch-lange-nicht-abgeschlossen-1281533/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T13:03:12Z",
+   "teaser": "Durch zwei deutliche Siege gegen Stuttgart sowie Paderborn ist die SV Elversberg zurück in die Erfolgsspur zurückgekehrt und auch in der Tabelle wieder geklettert. Nun winkt den Saarländern sogar ein Überwintern auf einem Europapokalplatz. …",
+   "clubs": [
+    16,
+    31,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/das-bundesliga-quiz-zum-14-spieltag-1281975/artikel",
+   "title": "Das Bundesliga-Quiz zum 14. Spieltag",
+   "link": "https://www.kicker.de/das-bundesliga-quiz-zum-14-spieltag-1281975/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T11:40:59Z",
+   "teaser": "Wie gut bist du auf den 14. Spieltag der Bundesliga-Saison 2026/27 vorbereitet?",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-kann-eigentlich-noch-spielen-kompany-ploetzlich-zurueckhaltend-1281968/video",
+   "title": "\"Wer kann eigentlich noch spielen?\": Kompany plötzlich zurückhaltend",
+   "link": "https://www.kicker.de/wer-kann-eigentlich-noch-spielen-kompany-ploetzlich-zurueckhaltend-1281968/video",
+   "source": "kicker",
+   "published": "2026-12-17T11:08:12Z",
+   "teaser": "Die gewohnte Offenheit bei Personalfragen ließ Bayern-Trainer Vincent Kompany auf der PK vor dem Jahresabschluss gegen Bremen vermissen. Für kicker-Reporter Mario Krischel ein Indiz, dass es bei den Münchnern wohl noch mehr Ausfälle geben …",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/neue-chance-fuer-lynen-werders-personal-puzzle-fuer-den-zahnarzt-besuch-in-muenchen-1281904/artikel",
+   "title": "Neue Chance für Lynen: Werders Personal-Puzzle für den \"Zahnarzt-Besuch\" in München",
+   "link": "https://www.kicker.de/neue-chance-fuer-lynen-werders-personal-puzzle-fuer-den-zahnarzt-besuch-in-muenchen-1281904/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T11:08:06Z",
+   "teaser": "Nach zuletzt zwei Niederlagen endet das Jahr für Werder Bremen am Freitag mit dem Auftritt beim FC Bayern. Ob die Reise in den Süden derart schmerzhaft wird, wie von Sebastian Prödl anno 2015 angedeutet, wird maßgeblich an Senne Lynen …",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/neue-bayern-sorgen-vor-bremen-es-gibt-wieder-ein-paar-fragezeichen-1281890/artikel",
+   "title": "Neue Bayern-Sorgen vor Bremen: \"Es gibt wieder ein paar Fragezeichen\"",
+   "link": "https://www.kicker.de/neue-bayern-sorgen-vor-bremen-es-gibt-wieder-ein-paar-fragezeichen-1281890/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T09:57:07Z",
+   "teaser": "Am Freitag bekommt es der FC Bayern mit Werder Bremen zu tun. Die brenzlige Personallage scheint sich sogar zu verschärfen.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wird-so-viel-spekuliert-freund-reagiert-auf-lewandowski-interview-1281928/video",
+   "title": "\"Wird so viel spekuliert\": Freund reagiert auf Lewandowski-Interview",
+   "link": "https://www.kicker.de/wird-so-viel-spekuliert-freund-reagiert-auf-lewandowski-interview-1281928/video",
+   "source": "kicker",
+   "published": "2026-12-17T09:54:37Z",
+   "teaser": "Christoph Freund reagierte auf der Pressekonferenz des FC Bayern auf die Aussagen von Robert Lewandowski in einem polnischen Interview.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kompany-bayern-ist-nicht-wie-vereine-in-der-premier-league-1281925/video",
+   "title": "Kompany: \"Bayern ist nicht wie Vereine in der Premier League\"",
+   "link": "https://www.kicker.de/kompany-bayern-ist-nicht-wie-vereine-in-der-premier-league-1281925/video",
+   "source": "kicker",
+   "published": "2026-12-17T09:46:51Z",
+   "teaser": "Vincent Kompany erklärte seine Sicht auf Bayerns anstehende Reise nach Nairobi und das Testspiel gegen Ajax Amsterdam.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
+   "title": "Umfrage: Gewinnt Bayern den Jahresabschluss gegen Bremen?",
+   "link": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T09:02:11Z",
+   "teaser": "Im letzten Heimspiel des Jahres trifft der FC Bayern am Freitagabend auf Werder Bremen. Gelingt den Münchnern dabei ein Sieg?",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dante-upamecano-ist-der-beste-innenverteidiger-der-welt-1279852/video",
+   "title": "Dante: Upamecano ist der beste Innenverteidiger der Welt",
+   "link": "https://www.kicker.de/dante-upamecano-ist-der-beste-innenverteidiger-der-welt-1279852/video",
+   "source": "kicker",
+   "published": "2026-12-17T08:20:20Z",
+   "teaser": "Dante sprach im Interview mit dem kicker über Dayot Upamecano und sieht im Franzosen den aktuell besten Innenverteidiger der Welt.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dantes-lustige-anekdote-zu-heynckes-dante-hombre-1279851/video",
+   "title": "Dantes lustige Anekdote zu Heynckes: \"Dante hombre!\"",
+   "link": "https://www.kicker.de/dantes-lustige-anekdote-zu-heynckes-dante-hombre-1279851/video",
+   "source": "kicker",
+   "published": "2026-12-17T08:20:05Z",
+   "teaser": "Dante sprach im Interview mit dem kicker über seine ehemaligen Trainer. Dabei hatte er nur Lob für Pep Guardiola, Lucien Favre und Jupp Heynckes. Zu Letzterem hat er bis heute noch regelmäßig Kontakt.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dante-ueber-vorbild-kompany-er-ist-krass-1279850/video",
+   "title": "Dante über \"Vorbild\" Kompany: \"Er ist krass\"",
+   "link": "https://www.kicker.de/dante-ueber-vorbild-kompany-er-ist-krass-1279850/video",
+   "source": "kicker",
+   "published": "2026-12-17T08:19:46Z",
+   "teaser": "Dante sprach im Interview mit dem kicker über Vincent Kompany, dessen Arbeit und den Austausch mit dem Trainer der Profis.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/ein-kapitaen-ohne-binde-el-khannouss-zahlt-das-neue-vertrauen-zurueck-1281662/artikel",
    "title": "Ein Kapitän ohne Binde: El Khannouss zahlt das neue Vertrauen zurück",
@@ -2339,172 +2494,6 @@
    "clubs": [
     7,
     95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schmetgens-bei-werder-nicht-mehr-nur-standby-spieler-1279157/artikel",
-   "title": "Schmetgens bei Werder: Nicht mehr nur Standby-Spieler",
-   "link": "https://www.kicker.de/schmetgens-bei-werder-nicht-mehr-nur-standby-spieler-1279157/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T12:14:50Z",
-   "teaser": "Vom Kadermitglied \"17 bis 20\" bis in die Werder-Rekordliste: Mick Schmetgens gelang der Sprung in die Bundesliga - und am Wochenende seine dortige Torpremiere.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fuehrung-erwartet-mindestens-vier-punkte-muslic-muss-jetzt-liefern-1279106/artikel",
-   "title": "Führung erwartet mindestens vier Punkte: Muslic muss jetzt liefern",
-   "link": "https://www.kicker.de/fuehrung-erwartet-mindestens-vier-punkte-muslic-muss-jetzt-liefern-1279106/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T10:22:17Z",
-   "teaser": "Auch nach zehn sieglosen Pflichtspielen in Folge steht der FC Schalke 04 zu seinem Trainer, doch Miron Muslic braucht nun dringend kurzfristigen sportlichen Erfolg. Die Vereinsbosse erwarten aus den restlichen beiden Spielen dieses Jahres …",
-   "clubs": [
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel",
-   "title": "Zwei Rückkehrer, aber Kapitän Schwäbe tritt wieder kürzer",
-   "link": "https://www.kicker.de/zwei-rueckkehrer-aber-kapitaen-schwaebe-tritt-wieder-kuerzer-1279118/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T09:48:34Z",
-   "teaser": "Zum Wochenstart meldet der 1. FC Köln zwei positive Nachrichten beim Personal. Doch Torhüter Marvin Schwäbe tritt wieder kürzer.",
-   "clubs": [
-    65
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/leihabbruch-freiburg-holt-ben-farhat-vom-ksc-zurueck-1278991/artikel",
-   "title": "Leihabbruch: Freiburg holt Ben Farhat vom KSC \"zurück\"",
-   "link": "https://www.kicker.de/leihabbruch-freiburg-holt-ben-farhat-vom-ksc-zurueck-1278991/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T09:30:42Z",
-   "teaser": "Der SC Freiburg hält große Stücke auf Louey Ben Farhat - und holt den erst im Sommer fest vom Karlsruher SC verpflichteten Mittelfeldmann nun vorzeitig fest in den eigenen Kader.",
-   "clubs": [
-    112
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/bei-boey-bleiben-grosse-zweifel-1278383/artikel",
-   "title": "Bei Boey bleiben große Zweifel",
-   "link": "https://www.kicker.de/bei-boey-bleiben-grosse-zweifel-1278383/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T08:12:26Z",
-   "teaser": "Er sollte längst weg sein, die aktuelle Personalnot hat jedoch sogar Sacha Boey wieder in die Startelf des FC Bayern gespült. Eine Chance, die der Rechtsverteidiger beim 1:0 gegen Paderborn sportlich nicht nutzen konnte.",
-   "clubs": [
-    40,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/acht-punkte-vorsprung-auf-die-bayern-und-ein-4-0-zum-feiern-1278814/video",
-   "title": "Acht Punkte Vorsprung auf die Bayern und ein 4:0 zum Feiern",
-   "link": "https://www.kicker.de/acht-punkte-vorsprung-auf-die-bayern-und-ein-4-0-zum-feiern-1278814/video",
-   "source": "kicker",
-   "published": "2026-12-07T23:01:00Z",
-   "teaser": "2012 durfte Borussia Dortmund zum bislang letzten Mal die Meisterschale in die Höhe stemmen. Zum Abschluss gab es am 34. Spieltag nochmals polnische Fußballfestspiele.",
-   "clubs": [
-    40,
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/mit-und-ohne-fuellkrug-die-neuner-diskrepanz-bei-werder-1278943/artikel",
-   "title": "Mit und ohne Füllkrug: Die Neuner-Diskrepanz bei Werder",
-   "link": "https://www.kicker.de/mit-und-ohne-fuellkrug-die-neuner-diskrepanz-bei-werder-1278943/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T21:09:32Z",
-   "teaser": "Wenn Niclas Füllkrug nicht trifft, verliert Werder, das war auch in Frankfurt so. Eine Abhängigkeit, die die Daten belegen, die sich aus den Alternativen ergibt - und die vor allem seinen Status als \"Top-Spieler\" manifestiert.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/diese-phase-macht-total-spass-polzin-punktet-mit-pragmatismus-1278966/artikel",
-   "title": "\"Diese Phase macht total Spaß\": Polzin punktet mit Pragmatismus",
-   "link": "https://www.kicker.de/diese-phase-macht-total-spass-polzin-punktet-mit-pragmatismus-1278966/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T19:30:34Z",
-   "teaser": "Drei Siege hat der Hamburger SV erst in der Schlussminute herausgeschossen, profitierte auch gegen Köln oder Gladbach von Spielverläufen oder Platzverweisen - aber hat der HSV wirklich nur Glück? Oder trotzt er auch sehr erfolgreich einer …",
-   "clubs": [
-    87,
-    65,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-verletzungspech-schlaegt-erneut-zu-weiser-wird-werder-wochenlang-fehlen-1278994/artikel",
-   "title": "Das Verletzungspech schlägt erneut zu: Weiser wird Werder wochenlang fehlen",
-   "link": "https://www.kicker.de/das-verletzungspech-schlaegt-erneut-zu-weiser-wird-werder-wochenlang-fehlen-1278994/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T17:38:23Z",
-   "teaser": "Mitchell Weiser hatte sich bei Werder Bremen zuletzt wieder in die Stammelf zurückgekämpft, ehe der erfahrene Mittelfeldakteur beim Auswärtsspiel in Frankfurt erneut vom Verletzungspech heimgesucht wurde.",
-   "clubs": [
-    91,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ich-kenne-ihn-auch-nicht-so-gut-das-verrueckte-riedl-debuet-beim-bvb-1278877/artikel",
-   "title": "\"Ich kenne ihn auch nicht so gut\": Das verrückte Riedl-Debüt beim BVB",
-   "link": "https://www.kicker.de/ich-kenne-ihn-auch-nicht-so-gut-das-verrueckte-riedl-debuet-beim-bvb-1278877/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T17:04:37Z",
-   "teaser": "Jan-Luca Riedl feiert ein gelungenes Debüt als Profi von Borussia Dortmund - ausgerechnet im Revierderby auf Schalke. Damit rechnen konnte der 17-Jährige am Sonntagmorgen noch nicht. Dabei ist er beim BVB kein unbeschriebenes Blatt.",
-   "clubs": [
-    7,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
-   "title": "Schalke, Union und Gladbach: Platz 15 historisch weit weg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
-   "source": "Sportschau",
-   "published": "2026-12-07T16:33:25Z",
-   "teaser": "Einen so großen Rückstand aufs rettende Ufer zu einem so frühen Zeitpunkt hat es seit Einführung der Drei-Punkte-Regel in der Bundesliga noch nicht gegeben. Union, Schalke und Gladbach stehen vor einer Mammutaufgabe.",
-   "clubs": [
-    87,
-    80,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/verstaerkung-fuer-gladbach-schroeders-kriterien-bei-der-suche-1278958/artikel",
-   "title": "Verstärkung für Gladbach: Schröders Kriterien bei der Suche",
-   "link": "https://www.kicker.de/verstaerkung-fuer-gladbach-schroeders-kriterien-bei-der-suche-1278958/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T14:43:01Z",
-   "teaser": "Der Kader von Borussia Mönchengladbach soll im Januar aufgebessert werden. Zwei Aspekte stehen beim Sportchef im Vordergrund.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/scp-kapitaen-wieder-wichtig-goetze-empfiehlt-sich-fuer-weitere-startelf-einsaetze-1278874/artikel",
-   "title": "SCP-Kapitän wieder wichtig: Götze empfiehlt sich für weitere Startelf-Einsätze",
-   "link": "https://www.kicker.de/scp-kapitaen-wieder-wichtig-goetze-empfiehlt-sich-fuer-weitere-startelf-einsaetze-1278874/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T14:27:06Z",
-   "teaser": "Zum Aufsteigerduell mit der SV Elversberg muss Trainer Ralf Kettemann sein Team umstellen. Ein deutliches Angebot für einen Job in der Mannschaft gab zuletzt einer der erfahrensten Spieler im Kader ab.",
-   "clubs": [
-    31,
-    198
    ],
    "transfer": false
   }
