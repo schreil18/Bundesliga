@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:52:00Z",
+ "updated": "2026-12-17T00:52:48Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,18 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/lewandowskis-gedanken-zur-bayern-rueckkehr-ich-wuerde-gerne-helfen-1281787/artikel",
+   "title": "Lewandowskis Gedanken zur Bayern-Rückkehr: \"Ich würde gerne helfen\"",
+   "link": "https://www.kicker.de/lewandowskis-gedanken-zur-bayern-rueckkehr-ich-wuerde-gerne-helfen-1281787/artikel",
+   "source": "kicker",
+   "published": "2026-12-16T19:12:27Z",
+   "teaser": "Im Rahmen der Enthüllung eines Wandgemäldes, das sein Konterfei zeigt, gab sich Robert Lewandowski in Plauderlaune. Er würde dem FC Bayern München in dessen aktueller Situation \"gerne helfen\", hält einen Winterwechsel zum Rekordmeister …",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/gouweleeuw-mit-emotionalen-worten-kreis-schliesst-sich-fuer-mich-1281739/video",
    "title": "Gouweleeuw mit emotionalen Worten: \"Kreis schließt sich für mich\"",
@@ -109,6 +121,18 @@
    "published": "2026-12-16T13:20:28Z",
    "teaser": "Nachdem Said El Mala bereits online deutlich mit Gerüchten aufräumte, es könnte atmosphärische Störungen zwischen ihm und Mikey Moore geben, griff er diese nun scherzhaft nochmals auf.",
    "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/el-mala-und-sein-moment-des-jahres-boah-jetzt-hast-du-mich-erwischt-1281691/video",
+   "title": "El Mala und sein Moment des Jahres: \"Boah, jetzt hast du mich erwischt\"",
+   "link": "https://www.kicker.de/el-mala-und-sein-moment-des-jahres-boah-jetzt-hast-du-mich-erwischt-1281691/video",
+   "source": "kicker",
+   "published": "2026-12-16T13:10:59Z",
+   "teaser": "In der Mixed Zone vor dem letzten Spiel des Jahres in Mainz blickte Said El Mala auf sein Fußballjahr 2026 zurück. Dazu sprach er auch noch über das Thema Neujahrsvorsätze.",
+   "clubs": [
+    81
+   ],
    "transfer": false
   },
   {
@@ -2485,31 +2509,6 @@
     40
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/in-badelatschen-auf-den-grossglockner-wie-huetter-in-frankfurt-grosses-vollbringt-1278337/artikel",
-   "title": "In Badelatschen auf den Großglockner: Wie Hütter in Frankfurt Großes vollbringt",
-   "link": "https://www.kicker.de/in-badelatschen-auf-den-grossglockner-wie-huetter-in-frankfurt-grosses-vollbringt-1278337/artikel",
-   "source": "kicker",
-   "published": "2026-12-07T10:11:30Z",
-   "teaser": "Adi Hütters Rückkehr nach Frankfurt erweist sich für die Eintracht als Glücksfall. Der erfahrene Trainer vollbringt seit dem Sommer Großes, indem er der Mannschaft eine klare Handschrift verpasst, Intensität vermittelt und dafür sorgt …",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-deniz-undav-mit-beichte-es-faellt-mir-sehr-schwer-zu-lachen-100.html",
-   "title": "Stuttgarts Deniz Undav: \"Fällt mir sehr schwer, zu lachen\"",
-   "link": "https://www.sportschau.de/regional/swr/swr-deniz-undav-mit-beichte-es-faellt-mir-sehr-schwer-zu-lachen-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-07T10:09:10Z",
-   "teaser": "Nach der deutlichen Pleite des VfB Stuttgart bei der SV Elversberg zeigt sich Deniz Undav niedergeschlagen und erstaunlich offen.",
-   "clubs": [
-    16,
-    198
-   ],
-   "transfer": false
   }
  ]
 }
