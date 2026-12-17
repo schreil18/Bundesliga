@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:34:53Z",
+ "updated": "2026-12-17T19:17:06Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,92 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/union-unter-thorup-sieglos-und-dennoch-gibt-es-einen-gewinner-1281613/artikel",
+   "title": "Union unter Thorup sieglos - und dennoch gibt es einen Gewinner",
+   "link": "https://www.kicker.de/union-unter-thorup-sieglos-und-dennoch-gibt-es-einen-gewinner-1281613/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T18:52:59Z",
+   "teaser": "Der 22-Jährige war zuletzt außen vor, spielte sich unter Chefcoach Thorup aber zurück in die Startelf. Tüfteln muss Rothe aber weiterhin noch an seinen Defensivqualitäten.",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/huetter-warnt-wenn-es-um-die-statistik-geht-muesste-man-gar-nicht-anreisen-1282065/artikel",
+   "title": "Hütter warnt: \"Wenn es um die Statistik geht, müsste man gar nicht anreisen\"",
+   "link": "https://www.kicker.de/huetter-warnt-wenn-es-um-die-statistik-geht-muesste-man-gar-nicht-anreisen-1282065/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T17:17:06Z",
+   "teaser": "In der jüngeren Vergangenheit weist die Eintracht eine hundsmiserable Bilanz in Leverkusen auf. Trainer Adi Hütter erlebte bei der Werkself 2019 sogar ein historisches Debakel. Chancenlos sieht er sein Team aber nicht.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/maezen-hopp-gibt-seine-anteile-an-der-tsg-hoffenheim-zurueck-1282086/artikel",
+   "title": "Mäzen Hopp gibt seine Anteile an der TSG Hoffenheim zurück",
+   "link": "https://www.kicker.de/maezen-hopp-gibt-seine-anteile-an-der-tsg-hoffenheim-zurueck-1282086/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T17:14:05Z",
+   "teaser": "Bei der TSG Hoffenheim endet eine Ära. Wie der Bundesligist bestätigte, gibt der langjährige Mäzen Dietmar Hopp alle seine verbliebenen Geschäftsanteile an den Stammverein, den TSG 1899 Hoffenheim e.V., zurück.",
+   "clubs": [
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regionalliga-reform-auf-kosten-der-fans,bundesliga-update-ausblick-spieltag-14-106.html",
+   "title": "Sportschau Fußball-Podcast: Bayer Leverkusen mittendrin im Meisterrennen",
+   "link": "https://www.sportschau.de/regionalliga-reform-auf-kosten-der-fans,bundesliga-update-ausblick-spieltag-14-106.html",
+   "source": "Sportschau",
+   "published": "2026-12-17T16:31:34Z",
+   "teaser": "Aktuell ist Bayer Leverkusen das formstärkste Team in der Bundesliga. Die letzten fünf Ligaspiele hat die Werkself alle gewonnen. Das macht sie zu einem heißen Meisterkandidaten - mit einem Manko.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ein-meister-leverkusen-wuerde-nicht-ueberraschen-die-grosse-analyse-zum-titelkampf-1282066/video",
+   "title": "\"Ein Meister Leverkusen würde nicht überraschen\": Die große Analyse zum Titelkampf",
+   "link": "https://www.kicker.de/ein-meister-leverkusen-wuerde-nicht-ueberraschen-die-grosse-analyse-zum-titelkampf-1282066/video",
+   "source": "kicker",
+   "published": "2026-12-17T16:19:34Z",
+   "teaser": "Borussia Dortmund führt die Tabelle an, der FC Bayern ist dagegen nur Vierter und macht aktuell nicht den Eindruck, schnell eine Siegesserie starten zu können. Mit kicker-Reporter Frank Linkesch bespricht Moderator Marc Wiese im Studio …",
+   "clubs": [
+    40,
+    7,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wagner-fuer-mich-hat-sich-das-jahr-etwas-wilder-angefuehlt-1282077/video",
+   "title": "Wagner: \"Für mich hat sich das Jahr etwas wilder angefühlt\"",
+   "link": "https://www.kicker.de/wagner-fuer-mich-hat-sich-das-jahr-etwas-wilder-angefuehlt-1282077/video",
+   "source": "kicker",
+   "published": "2026-12-17T15:53:56Z",
+   "teaser": "Vor dem letzten Spiel des Jahres blickt Köln-Coach René Wagner zurück auf sein erstes Jahr als Cheftrainer. Außerdem beantwortet er eine Kinderfrage, ob er im Training gerne öfter mitspielen möchte.",
+   "clubs": [
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wir-wussten-auch-nicht-dass-er-so-gut-ist-kettemanns-loblied-auf-noll-1282048/artikel",
+   "title": "\"Wir wussten auch nicht, dass er so gut ist\": Kettemanns Loblied auf Noll",
+   "link": "https://www.kicker.de/wir-wussten-auch-nicht-dass-er-so-gut-ist-kettemanns-loblied-auf-noll-1282048/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T15:30:00Z",
+   "teaser": "Nahuel Noll durchlebt seine ersten Bundesliga-Monate - und überzeugt bei Aufsteiger Paderborn auf ganzer Linie. Das findet nicht nur sein Trainer Ralf Kettemann, sondern lässt sich auch mit einer Reihe an Zahlen untermauern.",
+   "clubs": [
+    31
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel",
    "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zurück - Matsima fehlt",
    "link": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel",
@@ -27,6 +113,41 @@
     31
    ],
    "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
+   "title": "Etwas mehr \"Rambo\" täte dem HSV gut",
+   "link": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
+   "source": "Sportschau",
+   "published": "2026-12-17T13:50:25Z",
+   "teaser": "Das Fehlen des verletzten Kapitäns schmerzt die Hamburger sehr. Am Samstag beim Aufsteiger müssen erneut andere Spieler seine Kämpferrolle einnehmen.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/der-bvb-als-vorbild-leipzigs-suche-nach-der-stabilitaet-1282025/artikel",
+   "title": "Der BVB als Vorbild: Leipzigs Suche nach der Stabilität",
+   "link": "https://www.kicker.de/der-bvb-als-vorbild-leipzigs-suche-nach-der-stabilitaet-1282025/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T13:31:45Z",
+   "teaser": "Am Samstag hat RB Leipzig Tabellenführer Borussia Dortmund zu Gast. Trainer Martin Demichelis wünscht sich eine kompaktere Defensive und kann dabei wohl wieder auf einen zuletzt angeschlagenen Leistungsträger setzen.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/von-kryo-kapsel-bis-marvin-ducksch-die-wunschzettel-der-bundesligisten,wunschzettel-bundesliga-100.html",
+   "title": "Von Kryo-Kapsel bis Marvin Ducksch - die Wunschzettel der Bundesligisten",
+   "link": "https://www.sportschau.de/fussball/bundesliga/von-kryo-kapsel-bis-marvin-ducksch-die-wunschzettel-der-bundesligisten,wunschzettel-bundesliga-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-17T13:31:25Z",
+   "teaser": "Was wünschen sich eigentlich die Fußball-Bundesligisten zu Weihnachten?",
+   "clubs": [],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/kompany-es-geht-nicht-um-aenderungen-1281943/artikel",
@@ -51,6 +172,19 @@
     16,
     31,
     198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-fc-bayern-in-der-krise-wo-bleibt-die-reaktion-der-mannschaft-102.html",
+   "title": "Krise beim FCB - Kompany glaubt \"an Wachstum in diesem Moment\"",
+   "link": "https://www.sportschau.de/regional/br/br-fc-bayern-in-der-krise-wo-bleibt-die-reaktion-der-mannschaft-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-17T12:42:57Z",
+   "teaser": "Beim FC Bayern herrscht vor Weihnachten Krisenstimmung. Nach der Pleite gegen Hoffenheim fordert Trainer Vincent Kompany im letzten Spiel des Jahres eine Reaktion seiner Mannschaft.",
+   "clubs": [
+    40,
+    175
    ],
    "transfer": false
   },
@@ -2369,131 +2503,6 @@
    "teaser": "Das dramatische Verletzungspech bleibt eine Konstante in dieser Hinserie beim Hamburger SV. Nun hat es Warmed Omari erwischt. Der Innenverteidiger hat sich am Dienstag im Training verletzt, Mittwoch verkündeten die Hanseaten die bittere …",
    "clubs": [
     100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-dem-debakel-gegen-slavia-verspielt-bayern-nun-auch-die-playoffs-1279405/artikel",
-   "title": "Nach dem Debakel gegen Slavia: Verspielt Bayern nun auch die Playoffs?",
-   "link": "https://www.kicker.de/nach-dem-debakel-gegen-slavia-verspielt-bayern-nun-auch-die-playoffs-1279405/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T07:40:48Z",
-   "teaser": "Der FC Bayern hat seine Ausgangslage in der Champions League durch das Heim-Debakel gegen Slavia drastisch verschlechtert. Wie stehen die Aussichten der Kompany-Elf nun, was den weiteren Verlauf der Turnierphase betrifft? Hier geht es zu …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nur-noch-zwei-vor-grifo-die-10-meistausgewechselten-spieler-der-bl-geschichte-1278706/slideshow",
-   "title": "Nur noch zwei vor Grifo: Die 10 meistausgewechselten Spieler der BL-Geschichte",
-   "link": "https://www.kicker.de/nur-noch-zwei-vor-grifo-die-10-meistausgewechselten-spieler-der-bl-geschichte-1278706/slideshow",
-   "source": "kicker",
-   "published": "2026-12-09T06:01:02Z",
-   "teaser": "Oft ist die Rede von goldenen Jokern. Diejenigen, die ein Spiel nach ihrer Einwechslung verändern. Ebenso gibt's Startelfkandidaten, die für genau diese Ersatzmänner oftmals Platz gemacht haben. Vincenzo Grifo etwa hat sich mit seiner 158. …",
-   "clubs": [],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/top-8-fuer-bayern-in-weiter-ferne-simuliere-hier-den-rest-der-cl-ligaphase-1279392/artikel",
-   "title": "Top 8 für Bayern in weiter Ferne: Simuliere hier den Rest der CL-Ligaphase",
-   "link": "https://www.kicker.de/top-8-fuer-bayern-in-weiter-ferne-simuliere-hier-den-rest-der-cl-ligaphase-1279392/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T05:49:56Z",
-   "teaser": "Der FC Bayern hat in der Champions League den nächsten herben Dämpfer kassiert, die Top 8 ist dadurch in noch weitere Ferne gerückt. Wo landet der FC Bayern am Ende? Im kicker-Tabellenrechner kannst du die restliche Ligaphase in der …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-legendaersten-neun-minuten-der-bundesliga-geschichte-1278695/video",
-   "title": "Die legendärsten neun Minuten der Bundesliga-Geschichte",
-   "link": "https://www.kicker.de/die-legendaersten-neun-minuten-der-bundesliga-geschichte-1278695/video",
-   "source": "kicker",
-   "published": "2026-12-08T23:01:00Z",
-   "teaser": "In neun Minuten kann einiges passieren. Zum Beispiel kann in neun Minuten ein Spieler gleich fünfmal treffen. Im neunten Türchen unseres Video-Adventskalenders zeigen wir euch genau das.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kimmich-nicht-der-moment-sich-selbst-anzuluegen-1279369/video",
-   "title": "Kimmich: \"Nicht der Moment, sich selbst anzulügen\"",
-   "link": "https://www.kicker.de/kimmich-nicht-der-moment-sich-selbst-anzuluegen-1279369/video",
-   "source": "kicker",
-   "published": "2026-12-08T22:52:13Z",
-   "teaser": "Joshua Kimmich fand nach der 3:5-Niederlage gegen Slavia Prag klare Worte in der Mixed Zone.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-wir-haben-etwas-zu-loesen-sonst-passiert-das-nicht-1279350/artikel",
-   "title": "Kompany: \"Wir haben etwas zu lösen, sonst passiert das nicht\"",
-   "link": "https://www.kicker.de/kompany-wir-haben-etwas-zu-loesen-sonst-passiert-das-nicht-1279350/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T22:50:01Z",
-   "teaser": "Die Bayern mussten am Dienstag eine herbe 3:5-Schlappe in der Champions League gegen den krassen Außenseiter Slavia Prag hinnehmen. Vincent Kompany analysierte die Partie in aller Ruhe und will die große Aufarbeitung hinter verschlossenen …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rb/rb-werder-bremen-muss-erneut-auf-mitchell-weiser-verzichten-102.html",
-   "title": "Verletzungspech: Mitchell Weiser fehlt Werder erneut wochenlang",
-   "link": "https://www.sportschau.de/regional/rb/rb-werder-bremen-muss-erneut-auf-mitchell-weiser-verzichten-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-08T17:15:10Z",
-   "teaser": "Für den Rest des Jahres fällt der Mittelfeldmann aufgrund von einer muskulären Verletzung aus. Nach einer langen Verletzung hatte er erst im September sein Comeback gefeiert.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/linksruck-in-koeln-die-zwickmuehle-mit-der-schokoladenseite-1279062/artikel",
-   "title": "Linksruck in Köln: Die Zwickmühle mit der Schokoladenseite",
-   "link": "https://www.kicker.de/linksruck-in-koeln-die-zwickmuehle-mit-der-schokoladenseite-1279062/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T15:35:15Z",
-   "teaser": "Wenn der 1. FC Köln angreift, dann ist der Überraschungseffekt oft gering. Während die linke Seite glänzt und prominent bestückt ist, fällt die rechte Seite ab. Das hat gute Gründe.",
-   "clubs": [
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ex-profi-kraaz-rueckt-in-engsten-beraterkreis-um-eintracht-sportvorstand-chatzialexiou-1279195/artikel",
-   "title": "Ex-Profi Kraaz rückt in engsten Beraterkreis um Eintracht-Sportvorstand Chatzialexiou",
-   "link": "https://www.kicker.de/ex-profi-kraaz-rueckt-in-engsten-beraterkreis-um-eintracht-sportvorstand-chatzialexiou-1279195/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T14:48:29Z",
-   "teaser": "Der frühere Bundesligaprofi Armin Kraaz, ein Eintracht-Urgestein, nimmt ab sofort eine noch wichtigere Rolle ein als bislang bekannt: als Teil des Hauptausschusses im Aufsichtsrat. Eine nur auf den ersten Blick überraschende Entscheidung.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/leszczynski-und-hack-zurueck-in-gladbachs-training-honorat-fehlt-1279185/artikel",
-   "title": "Leszczynski und Hack zurück in Gladbachs Training - Honorat fehlt",
-   "link": "https://www.kicker.de/leszczynski-und-hack-zurueck-in-gladbachs-training-honorat-fehlt-1279185/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T14:15:08Z",
-   "teaser": "Alexander Blessin durfte sich zum Auftakt in die vorletzte Trainingswoche des Jahres über drei neue Teilnehmer im Mannschaftstraining freuen. Neben Jan Leszczynski und Robin Hack wirkte auch Fritz Fleck wieder mit. Ganz ohne neue Ausfälle …",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wolf-ich-bin-mit-meiner-saison-sehr-zufrieden-1279111/artikel",
-   "title": "Wolf: \"Ich bin mit meiner Saison sehr zufrieden\"",
-   "link": "https://www.kicker.de/wolf-ich-bin-mit-meiner-saison-sehr-zufrieden-1279111/artikel",
-   "source": "kicker",
-   "published": "2026-12-08T13:29:58Z",
-   "teaser": "Er spielte Champions League mit dem BVB, bestritt fünf Länderspiele und gehört beim FC Augsburg zu den Routiniers. Wie es für Marius Wolf nach dieser Saison weitergeht, ist allerdings offen.",
-   "clubs": [
-    7,
-    95
    ],
    "transfer": false
   }
