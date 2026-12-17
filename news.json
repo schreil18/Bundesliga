@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:17:06Z",
+ "updated": "2026-12-17T23:01:19Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,31 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/ein-flexgeraet-und-keine-angst-gladbach-schoepft-hoffnung-vor-schalke-1281503/artikel",
+   "title": "Ein \"Flexgerät\" und \"keine Angst\": Gladbach schöpft Hoffnung vor Schalke",
+   "link": "https://www.kicker.de/ein-flexgeraet-und-keine-angst-gladbach-schoepft-hoffnung-vor-schalke-1281503/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T22:41:38Z",
+   "teaser": "Tiefe Krise oder große Zuversicht? Am Sonntag entscheidet sich auf Schalke, ob Borussia Mönchengladbach abgeschlagen in die Winterpause geht, oder den Anschluss herstellt. Spieler und Verantwortliche vermitteln Optimismus, der Kapitän …",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf-1282128/artikel",
+   "title": "OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
+   "link": "https://www.kicker.de/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf-1282128/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T21:40:08Z",
+   "teaser": "Das Oberlandesgericht München hat im Rechtsstreit zwischen dem FC Bayern München und dem Ticketzweithändler Viagogo ein Urteil des Landgerichts gegen die Plattform aufgehoben.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/union-unter-thorup-sieglos-und-dennoch-gibt-es-einen-gewinner-1281613/artikel",
    "title": "Union unter Thorup sieglos - und dennoch gibt es einen Gewinner",
@@ -265,6 +290,19 @@
    "id": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
    "title": "Umfrage: Gewinnt Bayern den Jahresabschluss gegen Bremen?",
    "link": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T09:02:11Z",
+   "teaser": "Im letzten Heimspiel des Jahres trifft der FC Bayern am Freitagabend auf Werder Bremen. Gelingt den Münchnern dabei ein Sieg?",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
+   "title": "Gewinnt Bayern den Jahresabschluss gegen Bremen?",
+   "link": "https://www.kicker.de/gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
    "source": "kicker",
    "published": "2026-12-17T09:02:11Z",
    "teaser": "Im letzten Heimspiel des Jahres trifft der FC Bayern am Freitagabend auf Werder Bremen. Gelingt den Münchnern dabei ein Sieg?",
@@ -2468,43 +2506,6 @@
     87
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/medina-entschuldigung-bei-fans-und-team-aber-nicht-bei-gruda-1279481/artikel",
-   "title": "Medina: Entschuldigung bei Fans und Team, aber nicht bei Gruda",
-   "link": "https://www.kicker.de/medina-entschuldigung-bei-fans-und-team-aber-nicht-bei-gruda-1279481/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T12:05:40Z",
-   "teaser": "Nach seinem Ausraster inklusive Roter Karte gegen Leipzigs Brajan Gruda darf Leverkusens Facundo Medina in der Europa League gegen Besiktas spielen. Zuvor äußerte sich der argentinische Nationalspieler erstmals über seine Attacke, ohne …",
-   "clubs": [
-    1635,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/geduldsprobe-und-gelassenheit-so-laeuft-das-stage-comeback-1279473/artikel",
-   "title": "Geduldsprobe und Gelassenheit: So läuft das Stage-Comeback",
-   "link": "https://www.kicker.de/geduldsprobe-und-gelassenheit-so-laeuft-das-stage-comeback-1279473/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T11:12:03Z",
-   "teaser": "Sechs Monate waren als Ausfallzeit veranschlagt, doch Jens Stage könnte schon früher zurückkehren. Das ist der Plan mit dem Werder-Leader.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/omari-ausfall-trifft-den-hsv-hart-1279476/artikel",
-   "title": "Omari-Ausfall trifft den HSV hart",
-   "link": "https://www.kicker.de/omari-ausfall-trifft-den-hsv-hart-1279476/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T11:05:21Z",
-   "teaser": "Das dramatische Verletzungspech bleibt eine Konstante in dieser Hinserie beim Hamburger SV. Nun hat es Warmed Omari erwischt. Der Innenverteidiger hat sich am Dienstag im Training verletzt, Mittwoch verkündeten die Hanseaten die bittere …",
-   "clubs": [
-    100
-   ],
-   "transfer": false
   }
  ]
 }
