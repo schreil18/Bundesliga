@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:52:48Z",
+ "updated": "2026-12-17T07:08:21Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,28 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/ein-kapitaen-ohne-binde-el-khannouss-zahlt-das-neue-vertrauen-zurueck-1281662/artikel",
+   "title": "Ein Kapitän ohne Binde: El Khannouss zahlt das neue Vertrauen zurück",
+   "link": "https://www.kicker.de/ein-kapitaen-ohne-binde-el-khannouss-zahlt-das-neue-vertrauen-zurueck-1281662/artikel",
+   "source": "kicker",
+   "published": "2026-12-17T05:17:26Z",
+   "teaser": "Während in Stuttgart fast alle um ihn herum kriseln, zeigt Bilal El Khannouss (22) auf einmal Führungsqualitäten. Der Marokkaner blüht in neuer Rolle und mit neuem Vertrauen ausgestattet auf.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/17-gelbe-karten-zum-unruehmlichen-bundesliga-rekord-1281046/video",
+   "title": "17 Gelbe Karten zum unrühmlichen Bundesliga-Rekord",
+   "link": "https://www.kicker.de/17-gelbe-karten-zum-unruehmlichen-bundesliga-rekord-1281046/video",
+   "source": "kicker",
+   "published": "2026-12-17T05:09:04Z",
+   "teaser": "Mit 17 Gelben Karten stellte Klaus Gjasula einen Bundesliga-Rekord auf. Im 17. Türchen unseres Video-Adventskalenders zeigen wir den historischen Moment.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/lewandowskis-gedanken-zur-bayern-rueckkehr-ich-wuerde-gerne-helfen-1281787/artikel",
    "title": "Lewandowskis Gedanken zur Bayern-Rückkehr: \"Ich würde gerne helfen\"",
@@ -2485,30 +2507,6 @@
     198
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-rettig-kritisiert-hoeness-im-umgang-mit-musiala-empathielos-102.html",
-   "title": "DFB-Boss kritisiert Hoeneß im Umgang mit Musiala",
-   "link": "https://www.sportschau.de/regional/br/br-rettig-kritisiert-hoeness-im-umgang-mit-musiala-empathielos-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-07T13:13:57Z",
-   "teaser": "Der Umgang des FC Bayern mit Jamal Musiala sorgt für Kritik. Der scheidende DFB-Boss Andreas Rettig nimmt besonders Uli Hoeneß in die Pflicht. Zudem berichtet er von einem \"Zwischenfall\" bei Musiala während der WM.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video",
-   "title": "Kurt über Eberls harte Kritik, Guardiola und einen Helikopterflug",
-   "link": "https://www.kicker.de/kurt-ueber-eberls-harte-kritik-guardiola-und-einen-helikopterflug-1277809/video",
-   "source": "kicker",
-   "published": "2026-12-07T11:23:00Z",
-   "teaser": "Sinan Kurt galt einst als eines der größten Talente Deutschlands, doch nach seinem frühen Wechsel zum FC Bayern ging es für den heute 30-Jährigen schnell wieder bergab. Heute leitet er eine Fußball-Schule, wo ihn der kicker zum Interview …",
-   "clubs": [
-    40
-   ],
-   "transfer": true
   }
  ]
 }
