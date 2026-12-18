@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:42:23Z",
+ "updated": "2026-12-18T15:42:15Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,197 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/stuttgart-sieg-als-blaupause-gladbach-will-die-schalke-fans-zum-granteln-bringen-1282306/artikel",
+   "title": "Stuttgart-Sieg als Blaupause: Gladbach will die Schalke-Fans zum \"Granteln\" bringen",
+   "link": "https://www.kicker.de/stuttgart-sieg-als-blaupause-gladbach-will-die-schalke-fans-zum-granteln-bringen-1282306/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T15:25:20Z",
+   "teaser": "Auf Schalke geht es für Borussia Mönchengladbach um ein versöhnliches Ende eines schwachen Halbjahrs, ein gutes Gefühl für 2027 und den Anschluss ans untere Mittelfeld. Alexander Blessin sieht in der Atmosphäre nicht nur Nachteile, der …",
+   "clubs": [
+    16,
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/muslic-sorgt-gegen-gladbach-fuer-schalker-premiere-1282329/artikel",
+   "title": "Muslic sorgt gegen Gladbach für Schalker Premiere",
+   "link": "https://www.kicker.de/muslic-sorgt-gegen-gladbach-fuer-schalker-premiere-1282329/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T15:23:11Z",
+   "teaser": "13 Bundesligaspiele, noch kein einziges Mal dieselbe Startelf in Folge - gegen Gladbach wird Schalkes Trainer Miron Muslic nun zum ersten Mal ohne personelle Veränderung in die Partie starten. Für wen das eine gute Nachricht ist und für …",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fischer-ueber-amiris-kritik-er-hat-den-nagel-auf-den-kopf-getroffen-1282330/artikel",
+   "title": "Fischer über Amiris Kritik: \"Er hat den Nagel auf den Kopf getroffen\"",
+   "link": "https://www.kicker.de/fischer-ueber-amiris-kritik-er-hat-den-nagel-auf-den-kopf-getroffen-1282330/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T15:07:30Z",
+   "teaser": "Nach zwei Siegen in Serie musste Mainz einen Rückschlag verkraften, worauf Nadiem Amiri zur Generalkritik ausholte. Trainer Urs Fischer kam am Freitag unaufgefordert auf das Thema zu sprechen.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
+   "title": "Nächster Bayern-Ausfall: Pavlovic fehlt gegen Bremen",
+   "link": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T14:28:06Z",
+   "teaser": "Das Lazarett beim FC Bayern enthält einen neuen Namen. Beim letzten Spiel des Kalenderjahres kommt ein weiterer Ausfall hinzu.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/augenprellung-mainz-muss-auf-sano-verzichten-1282269/artikel",
+   "title": "Augenprellung: Mainz muss auf Sano verzichten",
+   "link": "https://www.kicker.de/augenprellung-mainz-muss-auf-sano-verzichten-1282269/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T12:18:42Z",
+   "teaser": "Kaishu Sano wird Mainz 05 im Heimspiel gegen Köln am Samstag nicht zur Verfügung stehen. Der Japaner leidet nach wie vor an den Folgen einer Augenprellung.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-kann-weiter-auf-waldemar-anton-bauen-100.html",
+   "title": "Bis 2030 - BVB verlängert mit Waldemar Anton",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-kann-weiter-auf-waldemar-anton-bauen-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T11:34:41Z",
+   "teaser": "Starke Meldung von Borussia Dortmund: Abwehrspieler Waldemar Anton hat seinen Vertrag verlängert.",
+   "clubs": [
+    7
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/ricken-eine-abwehrkette-um-die-wir-in-europa-beneidet-werden-1282270/video",
+   "title": "Ricken: \"Eine Abwehrkette, um die wir in Europa beneidet werden\"",
+   "link": "https://www.kicker.de/ricken-eine-abwehrkette-um-die-wir-in-europa-beneidet-werden-1282270/video",
+   "source": "kicker",
+   "published": "2026-12-18T11:33:52Z",
+   "teaser": "Borussia Dortmund bindet Waldemar Anton vorzeitig bis 2030. Lars Ricken feiert die Identifikation des Nationalspielers und lobt vor dem Topspiel in Leipzig die stabilste Defensive der Bundesliga.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/leipzig-weist-arsenal-und-psg-bei-nusa-zurueck-und-hofft-auf-100-millionen-euro-1282245/artikel",
+   "title": "Leipzig weist Arsenal und PSG bei Nusa zurück - und hofft auf 100 Millionen Euro",
+   "link": "https://www.kicker.de/leipzig-weist-arsenal-und-psg-bei-nusa-zurueck-und-hofft-auf-100-millionen-euro-1282245/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T11:11:15Z",
+   "teaser": "Antonio Nusa wird von mehreren europäischen Topklubs umworben. Im Winter wird RB Leipzig den Norweger aber nicht verkaufen. Für den Sommer hofft der Verein auf eine dreistellige Millionensumme.",
+   "clubs": [
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/ro320912/spieltag/md19/spiele-und-ergebnisse",
+   "title": "Spieltage 19 bis 22 terminiert - Bayern gegen Schalke, Gladbach empfängt Köln",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/ro320912/spieltag/md19/spiele-und-ergebnisse",
+   "source": "Sportschau",
+   "published": "2026-12-18T10:53:55Z",
+   "teaser": "Spieltage 19 bis 22 terminiert - Bayern gegen Schalke, Gladbach empfängt Köln",
+   "clubs": [
+    40,
+    87,
+    65,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-vertragslaufzeiten-der-bvb-profis-769104/slideshow",
+   "title": "Die Vertragslaufzeiten der BVB-Profis",
+   "link": "https://www.kicker.de/die-vertragslaufzeiten-der-bvb-profis-769104/slideshow",
+   "source": "kicker",
+   "published": "2026-12-18T10:21:01Z",
+   "teaser": "Wie lange laufen die Verträge der BVB-Profis? Wer langfristig gebunden ist, wer nicht - die Übersicht.",
+   "clubs": [
+    7
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/anton-verlaengert-vorzeitig-beim-bvb-absolute-saeule-1281252/artikel",
+   "title": "Anton verlängert vorzeitig beim BVB: \"Absolute Säule\"",
+   "link": "https://www.kicker.de/anton-verlaengert-vorzeitig-beim-bvb-absolute-saeule-1281252/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T10:09:41Z",
+   "teaser": "Es hatte sich bereits seit längerer Zeit angebahnt, nun ist die Tinte trocken: Waldemar Anton hat seinen Vertrag bei Borussia Dortmund über den Sommer 2028 hinaus verlängert.",
+   "clubs": [
+    7
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/tah-ueber-musiala-wuensche-mir-dass-er-die-hoffnung-nicht-verliert-1282207/artikel",
+   "title": "Tah über Musiala: \"Wünsche mir, dass er die Hoffnung nicht verliert\"",
+   "link": "https://www.kicker.de/tah-ueber-musiala-wuensche-mir-dass-er-die-hoffnung-nicht-verliert-1282207/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T09:44:32Z",
+   "teaser": "Jonathan Tah hat sich in einem Interview hinter Jamal Musiala gestellt und dem erneut verletzt fehlenden Offensivkünstler Hoffnung gemacht. Auch über den Zusammenbruch von Bayern-Trainer Vincent Kompany sprach der Innenverteidiger.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-ende-einer-umstrittenen-aera-hat-hoffenheim-ohne-hopp-noch-zukunft-100.html",
+   "title": "Ende einer umstrittenen Ära - ist Hoffenheim ohne Hopp zukunftsfähig?",
+   "link": "https://www.sportschau.de/regional/swr/swr-ende-einer-umstrittenen-aera-hat-hoffenheim-ohne-hopp-noch-zukunft-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T09:32:24Z",
+   "teaser": "Dietmar Hopp beendet sein Engagement als Hauptgesellschafter bei der TSG Hoffenheim zum Ende der Saison. Ohne den als Fußballförderer umstrittenen SAP-Mitbegründer könnte der Bundesligist ins Wanken geraten, meint SWR-Sportredakteur …",
+   "clubs": [
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schalke-dreimal-abends-bundesliga-setzt-spieltage-19-bis-22-an-1280388/artikel",
+   "title": "Schalke dreimal abends: Bundesliga setzt Spieltage 19 bis 22 an",
+   "link": "https://www.kicker.de/schalke-dreimal-abends-bundesliga-setzt-spieltage-19-bis-22-an-1280388/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T09:27:15Z",
+   "teaser": "Einen Tag nach dem Weiterkommen des SC Freiburg als Zweiter der Conference League hat die Bundesliga die Planungssicherheit genutzt und vier weitere Spieltage angesetzt. Schalke und der HSV erhielten Schwerpunkte am Abend.",
+   "clubs": [
+    112,
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
+   "title": "Mit Kahns Patzer fängt alles an: Bremens Meisterstück in München",
+   "link": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
+   "source": "kicker",
+   "published": "2026-12-18T08:52:55Z",
+   "teaser": "Ausgerechnet in München zurrte Werder Bremen am 8. Mai 2004 vorzeitig die Meisterschaft fest. Wir blicken zurück auf den legendäre 3:1-Sieg der Werderaner.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/wer-uebertraegt-bayern-muenchen-gegen-werder-bremen-live-im-free-tv-stream-1281298/artikel",
    "title": "Wer überträgt Bayern München gegen Werder Bremen live im Free-TV & Stream?",
@@ -140,6 +331,19 @@
    "transfer": false
   },
   {
+   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-in-leverkusen-diese-statistiken-sprechen-fuer-die-sge-100.html",
+   "title": "Frankfurt in Leverkusen: Diese Statistiken sprechen für die SGE",
+   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-in-leverkusen-diese-statistiken-sprechen-fuer-die-sge-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-17T15:44:25Z",
+   "teaser": "Eintracht Frankfurt reist als Außenseiter zum Zweiten nach Leverkusen, noch dazu mit einer üblen Niederlagen-Statistik unterm Bayer-Kreuz. SGE-Trainer Adi Hütter aber findet reichlich Argumente, warum das egal ist.",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/wir-wussten-auch-nicht-dass-er-so-gut-ist-kettemanns-loblied-auf-noll-1282048/artikel",
    "title": "\"Wir wussten auch nicht, dass er so gut ist\": Kettemanns Loblied auf Noll",
    "link": "https://www.kicker.de/wir-wussten-auch-nicht-dass-er-so-gut-ist-kettemanns-loblied-auf-noll-1282048/artikel",
@@ -231,10 +435,11 @@
    "link": "https://www.sportschau.de/regional/br/br-fc-bayern-in-der-krise-wo-bleibt-die-reaktion-der-mannschaft-102.html",
    "source": "Sportschau",
    "published": "2026-12-17T12:42:57Z",
-   "teaser": "Beim FC Bayern herrscht vor Weihnachten Krisenstimmung. Nach der Pleite gegen Hoffenheim fordert Trainer Vincent Kompany im letzten Spiel des Jahres eine Reaktion seiner Mannschaft.",
+   "teaser": "Beim FC Bayern herrscht vor Weihnachten Krisenstimmung. Nach der Pleite in Hoffenheim fordert Trainer Vincent Kompany gegen Werder Bremen im letzten Spiel des Jahres eine Reaktion seiner Mannschaft.",
    "clubs": [
     40,
-    175
+    175,
+    134
    ],
    "transfer": false
   },
@@ -2310,200 +2515,6 @@
    "teaser": "Borussia Dortmund muss in den letzten beiden Bundesligaspielen vor Weihnachten auf Gregor Kobel verzichten.",
    "clubs": [
     7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kovac-die-jungs-betreiben-raubbau-an-ihrem-koerper-1279844/video",
-   "title": "Kovac: \"Die Jungs betreiben Raubbau an ihrem Körper\"",
-   "link": "https://www.kicker.de/kovac-die-jungs-betreiben-raubbau-an-ihrem-koerper-1279844/video",
-   "source": "kicker",
-   "published": "2026-12-10T12:39:21Z",
-   "teaser": "Nach dem Sieg gegen Inter Mailand und vor dem Spiel gegen Augsburg spricht BVB-Coach Niko Kovac über die körperliche Belastung, der Mannschaften ausgesetzt sind und die Wichtigkeit der Herbstmeisterschaft.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-generalversagen-matthaeus-zaehlt-bayern-an-1279829/artikel",
-   "title": "\"Ein Generalversagen\": Matthäus zählt Bayern an",
-   "link": "https://www.kicker.de/ein-generalversagen-matthaeus-zaehlt-bayern-an-1279829/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T12:35:03Z",
-   "teaser": "Er ist Rekordnationalspieler, Weltmeister und Deutschlands Fußball-Experte Nummer 1. Lothar Matthäus hat sich nach dem 3:5 gegen Slavia Prag zur aktuellen Lage beim FC Bayern geäußert.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kobel-fehlt-dem-bvb-bis-jahresende-1279831/artikel",
-   "title": "Kobel fehlt dem BVB bis Jahresende",
-   "link": "https://www.kicker.de/kobel-fehlt-dem-bvb-bis-jahresende-1279831/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T11:38:31Z",
-   "teaser": "Borussia Dortmund muss in den letzten beiden Spielen des Kalenderjahres auf Torhüter Gregor Kobel verzichten. Der Schweizer hat sich einem Eingriff am Knie unterzogen.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/heimstaerke-als-vorbild-fuehlt-sich-elversberg-bald-auch-in-der-fremde-heimisch-1279469/artikel",
-   "title": "Heimstärke als Vorbild: Fühlt sich Elversberg bald auch in der Fremde heimisch?",
-   "link": "https://www.kicker.de/heimstaerke-als-vorbild-fuehlt-sich-elversberg-bald-auch-in-der-fremde-heimisch-1279469/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T07:53:41Z",
-   "teaser": "Zu Hause ist Aufsteiger Elversberg eine kleine Macht, auswärts meist nur ein Punktelieferant. Das soll sich in Paderborn ändern - auch dank Torjäger Noel Futkeu, der immer besser in Schwung kommt.",
-   "clubs": [
-    31,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/aus-der-eigenen-haelfte-bremens-magische-nummer-10-1279261/video",
-   "title": "Aus der eigenen Hälfte: Bremens magische Nummer 10",
-   "link": "https://www.kicker.de/aus-der-eigenen-haelfte-bremens-magische-nummer-10-1279261/video",
-   "source": "kicker",
-   "published": "2026-12-09T23:01:00Z",
-   "teaser": "Ein Zauberfuß aus Brasilien begeisterte die Bremer-Fans über mehrere Jahre - und ein Geniestreich bleibt bis heute unvergessen. Diesen zeigen wir euch heute im zehnten Türchen unseres Video-Adventskalenders.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-dem-curda-schock-reagieren-ist-moeglich-auch-kompensieren-1279450/artikel",
-   "title": "Nach dem Curda-Schock: Reagieren ist möglich - auch kompensieren?",
-   "link": "https://www.kicker.de/nach-dem-curda-schock-reagieren-ist-moeglich-auch-kompensieren-1279450/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T21:48:01Z",
-   "teaser": "Mit dem 25-jährigen Außenbahnspieler fehlt dem Aufsteiger ein echter Leistungsträger. Wie gehen die Ostwestfalen auf und neben dem Platz mit dem Verletzten um?",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/vorwuerfe-und-ein-juristisch-kniffliger-teil-ruecktritt-neue-unruhe-in-gladbach-1279647/artikel",
-   "title": "Vorwürfe und ein juristisch kniffliger Teil-Rücktritt: Neue Unruhe in Gladbach",
-   "link": "https://www.kicker.de/vorwuerfe-und-ein-juristisch-kniffliger-teil-ruecktritt-neue-unruhe-in-gladbach-1279647/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T20:54:01Z",
-   "teaser": "Bei Borussia Mönchengladbach geht es drunter und drüber - neben der sportlichen Misere rumort es auch in der Führungsebene. Jetzt sorgt ein Teil-Rücktritt im Aufsichtsrat für Unruhe.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/warum-schick-nach-bayerns-slavia-pleite-warnt-1279550/artikel",
-   "title": "Warum Schick nach Bayerns Slavia-Pleite warnt",
-   "link": "https://www.kicker.de/warum-schick-nach-bayerns-slavia-pleite-warnt-1279550/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T16:52:46Z",
-   "teaser": "Er führt die Torschützenliste der Bundesliga an, in der Bayer 04 nur einen Punkt hinter dem FC Bayern rangiert. Dennoch nutzte Patrik Schick die Pleite der Münchner gegen Slavia Prag nicht zum Angriff auf den Rekordmeister, sondern als …",
-   "clubs": [
-    40,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel",
-   "title": "\"Noch viel Potenzial\": VfB verlängert langfristig mit Spalt",
-   "link": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T16:43:38Z",
-   "teaser": "Der VfB Stuttgart hat den Vertrag mit Yanik Spalt vorzeitig bis 2031 verlängert. Für den 19-Jährigen ist es der krönende Abschluss eines besonderen Jahres.",
-   "clubs": [
-    16
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/an-diesen-neuen-strohhalm-klammern-sich-die-schalker-im-jahresendspurt-1279587/artikel",
-   "title": "An diesen neuen Strohhalm klammern sich die Schalker im Jahresendspurt",
-   "link": "https://www.kicker.de/an-diesen-neuen-strohhalm-klammern-sich-die-schalker-im-jahresendspurt-1279587/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T16:36:32Z",
-   "teaser": "Um den eigenen Ansprüchen und vor allem den Erwartungen der Vereinsbosse nun endlich gerecht zu werden, muss Schalke 04 das Kalenderjahr ohne weitere Niederlage abschließen. Vor dem Spiel in Hamburg hat Trainer Miron Muslic erklärt, an …",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ribery-anekdote-von-rummenigge-waere-ein-neuer-transfer-weltrekord-gewesen-1279591/video",
-   "title": "Ribery-Anekdote von Rummenigge: \"Wäre ein neuer Transfer-Weltrekord gewesen\"",
-   "link": "https://www.kicker.de/ribery-anekdote-von-rummenigge-waere-ein-neuer-transfer-weltrekord-gewesen-1279591/video",
-   "source": "kicker",
-   "published": "2026-12-09T16:30:58Z",
-   "teaser": "Im Rahmen der Wiedereröffnung des Bayern-Museums wurden Franck Ribery und Arjen Robben in die Hall of Fame des Vereins aufgenommen. Während der Laudatio plauderte Karl-Heinz Rummenigge eine spannende Anekdote von damals aus.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/legt-bayern-nach-hainer-waren-noch-nie-gluecklich-mit-wintertransfers-1279581/video",
-   "title": "Legt Bayern nach? Hainer:\"Waren noch nie glücklich mit Wintertransfers\"",
-   "link": "https://www.kicker.de/legt-bayern-nach-hainer-waren-noch-nie-gluecklich-mit-wintertransfers-1279581/video",
-   "source": "kicker",
-   "published": "2026-12-09T15:57:43Z",
-   "teaser": "Der FC Bayern schleppt sich verletzungsgebeutelt in Richtung Jahresende. Die Rufe nach Wintertransfers werden immer lauter. Münchens Präsident Herber Hainer reagiert defensiv.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/aus-der-hessenliga-in-die-bundesliga-jetzt-ruhen-die-hoffnungen-auf-tuersteher-maluze-1279419/artikel",
-   "title": "Aus der Hessenliga in die Bundesliga: Jetzt ruhen die Hoffnungen auf \"Türsteher\" Maluze",
-   "link": "https://www.kicker.de/aus-der-hessenliga-in-die-bundesliga-jetzt-ruhen-die-hoffnungen-auf-tuersteher-maluze-1279419/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T15:44:02Z",
-   "teaser": "Mit drei Bundesligaeinsätzen ist Jeremiaha Maluze in der Beletage noch ein weitgehend unbeschriebenes Blatt. Das könnte sich nun ändern. Viel spricht dafür, dass der Verteidiger im Jahresendspurt den verletzten Robin Koch vertritt.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/capaldo-nothelfer-statt-luxus-1279566/artikel",
-   "title": "Capaldo: Nothelfer statt Luxus",
-   "link": "https://www.kicker.de/capaldo-nothelfer-statt-luxus-1279566/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T15:32:44Z",
-   "teaser": "Warmed Omari wird nach seinem Syndesmoseriss am Freitag operiert, der HSV muss im letzten Heimspiel dieses Kalenderjahres am Freitag gegen Schalke wieder improvisieren - und Nicolas Capaldo, der Matchwinner vom 2:1-Sieg in Berlin, kommt …",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/neuer-trainer-neue-hoffnung-die-dreierkette-koennte-querfelds-rettungsanker-sein-1279490/artikel",
-   "title": "Neuer Trainer, neue Hoffnung: Die Dreierkette könnte Querfelds Rettungsanker sein",
-   "link": "https://www.kicker.de/neuer-trainer-neue-hoffnung-die-dreierkette-koennte-querfelds-rettungsanker-sein-1279490/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T14:26:09Z",
-   "teaser": "Leopold Querfeld hat seinen Stammplatz bei Union Berlin verloren. Doch nun könnte der Österreicher unter Jess Thorup wieder zu mehr Spielminuten gelangen.",
-   "clubs": [
-    80
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/ndr/omari-schock-beim-hsv-vor-schalke-spiel-verteidiger-fehlt-monatelang,hsv-2522.html",
-   "title": "Fußball-Bundesliga: HSV monatelang ohne Verteidiger Warmed Omari",
-   "link": "https://www.sportschau.de/regional/ndr/omari-schock-beim-hsv-vor-schalke-spiel-verteidiger-fehlt-monatelang,hsv-2522.html",
-   "source": "Sportschau",
-   "published": "2026-12-09T13:53:50Z",
-   "teaser": "Der 26-Jährige zog sich eine Sprunggelenksverletzung zu und vergrößert die Sorgen von Trainer Merlin Polzin vor der Partie am Freitag gegen Schalke.",
-   "clubs": [
-    100,
-    9
    ],
    "transfer": false
   }
