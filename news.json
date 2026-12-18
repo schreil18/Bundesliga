@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:08:02Z",
+ "updated": "2026-12-18T08:42:23Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,31 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-bayern-muenchen-gegen-werder-bremen-live-im-free-tv-stream-1281298/artikel",
+   "title": "Wer überträgt Bayern München gegen Werder Bremen live im Free-TV & Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-bayern-muenchen-gegen-werder-bremen-live-im-free-tv-stream-1281298/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T06:00:00Z",
+   "teaser": "Der FC Bayern braucht dringend Punkte im Meisterschaftsrennen, befindet sich aber mitten in einer handfesten Krise - und trifft am Freitagabend auf Werder Bremen. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr …",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-eskalation-der-bayerischen-nummer-18-1281276/video",
+   "title": "Die Eskalation der bayerischen Nummer 18",
+   "link": "https://www.kicker.de/die-eskalation-der-bayerischen-nummer-18-1281276/video",
+   "source": "kicker",
+   "published": "2026-12-17T23:01:00Z",
+   "teaser": "Als Jürgen Klinsmann 1997 gegen den Tabellen-18. aus Freiburg ausgewechselt wird, kommt es zur Eskalation. Und ein weiteres Kapitel der Bundesliga-Geschichte ist geboren.",
+   "clubs": [
+    112
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/ein-flexgeraet-und-keine-angst-gladbach-schoepft-hoffnung-vor-schalke-1281503/artikel",
    "title": "Ein \"Flexgerät\" und \"keine Angst\": Gladbach schöpft Hoffnung vor Schalke",
@@ -2481,31 +2506,6 @@
     9
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-adi-huetters-rueckkehr-nach-gladbach-andere-farben-andere-welten-100.html",
-   "title": "Adi Hütters Rückkehr nach Mönchengladbach",
-   "link": "https://www.sportschau.de/regional/hr/hr-adi-huetters-rueckkehr-nach-gladbach-andere-farben-andere-welten-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-09T12:31:49Z",
-   "teaser": "Vor fünf Jahren zog es Adi Hütter von Eintracht Frankfurt zu Borussia Mönchengladbach, weil es schien, als könne er als Trainer dort mehr erreichen. Im Jahre 2026 ist Hütter wieder zurück in Frankfurt - und die Voraussetzungen sind …",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/gladbachs-machino-letzte-chance-vor-dem-schichtwechsel-1279499/artikel",
-   "title": "Gladbachs Machino: Letzte Chance vor dem Schichtwechsel?",
-   "link": "https://www.kicker.de/gladbachs-machino-letzte-chance-vor-dem-schichtwechsel-1279499/artikel",
-   "source": "kicker",
-   "published": "2026-12-09T12:21:10Z",
-   "teaser": "Der Zeitpunkt rückt näher, dass Tim Kleindienst wieder bereit ist für die Gladbacher Startelf. Bei Vertreter Shuto Machino fehlt es am nötigen Output.",
-   "clubs": [
-    87
-   ],
-   "transfer": true
   }
  ]
 }
