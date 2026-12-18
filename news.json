@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:42:15Z",
+ "updated": "2026-12-18T20:27:47Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,108 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194236/bayern-muenchen_werder-bremen/liveticker",
+   "title": "Jetzt live - Bayern verpasst das zweite Tor gegen Bremen",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194236/bayern-muenchen_werder-bremen/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-18T20:14:00Z",
+   "teaser": "Bayern München ist famos in sein letztes Spiel des Jahres gestartet - nachdem das direkte zweite Tor gegen Werder Bremen verpasst wurde, ist die Partie aber etwas abgeflacht.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/live-kurz-vor-dem-halbzeitpfiff-njinmah-verpasst-den-ausgleich-1281557/artikel",
+   "title": "LIVE! Kurz vor dem Halbzeitpfiff: Njinmah verpasst den Ausgleich",
+   "link": "https://www.kicker.de/live-kurz-vor-dem-halbzeitpfiff-njinmah-verpasst-den-ausgleich-1281557/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T20:08:58Z",
+   "teaser": "Nur zwei Siege aus den jüngsten sieben Pflichtspielen: Der personell gebeutelte FC Bayern befindet sich in einer Krise. Gelingt zum Jahresabschluss noch ein Erfolgserlebnis? Zu Gast in München ist Werder Bremen.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-werder-bremen,audiostream-bayern-muenchen-gegen-werder-bremen-108.html",
+   "title": "Live hören: Bayern München gegen Werder Bremen - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-werder-bremen,audiostream-bayern-muenchen-gegen-werder-bremen-108.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T19:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 18.12.2026 um 20:30 Uhr. Werder Bremen spielt in München. Reporter: Marcel Seufert.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
+   "title": "Aufstellungen: Bayern gegen Bremen mit Olise und Gnabry",
+   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T18:33:55Z",
+   "teaser": "Bayern Münchens Trainer Vincent Kompany musste bei seiner Aufstellung für das Bundesliga-Heimspiel gegen Werder Bremen erneut improvisieren.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hopps-rueckzug-kam-auch-fuer-die-tsg-bosse-ueberraschend-1282342/artikel",
+   "title": "Hopps Rückzug kam auch für die TSG-Bosse \"überraschend\"",
+   "link": "https://www.kicker.de/hopps-rueckzug-kam-auch-fuer-die-tsg-bosse-ueberraschend-1282342/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T17:01:02Z",
+   "teaser": "Nach der üblichen Spieltags-PK nahmen am Freitag auch die wichtigsten Funktionäre der TSG Hoffenheim vor der anwesenden Journalistenschar Platz, um Einblicke in Dietmar Hopps Rückzug zu geben - samt seiner Folgen.",
+   "clubs": [
+    175
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/blessins-devise-gegen-schalke-kuehler-kopf-und-heisses-herz-1282363/video",
+   "title": "Blessins Devise gegen Schalke: \"Kühler Kopf und heißes Herz\"",
+   "link": "https://www.kicker.de/blessins-devise-gegen-schalke-kuehler-kopf-und-heisses-herz-1282363/video",
+   "source": "kicker",
+   "published": "2026-12-18T16:46:59Z",
+   "teaser": "Alexander Blessin freut sich auf das Duell mit Schalke 04. Gerade bei geschlossenem Dach kann die Stimmung hitzig werden, deswegen hat der Gladbach-Coach eine klare Devise: kühler Kopf und heißes Herz.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/hoeness-ueber-undav-diskussion-das-ding-muss-jetzt-ruhen-1282351/artikel",
+   "title": "Hoeneß über Undav-Diskussion: \"Das Ding muss jetzt ruhen\"",
+   "link": "https://www.kicker.de/hoeness-ueber-undav-diskussion-das-ding-muss-jetzt-ruhen-1282351/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T16:37:31Z",
+   "teaser": "Wer hat zuletzt nicht alles etwas zu Deniz Undav und dessen Schaffenskrise gesagt. VfB-Trainer Sebastian Hoeneß findet, dass dazu alles gesagt sei. Teilweise sogar zu viel.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/leverkusens-trainer-posse-im-jahr-1993,video-historie-bayer-leverkusen-trainer-posse-stepanovic-saftig-100.html",
+   "title": "Leverkusens Trainer-Posse im Jahr 1993",
+   "link": "https://www.sportschau.de/fussball/leverkusens-trainer-posse-im-jahr-1993,video-historie-bayer-leverkusen-trainer-posse-stepanovic-saftig-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T16:15:58Z",
+   "teaser": "1992/93 verpflichtet Bayer Leverkusen vorzeitig Frankfurts Trainer Dragoslav Stepanović. Unter dem scheidenden Coach Reinhard Saftig wirft Leverkusen ausgerechnet Frankfurt im DFB-Pokal-Halbfinale raus - und holt den Pokal schließlich …",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/stuttgart-sieg-als-blaupause-gladbach-will-die-schalke-fans-zum-granteln-bringen-1282306/artikel",
    "title": "Stuttgart-Sieg als Blaupause: Gladbach will die Schalke-Fans zum \"Granteln\" bringen",
@@ -2415,106 +2517,6 @@
    "teaser": "Adi Hütter kehrt mit Eintracht Frankfurt an seine alte Wirkungsstätte zurück. Sonderlich emotional wird der Abend aber wohl nicht, dafür erwartet Hütter einen Tabellenletzten, der eigentlich ganz woanders stehen müsste.",
    "clubs": [
     91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wie-der-bvb-die-infektionswelle-stoppen-will-und-wo-die-grenzen-liegen-1279840/artikel",
-   "title": "Wie der BVB die Infektionswelle stoppen will - und wo die Grenzen liegen",
-   "link": "https://www.kicker.de/wie-der-bvb-die-infektionswelle-stoppen-will-und-wo-die-grenzen-liegen-1279840/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T16:15:48Z",
-   "teaser": "Borussia Dortmund kämpft im Jahresendspurt auch mit vielen Krankheitsfällen. Die Gründe - und was der BVB dagegen machen will.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetter-ueberrascht-die-statistik-kannte-ich-nicht-1279911/video",
-   "title": "Hütter überrascht: \"Die Statistik kannte ich nicht\"",
-   "link": "https://www.kicker.de/huetter-ueberrascht-die-statistik-kannte-ich-nicht-1279911/video",
-   "source": "kicker",
-   "published": "2026-12-10T15:45:25Z",
-   "teaser": "Frankfurt-Coach Adi Hütter wird vor dem Duell mit Borussia Mönchengladbach von einer Statistik überrascht und hat einen kleinen Einwand.",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bayern-winkt-vereinsrekord-die-laengsten-serien-ohne-auswaertsniederlage-1116596/slideshow",
-   "title": "Bayern winkt Vereinsrekord: Die längsten Serien ohne Auswärtsniederlage",
-   "link": "https://www.kicker.de/bayern-winkt-vereinsrekord-die-laengsten-serien-ohne-auswaertsniederlage-1116596/slideshow",
-   "source": "kicker",
-   "published": "2026-12-10T14:41:19Z",
-   "teaser": "Am kommenden Wochenende können die Bayern einen Vereinsrekord einstellen. Seit Anfang Januar 2025 ist der FCB auswärts ungeschlagen - nur Bayer Leverkusen legte einst eine längere Serie hin.",
-   "clubs": [
-    40,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/baum-erinnert-an-alcacer-tor-gedacht-das-stadion-bricht-zusammen-1279882/video",
-   "title": "Baum erinnert an Alcacer-Tor: \"Gedacht das Stadion bricht zusammen\"",
-   "link": "https://www.kicker.de/baum-erinnert-an-alcacer-tor-gedacht-das-stadion-bricht-zusammen-1279882/video",
-   "source": "kicker",
-   "published": "2026-12-10T14:17:54Z",
-   "teaser": "Auf der Pressekonferenz vor dem Spiel bei Borussia Dortmund spricht FCA-Trainer Manuel Baum über die Stärken des BVB und erinnert an einen Siegtreffer aus dem Jahre 2018.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dfb-weist-bayerns-einspruch-gegen-kimmichs-sperre-ab-1277603/artikel",
-   "title": "DFB weist Bayerns Einspruch gegen Kimmichs Sperre ab",
-   "link": "https://www.kicker.de/dfb-weist-bayerns-einspruch-gegen-kimmichs-sperre-ab-1277603/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T14:04:02Z",
-   "teaser": "Nach seiner Roten Karte in Hamburg war Joshua Kimmich vom DFB für drei Spiele gesperrt worden. Die Bayern legten dagegen Einspruch ein - und hatten keinen Erfolg.",
-   "clubs": [
-    40,
-    100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/posch-in-der-achterbahn-vom-anker-zum-wackelkandidaten-und-zurueck-1279530/artikel",
-   "title": "Posch in der Achterbahn: Vom Anker zum Wackelkandidaten und zurück",
-   "link": "https://www.kicker.de/posch-in-der-achterbahn-vom-anker-zum-wackelkandidaten-und-zurueck-1279530/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T13:18:52Z",
-   "teaser": "Kürzlich noch zweimal in Folge die Note 6, dann plötzlich die beste Saisonleistung: Stefan Posch steht wie kein zweiter Profi sinnbildlich für die Mainzer Schwankungen.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nicht-zu-grosse-toene-spucken-bvb-auf-dem-weg-zur-herbstmeisterschaft-1279859/video",
-   "title": "\"Nicht zu große Töne spucken\": BVB auf dem Weg zur Herbstmeisterschaft",
-   "link": "https://www.kicker.de/nicht-zu-grosse-toene-spucken-bvb-auf-dem-weg-zur-herbstmeisterschaft-1279859/video",
-   "source": "kicker",
-   "published": "2026-12-10T13:16:10Z",
-   "teaser": "Borussia Dortmund muss für den Rest des Jahres auf Gregor Kobel verzichten. Am Samstag soll ein weiterer Schritt Richtung Herbstmeisterschaft gemacht werden. Aus Dortmund berichtet kicker-Reporter Christian Woop.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-top-torwart-kobel-fehlt-dem-bvb-100.html",
-   "title": "Top-Torwart Kobel fehlt dem BVB",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-top-torwart-kobel-fehlt-dem-bvb-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-10T12:39:22Z",
-   "teaser": "Borussia Dortmund muss in den letzten beiden Bundesligaspielen vor Weihnachten auf Gregor Kobel verzichten.",
-   "clubs": [
-    7
    ],
    "transfer": false
   }
