@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:27:47Z",
+ "updated": "2026-12-18T23:51:26Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,121 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/andere-kragenweite-werder-kann-nicht-mithalten-darf-aber-trotzdem-traeumen-1282470/video",
+   "title": "\"Andere Kragenweite\": Werder kann nicht mithalten - darf aber trotzdem träumen",
+   "link": "https://www.kicker.de/andere-kragenweite-werder-kann-nicht-mithalten-darf-aber-trotzdem-traeumen-1282470/video",
+   "source": "kicker",
+   "published": "2026-12-18T23:35:05Z",
+   "teaser": "Tim Lüddecke berichtet aus München vom Duell zwischen Bremen und dem FC Bayern. Er bemängelt den Mut der Bremer, merkt aber auch an, dass der Klassenunterschied nicht von der Hand zu weisen ist.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/es-wird-viel-ueber-bayern-geredet-kompanys-plaedoyer-zum-jahresabschluss-1282466/video",
+   "title": "\"Es wird viel über Bayern geredet ...\": Kompanys Plädoyer zum Jahresabschluss",
+   "link": "https://www.kicker.de/es-wird-viel-ueber-bayern-geredet-kompanys-plaedoyer-zum-jahresabschluss-1282466/video",
+   "source": "kicker",
+   "published": "2026-12-18T23:18:10Z",
+   "teaser": "Vincent Kompany nimmt sich nach dem 2:0-Sieg gegen Werder Bremen Zeit, um Worte für die turbulente Hinrunde des Rekordmeisters zu finden. Er lobt den Zusammenhalt im Verein.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dann-nehme-ich-es-als-ostergeschenk-werder-arbeitet-am-fuellkrug-verbleib-1282451/artikel",
+   "title": "\"Dann nehme ich es als Ostergeschenk\": Werder arbeitet am Füllkrug-Verbleib",
+   "link": "https://www.kicker.de/dann-nehme-ich-es-als-ostergeschenk-werder-arbeitet-am-fuellkrug-verbleib-1282451/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T23:16:15Z",
+   "teaser": "Mit elf Toren ist Niclas Füllkrug bester Torschütze des SV Werder Bremen und damit einer der Verantwortlichen dafür, dass die Grün-Weißen tabellarisch so gut dastehen. Füllkrugs Zukunft ist aber nicht unklar, im Optimalfall liegt sie aber …",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
+   "title": "Mit Kahns Patzer fängt alles an: Bremens Meisterstück in München",
+   "link": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
+   "source": "kicker",
+   "published": "2026-12-18T22:57:27Z",
+   "teaser": "Ausgerechnet in München zurrte Werder Bremen am 8. Mai 2004 vorzeitig die Meisterschaft fest. Wir blicken zurück auf den legendäre 3:1-Sieg der Werderaner.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kein-foul-ueber-diese-szene-stritten-bayer-und-sge-fans-1281915/video",
+   "title": "Kein Foul? Über diese Szene stritten Bayer- und SGE-Fans",
+   "link": "https://www.kicker.de/kein-foul-ueber-diese-szene-stritten-bayer-und-sge-fans-1281915/video",
+   "source": "kicker",
+   "published": "2026-12-18T22:54:16Z",
+   "teaser": "Am 7. Spieltag der Saison 2024/25 verlor Eintracht Frankfurt bei Bayer Leverkusen 1:2. Vor allem eine Szene in der Nachspielzeit erhitzte dabei die Gemüter. Jonathan Tah stieß Hugo Ekitiké vor dem verwaisten Tor zu Boden. Der Pfiff des …",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-erstmaligem-einsatz-als-sechser-brown-spricht-ueber-seine-allrounder-rolle-1282454/artikel",
+   "title": "Nach erstmaligem Einsatz als Sechser: Brown spricht über seine Allrounder-Rolle",
+   "link": "https://www.kicker.de/nach-erstmaligem-einsatz-als-sechser-brown-spricht-ueber-seine-allrounder-rolle-1282454/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T22:36:07Z",
+   "teaser": "Der FC Bayern hat sich trotz großer personeller Sorgen mit einem Heimsieg gegen Bremen in die Winterpause verabschiedet. Nathaniel Brown überzeugte gegen die Hanseaten dabei in ungewohnter Rolle - und entwickelt sich allmählich zur …",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-krise-ist-fuers-erste-beendet-deutlich-bessere-aussichten-fuer-bayern-1282456/video",
+   "title": "\"Die Krise ist fürs Erste beendet\": Deutlich bessere Aussichten für Bayern",
+   "link": "https://www.kicker.de/die-krise-ist-fuers-erste-beendet-deutlich-bessere-aussichten-fuer-bayern-1282456/video",
+   "source": "kicker",
+   "published": "2026-12-18T22:27:01Z",
+   "teaser": "Mario Krischel berichtet aus München von einem FC Bayern, der sich nach der Verletzungsmisere Stück für Stück erholt. Gegen Bremen zeigten die personell verstärkten Bayern ein verbessertes Gesicht.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fan-protest-in-muenchen-uebernehmt-verantwortung-1282436/artikel",
+   "title": "Fan-Protest in München: \"Übernehmt Verantwortung\"",
+   "link": "https://www.kicker.de/fan-protest-in-muenchen-uebernehmt-verantwortung-1282436/artikel",
+   "source": "kicker",
+   "published": "2026-12-18T21:43:54Z",
+   "teaser": "Bayern München und Werder Bremen eröffneten am Freitagabend den 14. Bundesliga-Spieltag - und nicht jedem gefiel das. Vor Anpfiff protestierten Anhänger beider Klubs gegen die aktuellen Anstoßzeiten.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+   "title": "Bayern München findet gegen Werder Bremen zurück in die Spur",
+   "link": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T21:22:47Z",
+   "teaser": "Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194236/bayern-muenchen_werder-bremen/liveticker",
    "title": "Jetzt live - Bayern verpasst das zweite Tor gegen Bremen",
@@ -293,18 +408,6 @@
     112,
     100,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
-   "title": "Mit Kahns Patzer fängt alles an: Bremens Meisterstück in München",
-   "link": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
-   "source": "kicker",
-   "published": "2026-12-18T08:52:55Z",
-   "teaser": "Ausgerechnet in München zurrte Werder Bremen am 8. Mai 2004 vorzeitig die Meisterschaft fest. Wir blicken zurück auf den legendäre 3:1-Sieg der Werderaner.",
-   "clubs": [
-    134
    ],
    "transfer": false
   },
@@ -2422,99 +2525,6 @@
    "source": "kicker",
    "published": "2026-12-11T09:05:47Z",
    "teaser": "Eintracht-Boss Axel Hellmann sprach mit kicker-Reporter Julian Franzke exklusiv über das Fußballjahr 2026, in dem Eintracht Frankfurt mit Inkonstanz zu kämpfen hatte, Trainerwechsel vollzog, die nicht funktionierten und mit Neu-Trainer Adi …",
-   "clubs": [
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-bundesliga-quiz-zum-13-spieltag-1280046/artikel",
-   "title": "Das Bundesliga-Quiz zum 13. Spieltag",
-   "link": "https://www.kicker.de/das-bundesliga-quiz-zum-13-spieltag-1280046/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T08:49:42Z",
-   "teaser": "Wie gut bist du auf den 13. Spieltag der Bundesliga-Saison 2026/27 vorbereitet?",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kramaric-auf-der-pirsch-wer-am-haeufigsten-gegen-bayern-in-der-bundesliga-traf-880977/slideshow",
-   "title": "Kramaric auf der Pirsch: Wer am häufigsten gegen Bayern in der Bundesliga traf",
-   "link": "https://www.kicker.de/kramaric-auf-der-pirsch-wer-am-haeufigsten-gegen-bayern-in-der-bundesliga-traf-880977/slideshow",
-   "source": "kicker",
-   "published": "2026-12-11T05:48:54Z",
-   "teaser": "Lange war Marco Reus der gefährlichste aktive BL-Spieler gegen den FC Bayern. Inzwischen hat Hoffenheims Andrej Kramaric den Ex-Dortmunder abgelöst. Bis zum Allzeit-Rekord fehlt jedoch noch einiges - und ein Spieler hat sogar mehr Tore als …",
-   "clubs": [
-    40,
-    7,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-hsv-gegen-fc-schalke-04-heute-live-im-free-tv-und-stream-1279570/artikel",
-   "title": "Wer überträgt HSV gegen FC Schalke 04 heute live im Free-TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-hsv-gegen-fc-schalke-04-heute-live-im-free-tv-und-stream-1279570/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T05:00:00Z",
-   "teaser": "Zum Auftakt des 13. Spieltags duellieren sich der Hamburger SV und Schalke 04. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fairplay-award-statt-elfmeter-die-bundesliga-vor-dem-var-1278732/video",
-   "title": "Fairplay-Award statt Elfmeter: Die Bundesliga vor dem VAR",
-   "link": "https://www.kicker.de/fairplay-award-statt-elfmeter-die-bundesliga-vor-dem-var-1278732/video",
-   "source": "kicker",
-   "published": "2026-12-10T23:01:00Z",
-   "teaser": "In Zeiten vor dem VAR half den Schiedsrichtern der Bundesliga manchmal auch die Fairness der Spieler. Im elften Türchen unseres Video-Adventskalenders zeigen wir euch ein Beispiel dafür.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/blessin-appell-an-schiedsrichter-es-geht-mir-nur-um-die-fairness-1279938/video",
-   "title": "Blessin-Appell an Schiedsrichter: \"Es geht mir nur um die Fairness\"",
-   "link": "https://www.kicker.de/blessin-appell-an-schiedsrichter-es-geht-mir-nur-um-die-fairness-1279938/video",
-   "source": "kicker",
-   "published": "2026-12-10T17:42:21Z",
-   "teaser": "Nach einigen strittigen Schiedsrichter-Entscheidungen gegen Borussia Mönchengladbach in den vergangenen Wochen richtet Alexander Blessin einen Appell an die Unparteiischen. Auch einen Anruf bei DFB-Schiri-Chef Knut Kircher schließt er …",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kuenftig-auch-auf-grosser-buehne-exner-und-schwermer-stehen-auf-der-fifa-liste-1279848/artikel",
-   "title": "Künftig auch auf großer Bühne: Exner und Schwermer stehen auf der FIFA-Liste",
-   "link": "https://www.kicker.de/kuenftig-auch-auf-grosser-buehne-exner-und-schwermer-stehen-auf-der-fifa-liste-1279848/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T17:15:00Z",
-   "teaser": "Zwei deutsche Spitzen-Schiedsrichter dürfen sich künftig auf der großen Bühne beweisen: Dr. Florian Exner und Miriam Schwermer stehen auf der FIFA-Liste der Unparteiischen.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetters-rueckkehr-nach-gladbach-und-der-letzte-blick-zurueck-ich-wuerde-es-anders-loesen-1279871/artikel",
-   "title": "Hütters Rückkehr nach Gladbach und der letzte Blick zurück: \"Ich würde es anders lösen\"",
-   "link": "https://www.kicker.de/huetters-rueckkehr-nach-gladbach-und-der-letzte-blick-zurueck-ich-wuerde-es-anders-loesen-1279871/artikel",
-   "source": "kicker",
-   "published": "2026-12-10T16:41:03Z",
-   "teaser": "Adi Hütter kehrt erstmals seit seiner Entlassung 2022 beruflich nach Mönchengladbach zurück. Vor dem Duell mit seiner Eintracht blickte der 56-Jährige noch einmal auf den umstrittenen Wechsel vor fünfeinhalb Jahren zurück - und sprach ein …",
-   "clubs": [
-    87
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-100.html",
-   "title": "Frankfurt erwartet Biegen und Brechen bei der Borussia",
-   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-10T16:34:34Z",
-   "teaser": "Adi Hütter kehrt mit Eintracht Frankfurt an seine alte Wirkungsstätte zurück. Sonderlich emotional wird der Abend aber wohl nicht, dafür erwartet Hütter einen Tabellenletzten, der eigentlich ganz woanders stehen müsste.",
    "clubs": [
     91
    ],
