@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:44:45Z",
+ "updated": "2026-12-19T22:56:42Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,16 +16,152 @@
  ],
  "items": [
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-   "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
-   "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T19:40:51Z",
-   "teaser": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst den inoffiziellen Titel des Wintermeisters.",
+   "id": "https://www.kicker.de/kettemann-es-braucht-sehr-viel-dass-wir-geschichte-schreiben-1282715/video",
+   "title": "Kettemann: \"Es braucht sehr viel, dass wir Geschichte schreiben\"",
+   "link": "https://www.kicker.de/kettemann-es-braucht-sehr-viel-dass-wir-geschichte-schreiben-1282715/video",
+   "source": "kicker",
+   "published": "2026-12-19T22:15:12Z",
+   "teaser": "Ralf Kettemann spricht nach der Niederlage gegen Augsburg über die Hinrunde und zeigt sich zufrieden mit der Punkte-Ausbeute des Aufsteigers.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/martinez-zur-weihnachtsmeisterschaft-das-bedeutet-nichts-1282706/video",
+   "title": "Martinez zur Weihnachtsmeisterschaft: \"Das bedeutet nichts\"",
+   "link": "https://www.kicker.de/martinez-zur-weihnachtsmeisterschaft-das-bedeutet-nichts-1282706/video",
+   "source": "kicker",
+   "published": "2026-12-19T21:43:25Z",
+   "teaser": "Bayer 04 Leverkusen siegt eindrucksvoll mit 4:1 gegen Eintracht Frankfurt und steht zum Jahresende auf Platz Eins. Trainer Carles Martinez spricht über den jetzigen Fokus und die Wichtigkeit der Regeneration.",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/raum-ueber-vertrag-ich-war-im-austausch-mit-roger-schmidt-1282697/artikel",
+   "title": "Raum über Vertrag: \"Ich war im Austausch mit Roger Schmidt\"",
+   "link": "https://www.kicker.de/raum-ueber-vertrag-ich-war-im-austausch-mit-roger-schmidt-1282697/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T21:30:12Z",
+   "teaser": "RB Leipzig hat den ehemaligen Tabellenführer Dortmund am Samstagabend über 90 Minuten dominiert. Auch Kapitän David Raum zeigte eine starke Vorstellung, aber bleibt er überhaupt in Leipzig?",
    "clubs": [
     7,
     1635
    ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/rb-hat-aufgedeckt-was-es-selbst-hat-liegen-lassen-1282700/video",
+   "title": "RB hat aufgedeckt, was es selbst hat liegen lassen",
+   "link": "https://www.kicker.de/rb-hat-aufgedeckt-was-es-selbst-hat-liegen-lassen-1282700/video",
+   "source": "kicker",
+   "published": "2026-12-19T21:25:25Z",
+   "teaser": "RB Leipzig gewinnt gegen Borussia Dortmund verdient mit 2:0 und verhilft Leverkusen zur Tabellenführung. kicker-Reporter Oliver Hartmann berichtet.",
+   "clubs": [
+    7,
+    1635,
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kovac-hadert-mit-nicht-gegebenem-elfmeter-referee-schroeder-widerspricht-1282672/artikel",
+   "title": "Kovac hadert mit nicht gegebenem Elfmeter - Referee Schröder widerspricht",
+   "link": "https://www.kicker.de/kovac-hadert-mit-nicht-gegebenem-elfmeter-referee-schroeder-widerspricht-1282672/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T21:07:28Z",
+   "teaser": "Die Tabellenführung war für den BVB an diesem Samstagabend nicht erfolgreich zu verteidigen. Dafür präsentierte sich das Dortmunder Team beim 0:2 in Leipzig schlicht nicht gut genug. Niko Kovac redete deshalb auch nicht groß um den heißen …",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/baum-tolle-momente-die-wir-mit-dem-sieg-noch-toller-gemacht-haben-1282689/video",
+   "title": "Baum: \"Tolle Momente, die wir mit dem Sieg noch toller gemacht haben\"",
+   "link": "https://www.kicker.de/baum-tolle-momente-die-wir-mit-dem-sieg-noch-toller-gemacht-haben-1282689/video",
+   "source": "kicker",
+   "published": "2026-12-19T20:45:55Z",
+   "teaser": "Für den FC Augsburg war es ein rund um glücklicher Saisonabschluss. Manuel Baum spricht nach dem Spiel über das vergangene Halbjahr und den Abschied von Jeffrey Gouweleeuw.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/polzin-schildert-halbzeitansprache-es-waren-tolle-worte-von-loic-1282688/video",
+   "title": "Polzin schildert Halbzeitansprache: \"Es waren tolle Worte von Loic\"",
+   "link": "https://www.kicker.de/polzin-schildert-halbzeitansprache-es-waren-tolle-worte-von-loic-1282688/video",
+   "source": "kicker",
+   "published": "2026-12-19T20:43:50Z",
+   "teaser": "HSV-Trainer Merlin Polzin schildert die Halbzeitansprache von Co-Trainer Loic Favé. Man sei noch weit weg, wie man sich den Fußball vorstelle, doch man müsse auch die gemeinsamen Momente genießen.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/auf-die-frage-habe-ich-gewartet-huetter-erklaert-ebnoutalib-verzicht-1282678/video",
+   "title": "\"Auf die Frage habe ich gewartet\": Hütter erklärt Ebnoutalib-Verzicht",
+   "link": "https://www.kicker.de/auf-die-frage-habe-ich-gewartet-huetter-erklaert-ebnoutalib-verzicht-1282678/video",
+   "source": "kicker",
+   "published": "2026-12-19T20:15:42Z",
+   "teaser": "Eintracht-Trainer Adi Hütter begründete den Bankplatz für Stürmer Younes Ebnoutalib mit der taktischen Ausrichtung gegen das Leverkusener Zentrum. Danach sorgte er als \"RWE-Trainer\" für Lacher.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+   "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
+   "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T20:14:27Z",
+   "teaser": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/huetter-ganz-ehrlich-ich-haette-mir-weit-mehr-erwartet-von-leverkusen-1282673/video",
+   "title": "Hütter: \"Ganz ehrlich, ich hätte mir weit mehr erwartet von Leverkusen\"",
+   "link": "https://www.kicker.de/huetter-ganz-ehrlich-ich-haette-mir-weit-mehr-erwartet-von-leverkusen-1282673/video",
+   "source": "kicker",
+   "published": "2026-12-19T20:03:22Z",
+   "teaser": "Ergebnis und Leistung passten für SGE-Trainer Adi Hütter bei der 1:4-Pleite gegen Leverkusen gar nicht zusammen.",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fischer-hadert-in-der-summe-einfach-zu-wenig-1282670/video",
+   "title": "Fischer hadert: \"In der Summe einfach zu wenig\"",
+   "link": "https://www.kicker.de/fischer-hadert-in-der-summe-einfach-zu-wenig-1282670/video",
+   "source": "kicker",
+   "published": "2026-12-19T19:55:11Z",
+   "teaser": "Nach einem guten Saisonstart und dann zwischenzeitlich vier Pleiten in Serie ist Mainz-Trainer Urs Fischer nicht ganz zufrieden mit dem Saisonverlauf, denn in Summe sei es zu wenig gewesen.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wagner-dann-koennen-wir-in-der-liga-echt-jedem-wehtun-1282666/video",
+   "title": "Wagner: \"Dann können wir in der Liga echt jedem wehtun\"",
+   "link": "https://www.kicker.de/wagner-dann-koennen-wir-in-der-liga-echt-jedem-wehtun-1282666/video",
+   "source": "kicker",
+   "published": "2026-12-19T19:49:46Z",
+   "teaser": "René Wagner zeigt sich zufrieden mit den ersten 14 Bundesligaspielen der Saison. Gleichzeitig betont der FC-Trainer den gemeinsamen Weg und will im nächsten Jahr vor allem auswärts besser werden.",
+   "clubs": [],
    "transfer": false
   },
   {
@@ -145,7 +281,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
-   "title": "Bundesliga: FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn",
+   "title": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn",
    "link": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
    "source": "Sportschau",
    "published": "2026-12-19T17:19:25Z",
@@ -171,7 +307,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
-   "title": "Bayer Leverkusen setzt Siegesserie fort",
+   "title": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort",
    "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
    "source": "Sportschau",
    "published": "2026-12-19T16:28:22Z",
@@ -2392,149 +2528,6 @@
    "clubs": [
     91,
     87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/demichelis-angefressen-lassen-den-gegner-zu-einfach-tore-schiessen-1280557/video",
-   "title": "Demichelis angefressen: \"Lassen den Gegner zu einfach Tore schießen\"",
-   "link": "https://www.kicker.de/demichelis-angefressen-lassen-den-gegner-zu-einfach-tore-schiessen-1280557/video",
-   "source": "kicker",
-   "published": "2026-12-12T21:53:04Z",
-   "teaser": "RB Leipzig verlor in der Bundesliga zum zweiten Mal in Folge. Den Grund für das 1:4 in Köln musste Trainer Martin Demichelis gar nicht lange suchen. Sein Team sei schlicht \"gegen den Ball anfällig\".",
-   "clubs": [
-    1635,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/matthaeus-der-bvb-darf-das-wort-meisterschaft-in-den-mund-nehmen-1280553/video",
-   "title": "Matthäus: \"Der BVB darf das Wort 'Meisterschaft' in den Mund nehmen\"",
-   "link": "https://www.kicker.de/matthaeus-der-bvb-darf-das-wort-meisterschaft-in-den-mund-nehmen-1280553/video",
-   "source": "kicker",
-   "published": "2026-12-12T21:40:41Z",
-   "teaser": "Borussia Dortmund grüßt nach dem 4:2 gegen den FC Augsburg weiter von der Tabellenführung. Lothar Matthäus ermutigt den BVB dazu, vom Titel zu träumen.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schiedsrichter-einmaleins-neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
-   "title": "\"Schiedsrichter-Einmaleins\": Neuhaus kritisiert Fehlentscheidung plus Dreifach-Gelb",
-   "link": "https://www.kicker.de/schiedsrichter-einmaleins-neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T21:27:00Z",
-   "teaser": "Die Gladbacher Borussia kommt nicht vom Fleck, aber gegen Eintracht Frankfurt immerhin zu einem Punkt. Mehr wäre trotz schwacher Phasen möglich gewesen - auch wegen einer Ecke, die es am Ende hätte geben müssen?",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
-   "title": "Neuhaus kritisiert Fehlentscheidung plus Dreifach-Gelb",
-   "link": "https://www.kicker.de/neuhaus-kritisiert-fehlentscheidung-plus-dreifach-gelb-1280532/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T21:27:00Z",
-   "teaser": "Die Gladbacher Borussia kommt nicht vom Fleck, aber gegen Eintracht Frankfurt immerhin zu einem Punkt. Mehr wäre trotz schwacher Phasen möglich gewesen - auch wegen einer Ecke, die es am Ende hätte geben müssen?",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wagner-gibt-party-befehl-alle-in-der-stadt-bitte-viel-spass-haben-1280543/video",
-   "title": "Wagner gibt Party-Befehl: \"Alle in der Stadt bitte viel Spaß haben\"",
-   "link": "https://www.kicker.de/wagner-gibt-party-befehl-alle-in-der-stadt-bitte-viel-spass-haben-1280543/video",
-   "source": "kicker",
-   "published": "2026-12-12T21:08:07Z",
-   "teaser": "Köln-Coach René Wagner spricht nach dem deutlichen Sieg gegen Leipzig über den Weg und die Entwicklung der \"jungen\" Mannschaft und richtet einen Appell zum Feiern an die Stadt.",
-   "clubs": [
-    1635,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-grosse-erleichterung-nach-dem-egal-wie-sieg-beim-vfb-stuttgart-100.html",
-   "title": "Große Erleichterung nach dem Egal-wie-Sieg beim VfB Stuttgart",
-   "link": "https://www.sportschau.de/regional/swr/swr-grosse-erleichterung-nach-dem-egal-wie-sieg-beim-vfb-stuttgart-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-12T21:05:41Z",
-   "teaser": "Der VfB Stuttgart liefert gegen Union Berlin kein Spektakel, doch in der aktuellen Phase zählen für die Schwaben nur Punkte. Entsprechend groß ist nach dem Spiel die Zufriedenheit.",
-   "clubs": [
-    16,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kurz-vor-dem-spiel-gemerkt-hoeness-ueber-die-bankplaetze-der-vfb-kapitaene-1280530/video",
-   "title": "\"Kurz vor dem Spiel gemerkt\": Hoeneß über die Bankplätze der VfB-Kapitäne",
-   "link": "https://www.kicker.de/kurz-vor-dem-spiel-gemerkt-hoeness-ueber-die-bankplaetze-der-vfb-kapitaene-1280530/video",
-   "source": "kicker",
-   "published": "2026-12-12T20:27:58Z",
-   "teaser": "Beim 2:1 gegen Union stand keiner der drei etatmäßigen VfB-Kapitäne in der Startelf. Es sei aber kein Denkzettel für das Trio Deniz Undav, Grischa Prömel und Ermedin Demirovic, stellte Sebastian Hoeneß klar.",
-   "clubs": [
-    16,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-verzichtet-auf-undav-es-ging-darum-die-bestmoegliche-mannschaft-auf-den-platz-zu-bringen-1280503/artikel",
-   "title": "Hoeneß verzichtet auf Undav: \"Es ging darum, die bestmögliche Mannschaft auf den Platz zu bringen\"",
-   "link": "https://www.kicker.de/hoeness-verzichtet-auf-undav-es-ging-darum-die-bestmoegliche-mannschaft-auf-den-platz-zu-bringen-1280503/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T19:40:27Z",
-   "teaser": "Der VfB Stuttgart hat die Heimaufgabe gegen ein lange Zeit dezimiertes Union knapp gelöst und den erhofften wie erwarteten Befreiungsschlag gelandet. Ohne Kapitän Deniz Undav auf dem Rasen.",
-   "clubs": [
-    16,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dortmunds-3-0-ist-fuer-baum-regelwidrig-nmecha-schubst-fellhauer-weg-1280508/video",
-   "title": "Dortmunds 3:0 ist für Baum regelwidrig: \"Nmecha schubst Fellhauer weg\"",
-   "link": "https://www.kicker.de/dortmunds-3-0-ist-fuer-baum-regelwidrig-nmecha-schubst-fellhauer-weg-1280508/video",
-   "source": "kicker",
-   "published": "2026-12-12T18:57:52Z",
-   "teaser": "Manuel Baum unterlag mit dem FC Augsburg bei Borussia Dortmund 2:4. Dabei fühlte sich die erste Hälfte für ihn \"ein bisschen komisch an\", weil sein Team alle vier Gegentore nach Standards kassierte. Das dritte war aus seiner Sicht sogar …",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-hat-die-zeichen-der-zeit-erkannt-stuttgart-mit-neuem-mut-1280507/video",
-   "title": "\"Hoeneß hat die Zeichen der Zeit erkannt\": Stuttgart mit neuem Mut",
-   "link": "https://www.kicker.de/hoeness-hat-die-zeichen-der-zeit-erkannt-stuttgart-mit-neuem-mut-1280507/video",
-   "source": "kicker",
-   "published": "2026-12-12T18:53:53Z",
-   "teaser": "Der VfB Stuttgart findet mit dem 2:1 gegen Union Berlin in die Erfolgsspur zurück und Trainer Sebastian Hoeneß hat anscheinend die richtigen Schlüsse gefasst. kicker-Reporter Georgios Moissidis berichtet.",
-   "clubs": [
-    16,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zieler-hat-gezeigt-dass-noch-ein-bisschen-was-in-mir-steckt-1280469/artikel",
-   "title": "Zieler: \"Hat gezeigt, dass noch ein bisschen was in mir steckt\"",
-   "link": "https://www.kicker.de/zieler-hat-gezeigt-dass-noch-ein-bisschen-was-in-mir-steckt-1280469/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T18:35:55Z",
-   "teaser": "Bei fast jedem Abschluss war Ron-Robert Zieler im Tor des 1. FC Köln gegen RB Leipzig zur Stelle und zeigte ein ums andere Mal, was ihn als Nummer 2 für den FC so wichtig macht. All das ausgerechnet beim Bundesliga-Heimdebüt in seiner …",
-   "clubs": [
-    1635,
-    65
    ],
    "transfer": false
   }
