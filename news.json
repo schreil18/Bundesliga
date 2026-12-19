@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:39:13Z",
+ "updated": "2026-12-19T15:49:41Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,99 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-borussia-dortmund,audiostream-rb-leipzig-gegen-borussia-dortmund-112.html",
+   "title": "Live hören: RB Leipzig gegen Borussia Dortmund - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-borussia-dortmund,audiostream-rb-leipzig-gegen-borussia-dortmund-112.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T17:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 18:30 Uhr. Borussia Dortmund spielt in Leipzig. Reporter: Jan Günther",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/live-elversbergs-antwort-durch-onyeka-uzun-scheitert-knapp-fca-drueckt-1281593/artikel",
+   "title": "LIVE! Elversbergs Antwort durch Onyeka - Uzun scheitert knapp - FCA drückt",
+   "link": "https://www.kicker.de/live-elversbergs-antwort-durch-onyeka-uzun-scheitert-knapp-fca-drueckt-1281593/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T15:19:08Z",
+   "teaser": "Die letzte Samstagskonferenz des Jahres steht an. Zwischen Leverkusen und Frankfurt kommt es zum Duell zweier Teams mit Europa-Ambitionen. Zudem treffen die Tabellennachbarn Mainz und Köln aufeinander, während der HSV nach die …",
+   "clubs": [
+    6,
+    91,
+    81,
+    95,
+    65,
+    100,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/bayer-leverkusen-gegen-eintracht-frankfurt,audiostream-bayer-leverkusen-gegen-eintracht-frankfurt-108.html",
+   "title": "Live hören: Bayer Leverkusen gegen Eintracht Frankfurt - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/bayer-leverkusen-gegen-eintracht-frankfurt,audiostream-bayer-leverkusen-gegen-eintracht-frankfurt-108.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T14:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 15:30 Uhr. Eintracht Frankfurt spielt in Leverkusen. Reporter: Christian Schulze",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-hamburger-sv,audiostream-sv-07-elversberg-gegen-hamburger-sv-104.html",
+   "title": "Live hören: SV 07 Elversberg gegen Hamburger SV - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-hamburger-sv,audiostream-sv-07-elversberg-gegen-hamburger-sv-104.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T14:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 15:30 Uhr. Hamburger SV spielt in Elversberg. Sven Roland",
+   "clubs": [
+    100,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/1-fsv-mainz-05-gegen-1-fc-koeln,audiostream-1-fsv-mainz-05-gegen-1-fc-koeln-106.html",
+   "title": "Live hören: 1. FSV Mainz 05 gegen 1. FC Köln - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/1-fsv-mainz-05-gegen-1-fc-koeln,audiostream-1-fsv-mainz-05-gegen-1-fc-koeln-106.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T14:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 15:30 Uhr. 1. FC Köln spielt in Mainz. Reporter: Detlev Lindner",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-sc-paderborn-07,audiostream-fc-augsburg-gegen-sc-paderborn-07-100.html",
+   "title": "Live hören: FC Augsburg gegen SC Paderborn 07 - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-sc-paderborn-07,audiostream-fc-augsburg-gegen-sc-paderborn-07-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T14:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 15:30 Uhr. SC Paderborn 07 spielt in Augsburg. Reporter: Uli Knapp",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/14-spieltag-die-konferenz,audiostream-14-spieltag-die-konferenz-140.html",
+   "title": "Live hören: Die Konferenz - 14. Spieltag | Fußball Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/14-spieltag-die-konferenz,audiostream-14-spieltag-die-konferenz-140.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T14:10:00Z",
+   "teaser": "Bundesliga live - alle Spiele am 19.12.2026 um 15:30 Uhr in der Konferenz.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/als-haaland-upamecano-auf-den-boden-schickte-1282331/video",
    "title": "Als Haaland Upamecano auf den Boden schickte",
@@ -37,6 +130,34 @@
    "teaser": "Werder-Trainer Daniel Thioune bleibt realistisch und weiß, dass sich seine Mannschaft noch in einem Entwicklungsprozess befindet. Das erste Ziel sind 40 Punkte, träumen darf man aber trotzdem.",
    "clubs": [
     134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/liveticker",
+   "title": "Ab 18.30 Uhr live - Leipzig fordert Spitzenreiter Dortmund",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-19T09:53:41Z",
+   "teaser": "Im Topspiel am Samstagabend tritt Tabellenführer Borussia Dortmund bei RB Leipzig an.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4206/",
+   "title": "Jetzt live - Leverkusen führt gegen die SGE, Köln hält den Anschluss",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4206/",
+   "source": "Sportschau",
+   "published": "2026-12-19T09:52:46Z",
+   "teaser": "Bayer Leverkusen führt in der Bundesliga nach einer sehenswerten Kombination gegen Frankfurt. Köln kommt durch El Mala zum Anschluss in Mainz.",
+   "clubs": [
+    6,
+    91,
+    81,
+    65
    ],
    "transfer": false
   },
@@ -154,6 +275,19 @@
    "transfer": false
   },
   {
+   "id": "https://www.sportschau.de/fussball/bundesliga/spieltag/bayerns-trainer-kompany-wir-haben-totalen-professionalismus-gesehen,interview-bundesliga-kompany-100.html",
+   "title": "Bayerns Trainer Kompany - \"Wir haben in Ruhe gearbeitet\"",
+   "link": "https://www.sportschau.de/fussball/bundesliga/spieltag/bayerns-trainer-kompany-wir-haben-totalen-professionalismus-gesehen,interview-bundesliga-kompany-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T22:59:43Z",
+   "teaser": "Nach dem Befreiungsschlag gegen Werder Bremen äußert sich Bayern-Coach Vincent Kompany zur Partie im Interview.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
    "title": "Mit Kahns Patzer fängt alles an: Bremens Meisterstück in München",
    "link": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
@@ -175,6 +309,18 @@
    "clubs": [
     6,
     91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-boss-max-eberl-eine-sehr-intensive-abschlussphase,video-schalte-max-eberl-bayern-muenchen-100.html",
+   "title": "Bayern-Boss Max Eberl - \"2026 war ein sehr intensives Jahr\"",
+   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-boss-max-eberl-eine-sehr-intensive-abschlussphase,video-schalte-max-eberl-bayern-muenchen-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T22:49:13Z",
+   "teaser": "Der FC Bayern steckt in einer unsicheren Phase, geplagt von Verletzungssorgen. Nach dem letzten Spiel vor der Winterpause äußert sich Max Eberl im Sportschau-Interview zur Situation.",
+   "clubs": [
+    40
    ],
    "transfer": false
   },
@@ -394,6 +540,19 @@
    "clubs": [
     40,
     134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-ohne-den-besten-mittelfeldspieler-der-liga-in-leipzig-100.html",
+   "title": "BVB ohne den \"besten Mittelfeldspieler der Liga\" in Leipzig",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-ohne-den-besten-mittelfeldspieler-der-liga-in-leipzig-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T12:51:00Z",
+   "teaser": "Schwere Auswärtsaufgabe für den BVB. Im Topspiel geht's bei RB Leipzig zur Sache. Ohne den \"besten Mittelfeldspieler der Liga\".",
+   "clubs": [
+    7,
+    1635
    ],
    "transfer": false
   },
@@ -2376,159 +2535,6 @@
    "clubs": [
     100,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schalkes-12-mann-traumhaft-gekleidet-1279246/video",
-   "title": "Schalkes 12. Mann traumhaft gekleidet",
-   "link": "https://www.kicker.de/schalkes-12-mann-traumhaft-gekleidet-1279246/video",
-   "source": "kicker",
-   "published": "2026-12-11T23:01:00Z",
-   "teaser": "Der zwölfte Mann bekommt ein ganz besonderes Trikot. Die Fans des FC Schalke sind schon öfter mit der einen oder anderen ikonischen Choreo aufgefallen, doch eine bleibt dabei besonders in Erinnerung.",
-   "clubs": [
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schalke-und-das-zweite-fussballwunder-muslic-will-elgert-nicht-enttaeuschen-1280281/artikel",
-   "title": "Schalke und das \"zweite Fußballwunder\": Muslic will Elgert nicht enttäuschen",
-   "link": "https://www.kicker.de/schalke-und-das-zweite-fussballwunder-muslic-will-elgert-nicht-enttaeuschen-1280281/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T22:52:40Z",
-   "teaser": "Exakt drei Monate hat der FC Schalke 04 auf seinen zweiten Saisonsieg warten müssen. Im Anschluss an das 3:1 beim Hamburger SV war die Erleichterung im Lager der Königsblauen groß.",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-schalker-fuehrungsspieler-haben-ein-zeichen-gesetzt-1280282/video",
-   "title": "\"Die Schalker Führungsspieler haben ein Zeichen gesetzt\"",
-   "link": "https://www.kicker.de/die-schalker-fuehrungsspieler-haben-ein-zeichen-gesetzt-1280282/video",
-   "source": "kicker",
-   "published": "2026-12-11T21:53:55Z",
-   "teaser": "Dem FC Schalke 04 ist mit dem 3:1-Auswärtssieg in Hamburg ein großer Befreiungsschlag gelungen. Reporter Sebastian Wolff erklärt, warum ausgerechnet die zuvor stark kritisierten Führungsspieler ausschlaggebend waren.",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
-   "title": "Werder-Profi Deman fällt bis Jahresende aus",
-   "link": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-11T21:03:39Z",
-   "teaser": "Erst kamen die Schmerzen im Fuß, dann noch ein Infekt: Olivier Deman ist schon seit Tagen nicht fit. Vor dem Leverkusen-Spiel fällt Werder nun eine Entscheidung.",
-   "clubs": [
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/arthur-das-bayer-vorspielen-und-die-werder-zukunft-1280189/artikel",
-   "title": "Arthur, das Bayer-Vorspielen - und die Werder-Zukunft?",
-   "link": "https://www.kicker.de/arthur-das-bayer-vorspielen-und-die-werder-zukunft-1280189/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T20:12:33Z",
-   "teaser": "Leverkusens Leihgabe Arthur ist wieder fit und kehrt zurück in die Werder-Startelf - wo trotzdem ein weiterer Außenverteidiger vorerst ausfällt. Der Brasilianer indes hat in Bremen voll eingeschlagen, womit eine Rückkehr zu seinem …",
-   "clubs": [
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zehn-punkte-verschenkt-gladbachs-katastrophale-schlussphasen-bilanz-1280155/artikel",
-   "title": "Zehn Punkte verschenkt: Gladbachs katastrophale Schlussphasen-Bilanz",
-   "link": "https://www.kicker.de/zehn-punkte-verschenkt-gladbachs-katastrophale-schlussphasen-bilanz-1280155/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T20:09:07Z",
-   "teaser": "Dass Borussia Mönchengladbach in den vergangenen Wochen gezeigt hat, auch mit Top-Teams wie Dortmund oder Leverkusen mithalten zu können, ist der Mannschaft nicht abzusprechen. Über 90 Minuten bekommen es die Fohlen allerdings nicht auf …",
-   "clubs": [
-    7,
-    6,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/undav-antwortet-spoettisch-auf-matthaeus-kritik-endlich-weiss-ich-woran-es-liegt-1280215/artikel",
-   "title": "Undav antwortet spöttisch auf Matthäus-Kritik: \"Endlich weiß ich, woran es liegt\"",
-   "link": "https://www.kicker.de/undav-antwortet-spoettisch-auf-matthaeus-kritik-endlich-weiss-ich-woran-es-liegt-1280215/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T17:51:36Z",
-   "teaser": "In einem am Freitag veröffentlichten kicker-Interview hat Lothar Matthäus das Auftreten von Deniz Undav gerügt. Wenige Stunden später reagierte der VfB-Kapitän auf die Kritik des Rekordnationalspielers.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bayerns-naechstes-fragezeichen-fehlt-olise-bei-der-wiedergutmachung-1280185/artikel",
-   "title": "Bayerns nächstes Fragezeichen: Fehlt Olise bei der Wiedergutmachung?",
-   "link": "https://www.kicker.de/bayerns-naechstes-fragezeichen-fehlt-olise-bei-der-wiedergutmachung-1280185/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T15:16:00Z",
-   "teaser": "Am Sonntag geht es für den FC Bayern darum, sich bei der TSG Hoffenheim für die Königsklassen-Blamage gegen Slavia Prag zu rehabilitieren. Ob Michael Olise bei der Wiedergutmachung helfen kann, ist allerdings fraglich.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kabinen-drama-und-kapitaens-frage-bei-undav-die-gruende-fuer-die-vfb-krise-1280177/video",
-   "title": "Kabinen-Drama und Kapitäns-Frage bei Undav: Die Gründe für die VfB-Krise",
-   "link": "https://www.kicker.de/kabinen-drama-und-kapitaens-frage-bei-undav-die-gruende-fuer-die-vfb-krise-1280177/video",
-   "source": "kicker",
-   "published": "2026-12-11T14:59:02Z",
-   "teaser": "Beim VfB Stuttgart wird es ungemütlich kurz vor der Winterpause. In unserer neuen Folge \"Was geht, Bundesliga?\" sprechen wir mit Stuttgart-Experte George Moissidis über die Gründe der Krise, falsche Entscheidungen und die Auswirkungen auf …",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/demichelis-will-el-mala-mit-einem-startelf-debuetanten-stoppen-1280169/artikel",
-   "title": "Demichelis will El Mala mit einem Startelf-Debütanten stoppen",
-   "link": "https://www.kicker.de/demichelis-will-el-mala-mit-einem-startelf-debuetanten-stoppen-1280169/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T14:54:55Z",
-   "teaser": "Wegen zweier Ausfälle in der Innenverteidigung muss Leipzigs Trainer Martin Demichelis improvisieren - und wird beim Gastspiel in Köln einen Startelf-Debütanten ins Rennen schicken.",
-   "clubs": [
-    1635,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/werder-vor-dem-jahresausklang-wir-schwimmen-zwischen-den-welten-1280166/artikel",
-   "title": "Werder vor dem Jahresausklang: \"Wir schwimmen zwischen den Welten\"",
-   "link": "https://www.kicker.de/werder-vor-dem-jahresausklang-wir-schwimmen-zwischen-den-welten-1280166/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T14:35:00Z",
-   "teaser": "Dritter gegen Sechster - in Bremen steigt gegen Leverkusen das Topspiel dieses 13. Bundesliga-Spieltags: Wo steht Werder rund um die beiden letzten Partien in 2026?",
-   "clubs": [
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wagner-ueber-koelner-stimmungs-achterbahn-das-kennen-wir-1280165/video",
-   "title": "Wagner über Kölner Stimmungs-Achterbahn: \"Das kennen wir\"",
-   "link": "https://www.kicker.de/wagner-ueber-koelner-stimmungs-achterbahn-das-kennen-wir-1280165/video",
-   "source": "kicker",
-   "published": "2026-12-11T14:08:46Z",
-   "teaser": "In Köln werden nach Niederlagen schnell kritische Stimmen spürbar und nach Siegen genauso schnell euphorische. Wie es René Wagner aktuell verspürt erklärte der Effzeh-Trainer auf der Pressekonferenz.",
-   "clubs": [
-    65
    ],
    "transfer": false
   }
