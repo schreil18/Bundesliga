@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:49:41Z",
+ "updated": "2026-12-19T19:44:45Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,147 @@
  ],
  "items": [
   {
+   "id": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+   "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
+   "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T19:40:51Z",
+   "teaser": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst den inoffiziellen Titel des Wintermeisters.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fuer-den-winter-rolfes-schliesst-tillman-wechsel-aus-1282654/artikel",
+   "title": "Für den Winter: Rolfes schließt Tillman-Wechsel aus",
+   "link": "https://www.kicker.de/fuer-den-winter-rolfes-schliesst-tillman-wechsel-aus-1282654/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T19:33:09Z",
+   "teaser": "Dass Malik Tillman in Leverkusen nicht glücklich ist, ist bekannt. Deshalb würde der US-Nationalspieler bei einem passenden Angebot im Winter wechseln. Doch Leverkusens Manager Simon Rolfes schließt einen Abgang des Mittelfeldakteurs im …",
+   "clubs": [
+    6
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/tabellenfuehrung-weg-neun-dortmunder-verlieren-in-leipzig-1281586/artikel",
+   "title": "Tabellenführung weg: Neun Dortmunder verlieren in Leipzig",
+   "link": "https://www.kicker.de/tabellenfuehrung-weg-neun-dortmunder-verlieren-in-leipzig-1281586/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T19:23:38Z",
+   "teaser": "RB Leipzig war im Topspiel am Samstagabend durch einen frühen Treffer schnell in der Spur und profitierte obendrein von einem Platzverweis gegen Dortmund. Nach dem Wechsel dezimierte sich der BVB erneut und RB feierte einen verdienten …",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gouweleeuws-emotionales-karriereende-beim-fca-man-kann-sich-darauf-nicht-vorbereiten-1282634/artikel",
+   "title": "Gouweleeuws emotionales Karriereende beim FCA: \"Man kann sich darauf nicht vorbereiten\"",
+   "link": "https://www.kicker.de/gouweleeuws-emotionales-karriereende-beim-fca-man-kann-sich-darauf-nicht-vorbereiten-1282634/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T19:05:26Z",
+   "teaser": "Kapitän, Rekord-Niederländer und Rekordspieler des FCA in der Bundesliga: Jeffrey Gouweleeuw hat in Augsburg große Fußstapfen hinterlassen. Seinen letzten Auftritt im Trikot der Fuggerstädter krönt er mit einem Sieg - und wird danach …",
+   "clubs": [
+    95
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/huetter-bedient-das-geht-gar-nicht-dass-man-den-elfmeter-gibt-1282609/artikel",
+   "title": "Hütter bedient: \"Das geht gar nicht, dass man den Elfmeter gibt\"",
+   "link": "https://www.kicker.de/huetter-bedient-das-geht-gar-nicht-dass-man-den-elfmeter-gibt-1282609/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T18:31:49Z",
+   "teaser": "Nach einer ausgeglichenen Partie, in der Eintracht Frankfurt in Leverkusen in Sachen Spielanteilen gut dabei war, kassierte die SGE am Ende die achte Pleite gegen die Werkself in der Bundesliga in Folge. Anschließend haderten die Hessen …",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/elf-jahre-die-knochen-fuer-den-fca-hingehalten-es-sind-traenen-geflossen-1282649/video",
+   "title": "Elf Jahre die Knochen für den FCA hingehalten: \"Es sind Tränen geflossen\"",
+   "link": "https://www.kicker.de/elf-jahre-die-knochen-fuer-den-fca-hingehalten-es-sind-traenen-geflossen-1282649/video",
+   "source": "kicker",
+   "published": "2026-12-19T18:28:08Z",
+   "teaser": "Beim Heimerfolg gegen Paderborn feiert der FC Augsburg einen erfolgreichen Jahresabschluss und verabschiedet Abwehr-Chef Jeffrey Gouweleeu. kicker-Reporter Mario Krischel berichtet.",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/mintzlaff-ueber-gadou-sicherlich-eine-fehleinschaetzung-1282635/artikel",
+   "title": "Mintzlaff über Gadou: \"Sicherlich eine Fehleinschätzung\"",
+   "link": "https://www.kicker.de/mintzlaff-ueber-gadou-sicherlich-eine-fehleinschaetzung-1282635/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T18:09:34Z",
+   "teaser": "Seit diesem Sommer spielt Joane Gadou bei Borussia Dortmund und hat seinen Marktwert dabei ordentlich nach oben geschraubt. Im RB-Kosmos rutschte der Franzose durch die Maschen, was Aufsichtsratschef Oliver Mintzlaff ärgert.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+   "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
+   "link": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T17:42:51Z",
+   "teaser": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/zieler-man-hat-gesehen-was-ich-imstande-bin-zu-leisten-1282612/artikel",
+   "title": "Zieler: \"Man hat gesehen, was ich imstande bin zu leisten\"",
+   "link": "https://www.kicker.de/zieler-man-hat-gesehen-was-ich-imstande-bin-zu-leisten-1282612/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T17:42:03Z",
+   "teaser": "Ron-Robert Zieler hat nach seiner Gala-Vorstellung gegen Leipzig erneut geglänzt und dem 1. FC Köln ein Unentschieden in Mainz festgehalten. Der Oldie genießt es - und gibt das Ziel für 2027 vor.",
+   "clubs": [
+    1635,
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
+   "title": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T17:29:30Z",
+   "teaser": "Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
+   "clubs": [
+    100,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+   "title": "Bundesliga: FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn",
+   "link": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T17:19:25Z",
+   "teaser": "Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-borussia-dortmund,audiostream-rb-leipzig-gegen-borussia-dortmund-112.html",
    "title": "Live hören: RB Leipzig gegen Borussia Dortmund - Bundesliga",
    "link": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-borussia-dortmund,audiostream-rb-leipzig-gegen-borussia-dortmund-112.html",
@@ -25,6 +166,19 @@
    "clubs": [
     7,
     1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
+   "title": "Bayer Leverkusen setzt Siegesserie fort",
+   "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
+   "source": "Sportschau",
+   "published": "2026-12-19T16:28:22Z",
+   "teaser": "Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
+   "clubs": [
+    6,
+    91
    ],
    "transfer": false
   },
@@ -2381,160 +2535,6 @@
    "clubs": [
     1635,
     65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-prinzip-ketchup-flasche-dortmunds-neue-starke-waffe-1280494/video",
-   "title": "Das Prinzip Ketchup-Flasche: Dortmunds neue \"starke Waffe\"",
-   "link": "https://www.kicker.de/das-prinzip-ketchup-flasche-dortmunds-neue-starke-waffe-1280494/video",
-   "source": "kicker",
-   "published": "2026-12-12T18:22:06Z",
-   "teaser": "Gegen den FC Augsburg konnte Borussia Dortmund vier Standard-Tore in einer Halbzeit erzielen. Eine Waffe, die für den BVB noch sehr wichtig werden kann. kicker-Reporter Patrick Kleinmann berichtet aus Dortmund.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schlotterbeck-dortmund-noch-nicht-der-primus-aber-unser-kader-wird-noch-besser-1280466/artikel",
-   "title": "Schlotterbeck: Dortmund noch nicht der Primus, aber \"unser Kader wird noch besser\"",
-   "link": "https://www.kicker.de/schlotterbeck-dortmund-noch-nicht-der-primus-aber-unser-kader-wird-noch-besser-1280466/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T18:02:49Z",
-   "teaser": "Der BVB hat durch den 4:2-Sieg gegen Augsburg die Tabellenführung verteidigt. Dass die zweite Halbzeit dabei erneut ziemlich schwach ausfiel, lag für Kapitän Nico Schlotterbeck an der Dortmunder Müdigkeit. Der Innenverteidiger freut sich …",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kovac-ueber-die-vier-standard-tore-es-ist-nicht-zu-erklaeren-1280483/video",
-   "title": "Kovac über die vier Standard-Tore: \"Es ist nicht zu erklären\"",
-   "link": "https://www.kicker.de/kovac-ueber-die-vier-standard-tore-es-ist-nicht-zu-erklaeren-1280483/video",
-   "source": "kicker",
-   "published": "2026-12-12T17:55:24Z",
-   "teaser": "BVB-Coach Niko Kovac spricht nach dem Sieg gegen Augsburg über die vier Tore in der ersten Halbzeit und die Schwächephase in Halbzeit Zwei.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bayern-wohl-ohne-olise-michael-hat-mit-vielen-vielen-schmerzen-gespielt-1280308/artikel",
-   "title": "Bayern wohl ohne Olise: \"Michael hat mit vielen, vielen Schmerzen gespielt\"",
-   "link": "https://www.kicker.de/bayern-wohl-ohne-olise-michael-hat-mit-vielen-vielen-schmerzen-gespielt-1280308/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T17:16:13Z",
-   "teaser": "In Sinsheim wird der FC Bayern vermutlich auf Michael Olise verzichten müssen. Serge Gnabry steht hingegen vor der Rückkehr.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/urbig-fehlt-bayern-auch-gegen-hoffenheim-1280461/artikel",
-   "title": "Urbig fehlt Bayern auch gegen Hoffenheim",
-   "link": "https://www.kicker.de/urbig-fehlt-bayern-auch-gegen-hoffenheim-1280461/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T17:10:14Z",
-   "teaser": "Der FC Bayern muss auch am Sonntagnachmittag auf Jonas Urbig verzichten. Der Torhüter ist nach seiner Schädelprellung noch nicht vollständig genesen.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/ndr/hsv-trainer-polzin-nach-dem-schalke-debakel-total-inakzeptabel,hsv-2536.html",
-   "title": "Bundesliga: HSV-Trainer Merlin Polzin nach Schalke-Pleite sauer",
-   "link": "https://www.sportschau.de/regional/ndr/hsv-trainer-polzin-nach-dem-schalke-debakel-total-inakzeptabel,hsv-2536.html",
-   "source": "Sportschau",
-   "published": "2026-12-12T10:38:23Z",
-   "teaser": "Nach dem frühen Schalker Doppelschlag geht Hamburgs Coach mit seinen Spielern hart ins Gericht - und kündigt Konsequenzen an.",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-lebt-glaubt-und-trifft-wieder-100.html",
-   "title": "Schalke lebt, glaubt und trifft wieder",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-lebt-glaubt-und-trifft-wieder-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-12T10:12:37Z",
-   "teaser": "Schalke löst mit dem Sieg in Hamburg viele lästige Probleme. Nun spitzt sich alles zu auf das letzte Spiel des Jahres.",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-erleichtert-so-ein-spiel-haben-uns-heute-wenige-zugetraut-1280305/video",
-   "title": "Muslic erleichtert: \"So ein Spiel haben uns heute wenige zugetraut\"",
-   "link": "https://www.kicker.de/muslic-erleichtert-so-ein-spiel-haben-uns-heute-wenige-zugetraut-1280305/video",
-   "source": "kicker",
-   "published": "2026-12-12T08:07:47Z",
-   "teaser": "Mit 3:1 setzt sich der FC Schalke 04 gegen den HSV durch und feiert im Keller der Bundesliga einen enorm wichtigen Sieg. Trainer Miron Muslic gibt sich nach Abpfiff erleichtert, insbesondere weil Schalke schon im Revierderby gute Ansätze …",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nicht-nur-eine-frage-des-tempos-dortmund-sucht-die-offensive-durchschlagskraft-1280106/artikel",
-   "title": "Nicht nur eine Frage des Tempos: Dortmund sucht die offensive Durchschlagskraft",
-   "link": "https://www.kicker.de/nicht-nur-eine-frage-des-tempos-dortmund-sucht-die-offensive-durchschlagskraft-1280106/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T08:00:06Z",
-   "teaser": "Viel Dominanz, wenig Gefahr: Die erste Hälfte von Borussia Dortmund gegen Inter Mailand offenbarte Probleme in der Entstehung von Torchancen. Auch, weil wichtige Kreative fehlen.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/traum-freistoss-inklusive-als-alcacer-per-dreierpack-den-fca-zerlegte-1201421/video",
-   "title": "Traum-Freistoß inklusive: Als Alcacer per Dreierpack den FCA zerlegte",
-   "link": "https://www.kicker.de/traum-freistoss-inklusive-als-alcacer-per-dreierpack-den-fca-zerlegte-1201421/video",
-   "source": "kicker",
-   "published": "2026-12-12T07:25:31Z",
-   "teaser": "Als Paco Alcacer am 7. Spieltag der Saison 2018/19 den Dortmunder Rasen betritt, konnte noch niemand ahnen, was für ein Spektakel folgen sollte. Nach einer Stunde führt der Gast aus Augsburg noch mit 1:0, am Ende steht ein 4:3 für den BVB …",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-borussia-moenchengladbach-gegen-eintracht-frankfurt-live-im-tv-und-stream-1279599/artikel",
-   "title": "Wer überträgt Borussia Mönchengladbach gegen Eintracht Frankfurt live im TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-borussia-moenchengladbach-gegen-eintracht-frankfurt-live-im-tv-und-stream-1279599/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T05:00:00Z",
-   "teaser": "Im Samstagabendspiel des 13. Spieltags begegnen sich Borussia Mönchengladbach und Eintracht Frankfurt. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/die-sportschau-vom-freitag-mit-bayern-gegen-koeln,sportschau-am-freitag-re-live-1112-100.html",
-   "title": "Die Sportschau am Freitag in voller Länge",
-   "link": "https://www.sportschau.de/fussball/die-sportschau-vom-freitag-mit-bayern-gegen-koeln,sportschau-am-freitag-re-live-1112-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-11T23:07:37Z",
-   "teaser": "Sehen Sie hier die Sportschau am Freitag mit den Highlights vom Spiel Hamburger SV gegen Schalke 04, der 2. Bundesliga und der Frauen-Bundesliga.",
-   "clubs": [
-    100,
-    9
    ],
    "transfer": false
   }
