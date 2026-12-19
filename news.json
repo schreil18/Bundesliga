@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:56:52Z",
+ "updated": "2026-12-19T10:39:13Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,94 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/als-haaland-upamecano-auf-den-boden-schickte-1282331/video",
+   "title": "Als Haaland Upamecano auf den Boden schickte",
+   "link": "https://www.kicker.de/als-haaland-upamecano-auf-den-boden-schickte-1282331/video",
+   "source": "kicker",
+   "published": "2026-12-19T10:37:13Z",
+   "teaser": "Im Pokalfinale der Saison 2020/21 standen sich Borussia Dortmund und RB Leipzig gegenüber. Die BVB-Offensive rund um Erling Haaland und Jadon Sancho blühte auf und verwies RB in seine Schranken.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/thioune-uebers-traeumen-waren-mit-einem-bein-in-der-zweiten-liga-1282504/video",
+   "title": "Thioune übers Träumen: \"Waren mit einem Bein in der zweiten Liga\"",
+   "link": "https://www.kicker.de/thioune-uebers-traeumen-waren-mit-einem-bein-in-der-zweiten-liga-1282504/video",
+   "source": "kicker",
+   "published": "2026-12-19T10:23:05Z",
+   "teaser": "Werder-Trainer Daniel Thioune bleibt realistisch und weiß, dass sich seine Mannschaft noch in einem Entwicklungsprozess befindet. Das erste Ziel sind 40 Punkte, träumen darf man aber trotzdem.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-liebe-zum-spiel-vereint-da-costa-setzt-sich-zum-enttaeuschten-hector-1281999/video",
+   "title": "Die Liebe zum Spiel vereint: Da Costa setzt sich zum enttäuschten Hector",
+   "link": "https://www.kicker.de/die-liebe-zum-spiel-vereint-da-costa-setzt-sich-zum-enttaeuschten-hector-1281999/video",
+   "source": "kicker",
+   "published": "2026-12-19T08:55:20Z",
+   "teaser": "Am 28. Spieltag der Saison 2020/21 kam es in Köln zu einem Duell zweier Abstiegskandidaten. Dies entschied Mainz dank eines späten Tors für sich. Viel mehr in Erinnerung als das 3:2 blieb aber eine Szene nach Abpfiff: Danny da Costa setzte …",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/vorzeitige-bescherung-hsv-verlaengert-mit-costa-1282462/artikel",
+   "title": "Vorzeitige Bescherung: HSV verlängert mit Costa",
+   "link": "https://www.kicker.de/vorzeitige-bescherung-hsv-verlaengert-mit-costa-1282462/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T08:00:00Z",
+   "teaser": "Am Samstagnachmittag tritt der Hamburger SV zum Jahreskehraus bei der SV Elversberg an, bereits am frühen Morgen verkündete der Vorjahres-Aufsteiger die Vertragsverlängerung mit Sportdirektor Claus Costa. Das neue Arbeitspapier ist wie das …",
+   "clubs": [
+    100,
+    198
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/luxus-und-problem-gladbachs-neue-kaderbreite-1282334/artikel",
+   "title": "Luxus und Problem: Gladbachs neue Kaderbreite",
+   "link": "https://www.kicker.de/luxus-und-problem-gladbachs-neue-kaderbreite-1282334/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T07:57:21Z",
+   "teaser": "Lange Zeit war Borussia Mönchengladbach personell schwer gebeutelt, gegen Ende des Jahres ist der Trainingsplatz gut gefüllt. Alexander Blessin freut sich über die vielen Optionen - doch auf Dauer ist der Kader zu groß.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/rekorde-rekorde-ein-19-sieg-fuer-die-ewigkeit-1281129/video",
+   "title": "Rekorde, Rekorde: Ein 19. Sieg für die Ewigkeit",
+   "link": "https://www.kicker.de/rekorde-rekorde-ein-19-sieg-fuer-die-ewigkeit-1281129/video",
+   "source": "kicker",
+   "published": "2026-12-19T07:02:58Z",
+   "teaser": "Im März 2014 schrieb der FC Bayern einmal mehr Bundesliga-Geschichte - mit gleich mehreren Rekorden.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel",
+   "title": "Wer überträgt RB Leipzig gegen den BVB heute live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T06:00:00Z",
+   "teaser": "Im Samstagabendspiel der Bundesliga duellieren sich Borussia Dortmund und RB Leipzig. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/andere-kragenweite-werder-kann-nicht-mithalten-darf-aber-trotzdem-traeumen-1282470/video",
    "title": "\"Andere Kragenweite\": Werder kann nicht mithalten - darf aber trotzdem träumen",
@@ -37,6 +125,18 @@
    "teaser": "Vincent Kompany nimmt sich nach dem 2:0-Sieg gegen Werder Bremen Zeit, um Worte für die turbulente Hinrunde des Rekordmeisters zu finden. Er lobt den Zusammenhalt im Verein.",
    "clubs": [
     40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kompany-erzaehlt-von-krankenhaus-am-ersten-tag-standen-30-leute-da-1282466/video",
+   "title": "Kompany erzählt von Krankenhaus: \"Am ersten Tag standen 30 Leute da\"",
+   "link": "https://www.kicker.de/kompany-erzaehlt-von-krankenhaus-am-ersten-tag-standen-30-leute-da-1282466/video",
+   "source": "kicker",
+   "published": "2026-12-18T23:18:10Z",
+   "teaser": "Vincent Kompany nimmt sich nach dem 2:0-Sieg gegen Werder Bremen Zeit, um Worte für die turbulente Hinrunde des Rekordmeisters zu finden. Er lobt den Zusammenhalt im Verein.",
+   "clubs": [
     134
    ],
    "transfer": false
@@ -103,6 +203,19 @@
     134
    ],
    "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/gnabry-davies-und-co-was-die-rueckkehrer-den-bayern-bringen-1282456/video",
+   "title": "Gnabry, Davies und Co.: Was die Rückkehrer den Bayern bringen",
+   "link": "https://www.kicker.de/gnabry-davies-und-co-was-die-rueckkehrer-den-bayern-bringen-1282456/video",
+   "source": "kicker",
+   "published": "2026-12-18T22:27:01Z",
+   "teaser": "Mario Krischel berichtet aus München von einem FC Bayern, der sich nach der Verletzungsmisere Stück für Stück erholt. Gegen Bremen zeigten die personell verstärkten Bayern ein verbessertes Gesicht.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": true
   },
   {
    "id": "https://www.kicker.de/fan-protest-in-muenchen-uebernehmt-verantwortung-1282436/artikel",
@@ -2416,117 +2529,6 @@
    "teaser": "In Köln werden nach Niederlagen schnell kritische Stimmen spürbar und nach Siegen genauso schnell euphorische. Wie es René Wagner aktuell verspürt erklärte der Effzeh-Trainer auf der Pressekonferenz.",
    "clubs": [
     65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/video/als-sich-union-gegen-stuttgart-in-die-bundesliga-mauerte,historie-union-berlin-vfb-stuttgart-100.html",
-   "title": "Als Stuttgarts Abstieg Unions Aufstieg bedeutete",
-   "link": "https://www.sportschau.de/video/als-sich-union-gegen-stuttgart-in-die-bundesliga-mauerte,historie-union-berlin-vfb-stuttgart-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-11T13:53:04Z",
-   "teaser": "Der VfB Stuttgart und Union Berlin treffen in der Bundesliga am 13. Spieltag aufeinander und blicken auf eine hitzige Relegation in der Saison 2019 zurück.",
-   "clubs": [
-    16,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/matthaeus-mit-harter-kritik-am-vfb-und-undav-1280136/video",
-   "title": "Matthäus mit harter Kritik am VfB und Undav",
-   "link": "https://www.kicker.de/matthaeus-mit-harter-kritik-am-vfb-und-undav-1280136/video",
-   "source": "kicker",
-   "published": "2026-12-11T13:24:46Z",
-   "teaser": "Lothar Matthäus sprach im Interview mit dem kicker über die aktuelle Situation beim VfB Stuttgart und dessen Kapitän Deniz Undav.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-verletzungen-beim-bvb-manes-chance-birgt-ein-risiko-100.html",
-   "title": "Verletzungen beim BVB - Manes Chance birgt ein Risiko",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-verletzungen-beim-bvb-manes-chance-birgt-ein-risiko-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-11T13:22:00Z",
-   "teaser": "Der BVB hat personelle Probleme. Filippo Manes überzeugende Leistungen sind daher Gold wert. Aber auch da gibt es ein Problem.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel",
-   "title": "\"Etwas, das ihn stört\": Köln-Kapitän Schwäbe ist weiter fraglich",
-   "link": "https://www.kicker.de/etwas-das-ihn-stoert-koeln-kapitaen-schwaebe-ist-weiter-fraglich-1280134/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T13:14:00Z",
-   "teaser": "Seit zwei Wochen wird Torhüter Marvin Schwäbe von Rückenproblemen geplagt. Die sind auch vor dem Heimspiel gegen RB Leipzig noch nicht vollends überwunden.",
-   "clubs": [
-    1635,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/naechster-ausfall-in-der-vfb-abwehr-fuer-hendriks-ist-das-jahr-gelaufen-1280137/artikel",
-   "title": "Nächster Ausfall in der VfB-Abwehr: Für Hendriks ist das Jahr gelaufen",
-   "link": "https://www.kicker.de/naechster-ausfall-in-der-vfb-abwehr-fuer-hendriks-ist-das-jahr-gelaufen-1280137/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T13:10:53Z",
-   "teaser": "Die Niederlage in der Champions League gegen Lille OSC tat nicht nur aufgrund der sportlichen Situation weh. Mit Ramon Hendriks beklagt der VfB Stuttgart einen weiteren Ausfall in der Defensive.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/matthaeus-leidet-mit-gladbach-will-gar-nicht-an-einen-abstieg-denken-1280148/video",
-   "title": "Matthäus leidet mit Gladbach: \"Will gar nicht an einen Abstieg denken\"",
-   "link": "https://www.kicker.de/matthaeus-leidet-mit-gladbach-will-gar-nicht-an-einen-abstieg-denken-1280148/video",
-   "source": "kicker",
-   "published": "2026-12-11T13:07:02Z",
-   "teaser": "Borussia Mönchengladbach ist diese Saison in akuter Abstiegsnot. Weltmeister Lothar Matthäus leidet mit seinem Ex-Verein mit.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel",
-   "title": "Das ist dran an den Bayern-Gerüchten um Lewandowski und Choupo-Moting",
-   "link": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel",
-   "source": "kicker",
-   "published": "2026-12-11T12:47:40Z",
-   "teaser": "Reagiert der FC Bayern auf die Verletzungsmisere mit Januar-Transfers oder nicht? Gibt er im Gegenteil sogar Spieler ab, die nicht zum Zug kommen? Der kicker gibt einen kleinen Überblick.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
-   "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
-   "link": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-11T12:08:02Z",
-   "teaser": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wir-waren-in-der-falle-hellmann-zum-eintracht-jahr-2026-1279201/video",
-   "title": "\"Wir waren in der Falle\": Hellmann zum Eintracht-Jahr 2026",
-   "link": "https://www.kicker.de/wir-waren-in-der-falle-hellmann-zum-eintracht-jahr-2026-1279201/video",
-   "source": "kicker",
-   "published": "2026-12-11T09:05:47Z",
-   "teaser": "Eintracht-Boss Axel Hellmann sprach mit kicker-Reporter Julian Franzke exklusiv über das Fußballjahr 2026, in dem Eintracht Frankfurt mit Inkonstanz zu kämpfen hatte, Trainerwechsel vollzog, die nicht funktionierten und mit Neu-Trainer Adi …",
-   "clubs": [
-    91
    ],
    "transfer": false
   }
