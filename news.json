@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:46:33Z",
+ "updated": "2026-12-20T22:16:10Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,16 +16,147 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/dauerbrenner-upamecano-und-fuenf-debuetanten-die-kicker-elf-des-14-spieltags-1283031/slideshow",
+   "title": "Dauerbrenner Upamecano und fünf Debütanten: Die kicker-Elf des 14. Spieltags",
+   "link": "https://www.kicker.de/dauerbrenner-upamecano-und-fuenf-debuetanten-die-kicker-elf-des-14-spieltags-1283031/slideshow",
+   "source": "kicker",
+   "published": "2026-12-20T22:10:00Z",
+   "teaser": "Der letzte Bundesliga-Spieltag des Jahres 2026 stand ganz im Zeichen von starken Leipzigern, die Dortmund vor allem dank eines Doppelpackers noch von Rang 1 stürzten. Außerdem stark unterwegs: Hoffenheim und Augsburg. Das zeigt auch die …",
+   "clubs": [
+    7,
+    1635,
+    175,
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+   "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
+   "link": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T21:31:21Z",
+   "teaser": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/batz-nach-last-minute-k-o-wir-haben-uns-verdammt-nochmal-den-arsch-fuer-diesen-klub-aufzureissen-1283028/artikel",
+   "title": "Batz nach Last-Minute-K.-o.: \"Wir haben uns verdammt nochmal den Arsch für diesen Klub aufzureißen\"",
+   "link": "https://www.kicker.de/batz-nach-last-minute-k-o-wir-haben-uns-verdammt-nochmal-den-arsch-fuer-diesen-klub-aufzureissen-1283028/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T21:11:40Z",
+   "teaser": "Buchstäblich in letzter Sekunde kassierte Borussia Mönchengladbach auf Schalke den Tiefschlag und stand trotz guter zweiter Hälfte mit leeren Händen da. Der Frust darüber saß tief - und verschaffte sich anschließend auch Luft.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/herkulesaufgabe-klassenerhalt-fans-muessen-sich-deutliche-sorgen-machen-1283024/video",
+   "title": "Herkulesaufgabe Klassenerhalt: \"Fans müssen sich deutliche Sorgen machen\"",
+   "link": "https://www.kicker.de/herkulesaufgabe-klassenerhalt-fans-muessen-sich-deutliche-sorgen-machen-1283024/video",
+   "source": "kicker",
+   "published": "2026-12-20T20:43:36Z",
+   "teaser": "Ohne Chance auf Punkte geht es für Union Berlin in die Winterpause. Nach dem 1:5 gegen Hoffenheim müssen sich die Eisernen ernsthaft um ihre Konkurrenzfähigkeit sorgen, analysiert kicker-Reporter Andreas Hunzinger.",
+   "clubs": [
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schalke-gegen-mgladbach-2026-bundesliga-5226933/spielbericht",
+   "title": "Finale furioso auf Schalke: Ayhan lässt alle Dämme brechen",
+   "link": "https://www.kicker.de/schalke-gegen-mgladbach-2026-bundesliga-5226933/spielbericht",
+   "source": "kicker",
+   "published": "2026-12-20T20:33:07Z",
+   "teaser": "Zum Jahresausklang bot die Bundesliga ein Finale furioso: Im Kellerkracher gegen Gladbach beendete Schalke zunächst die Torflaute im eigenen Stadion, geriet nach der Pause aber gehörig unter Druck und sorgte mit einem Lucky Punch in …",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/darf-kein-bisschen-weniger-werden-schuster-erklaert-freiburger-erfolg-1283016/video",
+   "title": "\"Darf kein bisschen weniger werden\": Schuster erklärt Freiburger Erfolg",
+   "link": "https://www.kicker.de/darf-kein-bisschen-weniger-werden-schuster-erklaert-freiburger-erfolg-1283016/video",
+   "source": "kicker",
+   "published": "2026-12-20T20:25:55Z",
+   "teaser": "Durch den Last-Minute-Sieg gegen Stuttgart überwintert der SC Freiburg auf dem 2. Tabellenplatz der Bundesliga. Dementsprechend stolz zeigt sich Trainer Julian Schuster und lobt seine Manschaft.",
+   "clubs": [
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nackenschlaege-verarbeiten-hoeness-hofft-auf-aufschwung-nach-weihnachten-1283001/video",
+   "title": "\"Nackenschläge verarbeiten\": Hoeneß hofft auf Aufschwung nach Weihnachten",
+   "link": "https://www.kicker.de/nackenschlaege-verarbeiten-hoeness-hofft-auf-aufschwung-nach-weihnachten-1283001/video",
+   "source": "kicker",
+   "published": "2026-12-20T19:53:36Z",
+   "teaser": "Mit einer bitteren Niederlage gegen Freiburg und dem 1:2 kurz vor Schluss verabschiedet sich der VfB in die Winterpause. Trainer Sebastian Hoeneß glaubt an ein \"Momentum\" nach dem Jahreswechsel und zieht eine erste Zwischenbilanz.",
+   "clubs": [
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/demoralisierend-stuttgart-verliert-den-anschluss-an-die-champions-league-1282929/artikel",
+   "title": "\"Demoralisierend\": Stuttgart verliert den Anschluss an die Champions League",
+   "link": "https://www.kicker.de/demoralisierend-stuttgart-verliert-den-anschluss-an-die-champions-league-1282929/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T19:52:56Z",
+   "teaser": "Mit einer bitteren Niederlage verabschiedet sich der VfB Stuttgart in die Winterpause. Der Traditionsklub läuft seinen Ansprüchen hinterher.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/thorups-ansage-an-unions-mannschaft-keiner-kann-uns-helfen-1282985/artikel",
+   "title": "Thorups Ansage an Unions Mannschaft: \"Keiner kann uns helfen\"",
+   "link": "https://www.kicker.de/thorups-ansage-an-unions-mannschaft-keiner-kann-uns-helfen-1282985/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T19:40:39Z",
+   "teaser": "Drittes Spiel, dritte Niederlage: Auch mit seinem neuen Trainer Jess Thorup irrlichtert der 1. FC Union Berlin durch den Tabellenkeller der Bundesliga. Nach dem 1:5 am Sonntag gegen die TSG Hoffenheim formulierte der Coach deutliche Worte.",
+   "clubs": [
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-   "title": "Hoffenheims Frühstarter schießen Union Berlin ab",
+   "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
    "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
    "source": "Sportschau",
-   "published": "2026-12-20T18:31:57Z",
+   "published": "2026-12-20T18:50:54Z",
    "teaser": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
    "clubs": [
     40,
     175,
     80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/schusters-jubel-mit-folgen-meine-frau-wird-stinkig-sein-1282933/artikel",
+   "title": "Schusters Jubel mit Folgen: \"Meine Frau wird stinkig sein\"",
+   "link": "https://www.kicker.de/schusters-jubel-mit-folgen-meine-frau-wird-stinkig-sein-1282933/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T18:46:42Z",
+   "teaser": "Nach dem Last-Minute-Sieg gegen Stuttgart überwintert der SC Freiburg auf Platz 2. Trainer Julian Schuster verriet im Nachgang, was der Knackpunkt war - und warum daheim Ärger droht.",
+   "clubs": [
+    16,
+    112
    ],
    "transfer": false
   },
@@ -109,13 +240,12 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Freiburg schließt Winterwechsel von Matanovic aus - Erneutes S04-Interesse an Grodowski?",
+   "title": "Ipswich beurlaubt O'Neil - Erneutes S04-Interesse an Grodowski?",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-20T15:20:34Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
    "clubs": [
-    112,
     9
    ],
    "transfer": true
@@ -586,19 +716,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-   "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
-   "link": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T17:42:51Z",
-   "teaser": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
-   "clubs": [
-    81,
-    65
-   ],
-   "transfer": false
-  },
-  {
    "id": "https://www.kicker.de/zieler-man-hat-gesehen-was-ich-imstande-bin-zu-leisten-1282612/artikel",
    "title": "Zieler: \"Man hat gesehen, was ich imstande bin zu leisten\"",
    "link": "https://www.kicker.de/zieler-man-hat-gesehen-was-ich-imstande-bin-zu-leisten-1282612/artikel",
@@ -1022,6 +1139,19 @@
    "clubs": [
     40,
     134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-904-schalke-feiert-last-minute-sieg-gegen-gladbach-100.html",
+   "title": "90+4! Schalke feiert Last-Minute-Sieg gegen Gladbach",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-904-schalke-feiert-last-minute-sieg-gegen-gladbach-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-18T21:20:00Z",
+   "teaser": "Was für ein Finish! Der FC Schalke hat nicht nur sein erstes Heimtor in dieser Saison erzielt, tief in der Nachspielzeit gelang Mertcan Ayhan sogar der Siegtreffer gegen Gladbach.",
+   "clubs": [
+    87,
+    9
    ],
    "transfer": false
   },
@@ -2404,138 +2534,6 @@
    "clubs": [
     100,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/onyeka-show-elversberg-fuehrt-paderborn-vor,video-bundesliga-sc-paderborn-sv-elversberg-zusammenfassung-100.html",
-   "title": "Onyeka-Show - Elversberg führt Paderborn vor",
-   "link": "https://www.sportschau.de/fussball/bundesliga/onyeka-show-elversberg-fuehrt-paderborn-vor,video-bundesliga-sc-paderborn-sv-elversberg-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:06Z",
-   "teaser": "Die SV Elversberg hat sich im Aufsteiger-Duell gegen Paderborn deutlich durchgesetzt und wichtige Punkte eingefahren. Francis Onyeka traf aus 30 Metern zum Traumtor.",
-   "clubs": [
-    31,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
-   "title": "Mit Moore und El Mala - 1. FC Köln zu schnell für RB Leipzig",
-   "link": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:05Z",
-   "teaser": "Der 1. FC Köln hat in der Fußball-Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel.",
-   "clubs": [
-    1635,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-praesentiert-sich-als-echter-titelkandidat,spielbericht-bremen-bayer-100.html",
-   "title": "Leverkusen präsentiert sich in Bremen als echter Titelkandidat",
-   "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-praesentiert-sich-als-echter-titelkandidat,spielbericht-bremen-bayer-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:04Z",
-   "teaser": "\"Wenn die Bayern schwächeln, müssen wir da sein\" - dass diese oft genutzte Bundesliga-Weisheit in dieser Saison auf Bayer Leverkusen zutreffen könnte, zeigte die \"Werkself\" bei Werder Bremen.",
-   "clubs": [
-    40,
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow",
-   "title": "Ein Schalker, drei Kölner und Matanovic: Die kicker-Elf des 13. Spieltags",
-   "link": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow",
-   "source": "kicker",
-   "published": "2026-12-13T22:43:43Z",
-   "teaser": "Eine Woche vor der Winterpause hat vor allem der 1. FC Köln seine Chance genutzt und sich gleich mit drei Spielern in der Elf des Tages verewigt. Außerdem mit von der Partie: bekannte Gesichter aus Dortmund, Freiburg und Hoffenheim.",
-   "clubs": [
-    7,
-    112,
-    175,
-    65,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wenn-fuellkrug-nicht-trifft-dann-verliert-werder-bremen-1280937/video",
-   "title": "\"Wenn Füllkrug nicht trifft, dann verliert Werder Bremen\"",
-   "link": "https://www.kicker.de/wenn-fuellkrug-nicht-trifft-dann-verliert-werder-bremen-1280937/video",
-   "source": "kicker",
-   "published": "2026-12-13T22:39:17Z",
-   "teaser": "Im letzten Heimspiel des Jahres muss der SV Werder Bremen eine verdiente 0:3-Niederlage gegen Leverkusen hinnehmen. Die Werkself hingegen springt auf Platz zwei und rückt an die Spitze heran. Aus Bremen berichtet Tim Lüddecke.",
-   "clubs": [
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/du-hast-keine-ausreden-kompany-vor-wichtigen-aufgaben-1280929/video",
-   "title": "\"Du hast keine Ausreden\": Kompany vor wichtigen Aufgaben",
-   "link": "https://www.kicker.de/du-hast-keine-ausreden-kompany-vor-wichtigen-aufgaben-1280929/video",
-   "source": "kicker",
-   "published": "2026-12-13T22:05:23Z",
-   "teaser": "Vincent Kompany will aus dieser schwierigen Phase von nur zwei Siegen aus sieben Pflichtspielen stärker herauskommen. Als Bayern-Trainer habe man keine Ausreden sagte der Belgier auf der PK.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/matanovic-kaum-zu-halten-frueher-oder-spaeter-kommt-der-zeitpunkt-1280823/artikel",
-   "title": "Matanovic kaum zu halten: \"Früher oder später kommt der Zeitpunkt\"",
-   "link": "https://www.kicker.de/matanovic-kaum-zu-halten-frueher-oder-spaeter-kommt-der-zeitpunkt-1280823/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T21:40:00Z",
-   "teaser": "Igor Matanovic legte beim 4:1-Sieg des SC Freiburg in Mainz einen Gala-Auftritt hin, nicht nur wegen seines Doppelpacks. Weltmeister Matthias Ginter schwärmt vom 14-Tore-Stürmer - und redet auch über dessen Zukunft.",
-   "clubs": [
-    112,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-wer-steht-auf-wer-hat-bock-auf-diesen-streit-1280914/video",
-   "title": "Kompany: \"Wer steht auf, wer hat Bock auf diesen Streit?\"",
-   "link": "https://www.kicker.de/kompany-wer-steht-auf-wer-hat-bock-auf-diesen-streit-1280914/video",
-   "source": "kicker",
-   "published": "2026-12-13T21:35:31Z",
-   "teaser": "Die Bayern gewannen nur eines ihrer letzten vier Bundesligaspiele und rutschen auf Rang vier ab. FCB-Trainer Vincent Kompany ist nicht zufrieden mit der Leistung seiner Mannschaft und möchte sie aus dieser schlechten Phase herausholen.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wieso-nicht-maza-spricht-offen-ueber-das-titelrennen-1280897/artikel",
-   "title": "\"Wieso nicht?\" Maza spricht offen über das Titelrennen",
-   "link": "https://www.kicker.de/wieso-nicht-maza-spricht-offen-ueber-das-titelrennen-1280897/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T21:29:33Z",
-   "teaser": "Bayer 04 Leverkusen hat am Sonntag erstmals in dieser Saison den FC Bayern überholt und sitzt Tabellenführer Dortmund dicht im Nacken. Das hört sich verdächtig nach einem Meisterschaftsrennen für die Werkself an, oder?",
-   "clubs": [
-    40,
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schweiger-zagadou-macht-von-sich-reden-das-ist-die-geschichte-des-spiels-1280720/artikel",
-   "title": "Schweiger Zagadou macht von sich reden: \"Das ist die Geschichte des Spiels\"",
-   "link": "https://www.kicker.de/schweiger-zagadou-macht-von-sich-reden-das-ist-die-geschichte-des-spiels-1280720/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T21:13:10Z",
-   "teaser": "Eigentlich sollte Dan-Axel Zagadou beim VfB Stuttgart erst im Januar zurückkehren. Doch dann warf Sebastian Hoeneß seinen Plan um - und wurde auf beeindruckende Weise belohnt.",
-   "clubs": [
-    16
    ],
    "transfer": false
   }
