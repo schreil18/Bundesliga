@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:56:42Z",
+ "updated": "2026-12-20T01:49:31Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,43 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/kovac-aufgebracht-mir-kann-keiner-sagen-es-scheint-1282719/video",
+   "title": "Kovac aufgebracht: \"Mir kann keiner sagen, es scheint\"",
+   "link": "https://www.kicker.de/kovac-aufgebracht-mir-kann-keiner-sagen-es-scheint-1282719/video",
+   "source": "kicker",
+   "published": "2026-12-19T23:15:25Z",
+   "teaser": "Nach der Niederlage gegen RB Leipzig spricht BVB-Trainer Niko Kovac über die Entscheidungen des Schiedsrichters und die Leistung seiner Mannschaft.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wollte-nicht-dass-es-rauskommt-tietz-begruendet-polen-absage-1282709/artikel",
+   "title": "\"Wollte nicht, dass es rauskommt\": Tietz begründet Polen-Absage",
+   "link": "https://www.kicker.de/wollte-nicht-dass-es-rauskommt-tietz-begruendet-polen-absage-1282709/artikel",
+   "source": "kicker",
+   "published": "2026-12-19T23:14:38Z",
+   "teaser": "Schon nach 14 Spieltagen ist klar: Phillip Tietz spielt die bislang beste Bundesliga-Saison seiner Karriere. Wie er am Samstagabend bestätigte, eröffneten ihm seine starken Auftritte für den 1. FSV Mainz 05 zuletzt die Chance …",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wagners-entschuldigung-an-muenster-sorry-ich-habe-es-selbst-gemerkt-1282718/video",
+   "title": "Wagners Entschuldigung an Münster: \"Sorry, ich habe es selbst gemerkt\"",
+   "link": "https://www.kicker.de/wagners-entschuldigung-an-muenster-sorry-ich-habe-es-selbst-gemerkt-1282718/video",
+   "source": "kicker",
+   "published": "2026-12-19T23:04:39Z",
+   "teaser": "Vincent Wagner sprach nach dem 1:1 gegen den HSV darüber, dass Merlin Polzin mit späten Aufstellungen den legitimen Rahmen maximal ausreize. Dennoch sei das Remis versöhnlich wie letztes Jahr mit Preußen Münster.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/kettemann-es-braucht-sehr-viel-dass-wir-geschichte-schreiben-1282715/video",
    "title": "Kettemann: \"Es braucht sehr viel, dass wir Geschichte schreiben\"",
@@ -2490,44 +2527,6 @@
    "clubs": [
     31,
     198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/blessin-lobt-frankfurts-sechser-das-sind-raubtiere-oder-1280570/video",
-   "title": "Blessin lobt Frankfurts Sechser: \"Das sind Raubtiere, oder?\"",
-   "link": "https://www.kicker.de/blessin-lobt-frankfurts-sechser-das-sind-raubtiere-oder-1280570/video",
-   "source": "kicker",
-   "published": "2026-12-12T22:46:14Z",
-   "teaser": "Nach dem Unentschieden gegen Eintracht Frankfurt spricht Gladbach-Trainer Alexander Blessin über die verbesserte Leistung der Mannschaft und die Qualität von Frankfurts zentralen Mittelfeldspielern.",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel",
-   "title": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach",
-   "link": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel",
-   "source": "kicker",
-   "published": "2026-12-12T22:15:00Z",
-   "teaser": "Inmitten der durchwachsenen Saison von Stuttgarts Deniz Undav geht der öffentliche Streit zwischen dem VfB-Kapitän und Rekordnationalspieler Lothar Matthäus in die dritte Runde. Auch Sportvorstand Fabian Wohlgemuth bezieht Stellung.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/angefuehrt-von-mohya-ein-auftritt-der-hoffnung-machen-darf-1280560/video",
-   "title": "Angeführt von Mohya: \"Ein Auftritt, der Hoffnung machen darf \"",
-   "link": "https://www.kicker.de/angefuehrt-von-mohya-ein-auftritt-der-hoffnung-machen-darf-1280560/video",
-   "source": "kicker",
-   "published": "2026-12-12T22:14:29Z",
-   "teaser": "Gladbach hat gegen Eintracht Frankfurt eine verbesserte Leistung gezeigt und ließ sich diesmal auch von Gegentreffern nicht beirren. kicker-Reporter Dennis Zaremba berichtet.",
-   "clubs": [
-    91,
-    87
    ],
    "transfer": false
   }
