@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:56:06Z",
+ "updated": "2026-12-20T14:22:50Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,173 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-moenchengladbach,audiostream-fc-schalke-04-gegen-borussia-moenchengladbach-100.html",
+   "title": "Live hören: FC Schalke 04 gegen Borussia Mönchengladbach - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-moenchengladbach,audiostream-fc-schalke-04-gegen-borussia-moenchengladbach-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T18:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 19:30 Uhr. Borussia Mönchengladbach spielt in Gelsenkirchen. Reporter: Anne von Eickels, Daniel Neuhaus",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/1-fc-union-berlin-gegen-tsg-hoffenheim,audiostream-1-fc-union-berlin-gegen-tsg-hoffenheim-100.html",
+   "title": "Live hören: 1. FC Union Berlin gegen TSG Hoffenheim - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/1-fc-union-berlin-gegen-tsg-hoffenheim,audiostream-1-fc-union-berlin-gegen-tsg-hoffenheim-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T16:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 17:30 Uhr. TSG Hoffenheim spielt in Berlin.",
+   "clubs": [
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-vfb-stuttgart,audiostream-sc-freiburg-gegen-vfb-stuttgart-108.html",
+   "title": "Live hören: SC Freiburg gegen VfB Stuttgart - Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-vfb-stuttgart,audiostream-sc-freiburg-gegen-vfb-stuttgart-108.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T14:15:00Z",
+   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 15:30 Uhr. VfB Stuttgart spielt in Freiburg. Reporter: Michael Bollenbacher",
+   "clubs": [
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/live-freiburg-peilt-gegen-den-vfb-platz-2-an-matanovic-und-undav-auf-der-bank-1281598/artikel",
+   "title": "LIVE! Freiburg peilt gegen den VfB Platz 2 an - Matanovic und Undav auf der Bank",
+   "link": "https://www.kicker.de/live-freiburg-peilt-gegen-den-vfb-platz-2-an-matanovic-und-undav-auf-der-bank-1281598/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T13:28:26Z",
+   "teaser": "Der SC Freiburg hat sich längst in der Spitzengruppe der Bundesliga etabliert, musste einzig in Leverkusen und gegen Bayern Niederlagen hinnehmen. Zum Jahresabschluss kommt der VfB Stuttgart, der schon jetzt zehn Punkte weniger auf dem …",
+   "clubs": [
+    40,
+    6,
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/koelns-stuermer-not-wird-groesser-ache-faellt-erneut-aus-1282767/artikel",
+   "title": "Kölns Stürmer-Not wird größer: Ache fällt erneut aus",
+   "link": "https://www.kicker.de/koelns-stuermer-not-wird-groesser-ache-faellt-erneut-aus-1282767/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T10:52:47Z",
+   "teaser": "Gleich zwei verletzungsbedingte Wechsel musste Kölns Trainer René Wagner beim 2:2 in Mainz vornehmen. Vor allem der Ausfall von Ragnar Ache verstärkt die Not im Sturm.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/von-1990-bis-heute-alle-persoenlichkeiten-des-jahres-793124/slideshow",
+   "title": "Von 1990 bis heute: Alle Persönlichkeiten des Jahres",
+   "link": "https://www.kicker.de/von-1990-bis-heute-alle-persoenlichkeiten-des-jahres-793124/slideshow",
+   "source": "kicker",
+   "published": "2026-12-20T10:00:00Z",
+   "teaser": "Seit 1990 kürt der kicker den \"Mann des Jahres\", später umbenannt in \"Persönlichkeit des Jahres\", auch wenn schon vorher jederzeit eine Frau gewürdigt werden konnte. Entscheidende Kriterien waren immer die Leistung und - besonders - die …",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/vincent-kompany-ist-die-persoenlichkeit-des-jahres-2026-1282061/artikel",
+   "title": "Vincent Kompany ist die Persönlichkeit des Jahres 2026",
+   "link": "https://www.kicker.de/vincent-kompany-ist-die-persoenlichkeit-des-jahres-2026-1282061/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T09:58:00Z",
+   "teaser": "Erst der Stürmer, dann der Trainer: Der kicker hat Bayern-Coach Vincent Kompany zur Persönlichkeit des Jahres 2026 und damit zum Nachfolger von Harry Kane gekürt.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194317/fc-schalke-04_borussia-moenchengladbach/liveticker",
+   "title": "Ab 19.30 Uhr live - Abstiegskampf zwischen Schalke und Gladbach",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194317/fc-schalke-04_borussia-moenchengladbach/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-20T09:45:04Z",
+   "teaser": "Bevor es in die Winterpause geht kommt es noch zum Kellerduell zwischen Schalke und Mönchengladbach in der Bundesliga.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194308/1-fc-union-berlin_tsg-hoffenheim/liveticker",
+   "title": "Ab 17.30 Uhr live - Union braucht Punkte gegen Hoffenheim",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194308/1-fc-union-berlin_tsg-hoffenheim/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-20T09:44:25Z",
+   "teaser": "Union Berlin steckt tief im Abstiegskampf der Bundesliga. Am frühen Sonntagabend ist Hoffenheim an der Alten Försterei zu Gast.",
+   "clubs": [
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194275/sc-freiburg_vfb-stuttgart/liveticker",
+   "title": "Jetzt live - Freiburg kann auf Platz zwei klettern",
+   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194275/sc-freiburg_vfb-stuttgart/liveticker",
+   "source": "Sportschau",
+   "published": "2026-12-20T09:43:25Z",
+   "teaser": "Der SC Freiburg empfängt den VfB Stuttgart - und würde mit einem Sieg aufgrund der Dortmunder Niederlage auf Platz zwei überwintern.",
+   "clubs": [
+    7,
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/voellig-losgeloest-wie-werder-den-punktlosen-dezember-einordnet-1282737/artikel",
+   "title": "Völlig losgelöst: Wie Werder den punktlosen Dezember einordnet",
+   "link": "https://www.kicker.de/voellig-losgeloest-wie-werder-den-punktlosen-dezember-einordnet-1282737/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T08:25:08Z",
+   "teaser": "Beim SV Werder Bremen richtet man den Blick aufs große Ganze - der Ballast von zuletzt drei Niederlagen in Serie wiege demnach nicht so schwer. Ist das wirklich so?",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/koeln-erhoeht-den-wechseldruck-und-sortiert-waldschmidt-aus-1282740/artikel",
+   "title": "Köln erhöht den Wechseldruck und sortiert Waldschmidt aus",
+   "link": "https://www.kicker.de/koeln-erhoeht-den-wechseldruck-und-sortiert-waldschmidt-aus-1282740/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T08:00:17Z",
+   "teaser": "Beim 2:2 des 1. FC Köln in Mainz fehlte mit Luca Waldschmidt ein prominenter Name auf der Kaderliste. Das hat strategische Gründe und soll den Ex-Nationalspieler zum Wechsel bewegen.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/gladbach-droht-jubilaeum-wer-noch-oefter-letzter-war-und-wer-noch-nie-1281310/artikel",
+   "title": "Gladbach droht Jubiläum: Wer noch öfter Letzter war - und wer noch nie",
+   "link": "https://www.kicker.de/gladbach-droht-jubilaeum-wer-noch-oefter-letzter-war-und-wer-noch-nie-1281310/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T07:59:47Z",
+   "teaser": "Zum 99. Mal in der Bundesliga-Geschichte steht Gladbach am Tabellenende. Es droht ein trauriges Jubiläum. Wer in diesem Ranking noch vor der Borussia steht, wen sie jetzt überholen könnte - und wann Bayern zuletzt Schlusslicht war.",
+   "clubs": [
+    40,
+    87
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/upamecanos-cleverer-deal-und-der-angriff-nach-vorne-1282556/artikel",
    "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
@@ -100,6 +267,18 @@
    "teaser": "Vincent Wagner sprach nach dem 1:1 gegen den HSV darüber, dass Merlin Polzin mit späten Aufstellungen den legitimen Rahmen maximal ausreize. Dennoch sei das Remis versöhnlich wie letztes Jahr mit Preußen Münster.",
    "clubs": [
     100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kompanys-jahr-2026-titel-menschlichkeit-und-ein-schock-1282376/video",
+   "title": "Kompanys Jahr 2026: Titel, Menschlichkeit und ein Schock",
+   "link": "https://www.kicker.de/kompanys-jahr-2026-titel-menschlichkeit-und-ein-schock-1282376/video",
+   "source": "kicker",
+   "published": "2026-12-19T23:01:00Z",
+   "teaser": "Vincent Kompany ist die kicker-Persönlichkeit des Jahres 2026. Es ist nach der Wahl zum Trainer des Jahres die zweite Auszeichnung für den Bayern-Coach in diesem Jahr - das für ihn große Emotionen bereithielt.",
+   "clubs": [
+    40
    ],
    "transfer": false
   },
@@ -2351,185 +2530,6 @@
    "published": "2026-12-13T19:58:53Z",
    "teaser": "Das Punktesammeln ist dem Aufsteiger in den zwei jüngsten Partien abhandengekommen. Unverändert groß ist aber die Überzeugung, auch zum Abschluss eines grandiosen Jahres 2026 noch einmal ein Ausrufezeichen setzen zu können.",
    "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gleich-drei-bemerkenswerte-bayern-serien-reissen-in-hoffenheim-1280843/artikel",
-   "title": "Gleich drei bemerkenswerte Bayern-Serien reißen in Hoffenheim",
-   "link": "https://www.kicker.de/gleich-drei-bemerkenswerte-bayern-serien-reissen-in-hoffenheim-1280843/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T19:46:56Z",
-   "teaser": "Die Krise des FC Bayern hat sich beim 1:3 bei der TSG Hoffenheim fortgesetzt. Durch diese Niederlage sind gleich mehrere Serien beim Rekordmeister gerissen. Jerome Boateng dürfte sich unterdessen freuen.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/so-kriegt-schalke-zum-jahresende-doch-noch-die-kurve-1280653/artikel",
-   "title": "So kriegt Schalke zum Jahresende doch noch die Kurve",
-   "link": "https://www.kicker.de/so-kriegt-schalke-zum-jahresende-doch-noch-die-kurve-1280653/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T15:02:27Z",
-   "teaser": "Komplett herumgerissen hat der FC Schalke 04 das Ruder zwar noch nicht, der Aufsteiger befindet sich aber auf einem guten Weg. Der Trend geht vorsichtig in Richtung Wende.",
-   "clubs": [
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/live-kurzweiliger-beginn-in-mainz-matanovic-antwortet-koenigsdoerffer-1280731/artikel",
-   "title": "LIVE! Kurzweiliger Beginn in Mainz: Matanovic antwortet Königsdörffer",
-   "link": "https://www.kicker.de/live-kurzweiliger-beginn-in-mainz-matanovic-antwortet-koenigsdoerffer-1280731/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T14:43:59Z",
-   "teaser": "Mainz 05 fuhr zuletzt zwei Siege in Folge ein und möchte diese Serie gegen Freiburg ausbauen - allerdings liegt der letzte Sieg gegen die Breisgauer schon lange zurück. Zumal der Sport-Club mit breiter Brust anreist.",
-   "clubs": [
-    112,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fortschritt-trifft-schwachstellen-die-eintracht-bleibt-auf-kurs-1280644/artikel",
-   "title": "Fortschritt trifft Schwachstellen: Die Eintracht bleibt auf Kurs",
-   "link": "https://www.kicker.de/fortschritt-trifft-schwachstellen-die-eintracht-bleibt-auf-kurs-1280644/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T13:12:34Z",
-   "teaser": "Eintracht Frankfurt bleibt auch im achten Spiel in Folge ungeschlagen und mischt weiter im Rennen um Europa mit. Das 2:2 in Gladbach offenbarte allerdings erneut die Schwachstellen der Hessen. Gleichzeitig zeigt sich einmal mehr, was die …",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bvb-trauert-um-theodor-redder-1280684/artikel",
-   "title": "BVB trauert um Theodor Redder",
-   "link": "https://www.kicker.de/bvb-trauert-um-theodor-redder-1280684/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T12:49:37Z",
-   "teaser": "Theodor Redder feierte mit Borussia Dortmund in den Sechzigerjahren die Meisterschaft, den Gewinn des DFB-Pokals und 1966 den ersten deutschen Europapokalsieg. Nun ist der Bäckermeister im Alter von 85 Jahren verstorben.",
-   "clubs": [
-    7
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/bobic-geht-undav-an-ich-war-erschrocken-er-hat-ein-paar-kilo-zu-viel-1280679/artikel",
-   "title": "Bobic geht Undav an: \"Ich war erschrocken - er hat ein paar Kilo zu viel\"",
-   "link": "https://www.kicker.de/bobic-geht-undav-an-ich-war-erschrocken-er-hat-ein-paar-kilo-zu-viel-1280679/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T12:37:28Z",
-   "teaser": "Nach Lothar Matthäus übt auch Fredi Bobic deutliche Kritik an VfB-Kapitän Deniz Undav - nicht wegen Autos, sondern wegen dessen \"verdammt schlechten\" körperlichen Zustands.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-moenchengladbach-spielt-gut-aber-kommt-nicht-voran-100.html",
-   "title": "Gladbach macht viele Fortschritte - nur in der Tabelle nicht",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-moenchengladbach-spielt-gut-aber-kommt-nicht-voran-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T11:15:00Z",
-   "teaser": "Laut Adi Hütter lügt die Tabelle. Doch wirklich weiter hilft Borussia Mönchengladbach das Lob des Frankfurt-Trainers nicht.",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/der-juengste-geht-voran-mohya-beeindruckt-auch-die-mitspieler-1280610/artikel",
-   "title": "Der Jüngste geht voran: Mohya beeindruckt auch die Mitspieler",
-   "link": "https://www.kicker.de/der-juengste-geht-voran-mohya-beeindruckt-auch-die-mitspieler-1280610/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T11:11:34Z",
-   "teaser": "Wael Mohya ist noch minderjährig, doch das hält ihn nicht auf, bei Borussia Mönchengladbach im Abstiegskampf mit Leistung voranzugehen. Nach dem 2:2 gegen Frankfurt, zu dem er sein viertes Saisontor beisteuerte, sprach der Offensivspieler …",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/meiste-gegentore-gegen-einen-klub-bleibt-baumann-bayerns-lieblingskeeper-1081707/slideshow",
-   "title": "Meiste Gegentore gegen einen Klub: Bleibt Baumann Bayerns Lieblingskeeper?",
-   "link": "https://www.kicker.de/meiste-gegentore-gegen-einen-klub-bleibt-baumann-bayerns-lieblingskeeper-1081707/slideshow",
-   "source": "kicker",
-   "published": "2026-12-13T10:53:16Z",
-   "teaser": "Oliver Baumann hat in seiner langen Bundesliga-Karriere die meisten vom FC Bayern kassiert. Damit stellte er sogar einen neuen Negativ-Rekord auf. Ein Überblick über die Torhüter, die von einem bestimmten Klub die meisten Tore kassiert …",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-   "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T09:42:00Z",
-   "teaser": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/baum-die-erste-haelfte-war-aus-meiner-sicht-ein-0-0-spiel-1280592/artikel",
-   "title": "Baum: \"Die erste Hälfte war aus meiner Sicht ein 0:0-Spiel\"",
-   "link": "https://www.kicker.de/baum-die-erste-haelfte-war-aus-meiner-sicht-ein-0-0-spiel-1280592/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T09:06:16Z",
-   "teaser": "Der FC Augsburg reist mit null Punkten und Selbstkritik aus Dortmund ab, kann aber auch Mut schöpfen.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/baumann-treibt-neuer-vor-sich-her-1280597/artikel",
-   "title": "Baumann treibt Neuer vor sich her",
-   "link": "https://www.kicker.de/baumann-treibt-neuer-vor-sich-her-1280597/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T08:14:34Z",
-   "teaser": "Mit dem heutigen Duell gegen den FC Bayern (LIVE! ab 17.30 Uhr bei kicker) kommt Hoffenheims Oliver Baumann seinen Rekordzielen näher. Konkurrent Manuel Neuer, für den er das WM-Tor räumen musste, fehlt weiterhin verletzt. Pikanterweise …",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ist-schalke-schon-ein-endspiel-fuer-gladbach-herr-blessin-1280605/video",
-   "title": "Ist Schalke schon ein Endspiel für Gladbach, Herr Blessin?",
-   "link": "https://www.kicker.de/ist-schalke-schon-ein-endspiel-fuer-gladbach-herr-blessin-1280605/video",
-   "source": "kicker",
-   "published": "2026-12-13T08:13:25Z",
-   "teaser": "Nach dem 2:2 gegen Frankfurt sprach Gladbach-Trainer Alexander Blessin über das Duell im Keller mit Schalke am kommenden Wochenende.",
-   "clubs": [
-    91,
-    87,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-tsg-hoffenheim-gegen-bayern-muenchen-heute-live-im-tv-und-stream-1279630/artikel",
-   "title": "Wer überträgt TSG Hoffenheim gegen Bayern München heute live im TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-tsg-hoffenheim-gegen-bayern-muenchen-heute-live-im-tv-und-stream-1279630/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T06:00:00Z",
-   "teaser": "Nach dem desolaten Königsklassen-Auftritt unter der Woche müssen die Bayern in der Bundesliga gegen Hoffenheim ran. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    40,
-    175
-   ],
    "transfer": false
   }
  ]
