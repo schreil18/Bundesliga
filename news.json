@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:22:50Z",
+ "updated": "2026-12-20T18:46:33Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,33 @@
  ],
  "items": [
   {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+   "title": "Hoffenheims Frühstarter schießen Union Berlin ab",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T18:31:57Z",
+   "teaser": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
+   "clubs": [
+    40,
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/debakel-gegen-hoffenheim-union-kassiert-sechste-niederlage-in-folge-1281603/artikel",
+   "title": "Debakel gegen Hoffenheim: Union kassiert sechste Niederlage in Folge",
+   "link": "https://www.kicker.de/debakel-gegen-hoffenheim-union-kassiert-sechste-niederlage-in-folge-1281603/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T18:22:56Z",
+   "teaser": "Die Krise von Union Berlin spitzt sich zu. Gegen die TSG Hoffenheim waren die Eisernen von Beginn an chancenlos und kassierten mit 1:5 ihre sechste Liga-Niederlage in Serie.",
+   "clubs": [
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-moenchengladbach,audiostream-fc-schalke-04-gegen-borussia-moenchengladbach-100.html",
    "title": "Live hören: FC Schalke 04 gegen Borussia Mönchengladbach - Bundesliga",
    "link": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-moenchengladbach,audiostream-fc-schalke-04-gegen-borussia-moenchengladbach-100.html",
@@ -25,6 +52,33 @@
    "clubs": [
     87,
     9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/live-zwei-kurzfristige-ausfaelle-bei-s04-uno-prueft-karius-1281615/artikel",
+   "title": "LIVE! Zwei kurzfristige Ausfälle bei S04 - Uno prüft Karius",
+   "link": "https://www.kicker.de/live-zwei-kurzfristige-ausfaelle-bei-s04-uno-prueft-karius-1281615/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T17:38:28Z",
+   "teaser": "Zum Abschluss des Bundesliga-Jahres kommt es noch einmal zu einem möglicherweise richtungsweisenden Spiel mit Blick auf den Abstiegskampf. Der 16. Schalke, jüngst erfolgreich in Hamburg, empfängt Schlusslicht Mönchengladbach, das trotz …",
+   "clubs": [
+    87,
+    100,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
+   "title": "SC Freiburg überwintert auf Platz zwei",
+   "link": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T16:53:00Z",
+   "teaser": "Der SC Freiburg hat mit einem Tor in letzter Sekunde den Sprung auf den zweiten Tabellenplatz geschafft - und den engagierten VfB Stuttgart geschockt.",
+   "clubs": [
+    16,
+    112
    ],
    "transfer": false
   },
@@ -40,6 +94,31 @@
     80
    ],
    "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fuer-tapsoba-xabi-alonso-kehrt-in-die-bayarena-zurueck-1282903/artikel",
+   "title": "Für Tapsoba: Xabi Alonso kehrt in die BayArena zurück",
+   "link": "https://www.kicker.de/fuer-tapsoba-xabi-alonso-kehrt-in-die-bayarena-zurueck-1282903/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T16:10:07Z",
+   "teaser": "Zwei Jahre nach seinem Abschied aus Leverkusen kehrt Xabi Alonso in die BayArena zurück. Der Meistertrainer nimmt an einem Charity Match des aktuellen Kapitäns Edmond Tapsoba teil.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Freiburg schließt Winterwechsel von Matanovic aus - Erneutes S04-Interesse an Grodowski?",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T15:20:34Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    112,
+    9
+   ],
+   "transfer": true
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-vfb-stuttgart,audiostream-sc-freiburg-gegen-vfb-stuttgart-108.html",
@@ -106,11 +185,11 @@
   },
   {
    "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194317/fc-schalke-04_borussia-moenchengladbach/liveticker",
-   "title": "Ab 19.30 Uhr live - Abstiegskampf zwischen Schalke und Gladbach",
+   "title": "Jetzt live - Abstiegskampf pur zwischen Schalke und Gladbach",
    "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194317/fc-schalke-04_borussia-moenchengladbach/liveticker",
    "source": "Sportschau",
    "published": "2026-12-20T09:45:04Z",
-   "teaser": "Bevor es in die Winterpause geht kommt es noch zum Kellerduell zwischen Schalke und Mönchengladbach in der Bundesliga.",
+   "teaser": "Bevor es in die Winterpause geht kommt es in der Bundesliga noch zum Kellerduell zwischen Schalke und Mönchengladbach.",
    "clubs": [
     87,
     9
@@ -1918,16 +1997,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Timber verlängert bei Arsenal - Sané vor dem vorzeitigen Aus bei Galatasaray?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-15T08:59:58Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
-  },
-  {
    "id": "https://www.kicker.de/die-15-steht-in-der-luft-der-bvb-mit-der-schale-da-1281020/video",
    "title": "Die 15 steht in der Luft, der BVB mit der Schale da",
    "link": "https://www.kicker.de/die-15-steht-in-der-luft-der-bvb-mit-der-schale-da-1281020/video",
@@ -2468,68 +2537,6 @@
    "clubs": [
     16
    ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wie-bei-den-drei-musketieren-eberl-nimmt-die-mannschaft-in-schutz-1280898/artikel",
-   "title": "\"Wie bei den drei Musketieren\": Eberl nimmt die Mannschaft in Schutz",
-   "link": "https://www.kicker.de/wie-bei-den-drei-musketieren-eberl-nimmt-die-mannschaft-in-schutz-1280898/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T20:48:50Z",
-   "teaser": "Beim 1:3 gegen die TSG Hoffenheim hat der FC Bayern, vor allem in der zweiten Hälfte, ein besorgniserregendes Bild abgegeben. Dennoch hielt Sportvorstand Max Eberl nach der Partie seine Hand über die Spieler.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/eine-leistung-des-willens-und-der-ueberzeugung-1280890/video",
-   "title": "\"Eine Leistung des Willens und der Überzeugung\"",
-   "link": "https://www.kicker.de/eine-leistung-des-willens-und-der-ueberzeugung-1280890/video",
-   "source": "kicker",
-   "published": "2026-12-13T20:27:09Z",
-   "teaser": "Nach dem überzeugenden Auftritt unter der Woche in der Europa League folgte die nächste souveräne Hoffenheim-Leistung: Mit 3:1 gewann die TSG gegen den FC Bayern, nun will man den Tabellenkeller verlassen. Aus Hoffenheim berichtet Michael …",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fc-bayern-nur-noch-der-torso-einer-europaeischen-spitzenmannschaft-1280884/video",
-   "title": "FC Bayern \"nur noch der Torso einer europäischen Spitzenmannschaft\"",
-   "link": "https://www.kicker.de/fc-bayern-nur-noch-der-torso-einer-europaeischen-spitzenmannschaft-1280884/video",
-   "source": "kicker",
-   "published": "2026-12-13T20:16:13Z",
-   "teaser": "Der FC Bayern verliert bei der TSG Hoffenheim mit 1:3. Die erste Niederlage in der Bundesliga und wer trotzdem ein Lichtblick war, bewertet kicker-Reporter Frank Linkesch.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/all-das-rundet-das-bild-einer-echten-spitzenmannschaft-ab-1280875/video",
-   "title": "\"All das rundet das Bild einer echten Spitzenmannschaft ab\"",
-   "link": "https://www.kicker.de/all-das-rundet-das-bild-einer-echten-spitzenmannschaft-ab-1280875/video",
-   "source": "kicker",
-   "published": "2026-12-13T19:59:17Z",
-   "teaser": "Nach dem souveränen Auswärtssieg in Mainz steht der SC Freiburg am Ende des 13. Spieltags auf Platz drei und darf von der Champions League träumen. Aus Mainz berichtet Carsten Schröter-Lorenz.",
-   "clubs": [
-    112,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/abwehrchef-schellers-ueberzeugung-wir-werden-wieder-eine-reaktion-zeigen-1280693/artikel",
-   "title": "Abwehrchef Schellers Überzeugung: \"Wir werden wieder eine Reaktion zeigen\"",
-   "link": "https://www.kicker.de/abwehrchef-schellers-ueberzeugung-wir-werden-wieder-eine-reaktion-zeigen-1280693/artikel",
-   "source": "kicker",
-   "published": "2026-12-13T19:58:53Z",
-   "teaser": "Das Punktesammeln ist dem Aufsteiger in den zwei jüngsten Partien abhandengekommen. Unverändert groß ist aber die Überzeugung, auch zum Abschluss eines grandiosen Jahres 2026 noch einmal ein Ausrufezeichen setzen zu können.",
-   "clubs": [],
    "transfer": false
   }
  ]
