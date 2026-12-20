@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:49:31Z",
+ "updated": "2026-12-20T07:56:06Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,57 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/upamecanos-cleverer-deal-und-der-angriff-nach-vorne-1282556/artikel",
+   "title": "Upamecanos cleverer Deal - und der Angriff nach vorne",
+   "link": "https://www.kicker.de/upamecanos-cleverer-deal-und-der-angriff-nach-vorne-1282556/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T07:22:13Z",
+   "teaser": "Als Bank und Torjäger beendet Dayot Upamecano das Halbjahr beim FC Bayern. Und mit einem interpretierbaren Jubel.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-sc-freiburg-gegen-vfb-stuttgart-live-im-tv-und-stream-1281781/artikel",
+   "title": "Wer überträgt SC Freiburg gegen VfB Stuttgart live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-sc-freiburg-gegen-vfb-stuttgart-live-im-tv-und-stream-1281781/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T06:00:00Z",
+   "teaser": "Nach dem direkten Achtelfinaleinzug in der Conference League muss der SC Freiburg in der Bundesliga gegen den VfB Stuttgart ran. Wo ihr die Partie live im TV und Stream verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/wer-uebertraegt-schalke-04-gegen-borussia-moenchengladbach-live-im-tv-und-stream-1281780/artikel",
+   "title": "Wer überträgt Schalke 04 gegen Borussia Mönchengladbach live im TV und Stream?",
+   "link": "https://www.kicker.de/wer-uebertraegt-schalke-04-gegen-borussia-moenchengladbach-live-im-tv-und-stream-1281780/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T06:00:00Z",
+   "teaser": "Im Abstiegskracher treffen der FC Schalke 04 und Borussia Mönchengladbach aufeinander. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/demichelis-gluecklich-unser-bestes-spiel-gegen-den-ball-1282723/video",
+   "title": "Demichelis glücklich: \"Unser bestes Spiel gegen den Ball\"",
+   "link": "https://www.kicker.de/demichelis-gluecklich-unser-bestes-spiel-gegen-den-ball-1282723/video",
+   "source": "kicker",
+   "published": "2026-12-20T00:17:36Z",
+   "teaser": "Leipzig-Trainer Martín Demichelis strahlte nach dem 2:0-Sieg über Borussia Dortmund. Sein Team trat dominant auf und fand endlich die gewünschte Balance zwischen Angriff und Verteidigung.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/kovac-aufgebracht-mir-kann-keiner-sagen-es-scheint-1282719/video",
    "title": "Kovac aufgebracht: \"Mir kann keiner sagen, es scheint\"",
@@ -2478,55 +2529,6 @@
    "clubs": [
     40,
     175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/13-sekunden-ein-unruehmlicher-rekord-der-bundesliga-1279475/video",
-   "title": "13 Sekunden: Ein unrühmlicher Rekord der Bundesliga",
-   "link": "https://www.kicker.de/13-sekunden-ein-unruehmlicher-rekord-der-bundesliga-1279475/video",
-   "source": "kicker",
-   "published": "2026-12-12T23:31:13Z",
-   "teaser": "Leon Goretzka stellte im Jahr 2019 einen Rekord auf, auf den er nicht stolz sein dürfte. Welchen, seht ihr im Video-Adventskalender in Türchen 13.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetter-schwaermt-von-gegner-mohya-grosse-zukunft-vor-sich-1280573/video",
-   "title": "Hütter schwärmt von Gegner Mohya: \"Große Zukunft vor sich\"",
-   "link": "https://www.kicker.de/huetter-schwaermt-von-gegner-mohya-grosse-zukunft-vor-sich-1280573/video",
-   "source": "kicker",
-   "published": "2026-12-12T23:18:38Z",
-   "teaser": "Adi Hütter holte bei seiner Rückkehr nach Gladbach einen Punkt. Nach dem 2:2 lobte der Frankfurter Trainer besonders Fohlen-Talent Wael Mohya.",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/die-sportschau-am-samstag-mit-dortmund-gegen-augsburg,sportschau-am-samstag-re-live-1212-100.html",
-   "title": "Die Sportschau am Samstag in voller Länge",
-   "link": "https://www.sportschau.de/die-sportschau-am-samstag-mit-dortmund-gegen-augsburg,sportschau-am-samstag-re-live-1212-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-12T23:00:00Z",
-   "teaser": "Sehen Sie hier die Sportschau am Samstag mit den Highlights vom Spiel Borussia Dortmund gegen FC Augsburg, der 2. Bundesliga und der 3. Liga.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gegen-uns-bringt-jeder-seine-schlechteste-leistung-elversbergs-wagner-scherzt-1280572/video",
-   "title": "\"Gegen uns bringt jeder seine schlechteste Leistung\": Elversbergs Wagner scherzt",
-   "link": "https://www.kicker.de/gegen-uns-bringt-jeder-seine-schlechteste-leistung-elversbergs-wagner-scherzt-1280572/video",
-   "source": "kicker",
-   "published": "2026-12-12T22:59:31Z",
-   "teaser": "Nach dem deutlichen Sieg von Elversberg gegen Paderborn hebt SCP-Trainer Ralf Kettemann die gute Leistung von Elversberg hervor und Vincent Wagner stichelt gegen seinen Trainer-Kollegen.",
-   "clubs": [
-    31,
-    198
    ],
    "transfer": false
   }
