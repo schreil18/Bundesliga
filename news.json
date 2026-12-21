@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:31:07Z",
+ "updated": "2026-12-21T07:48:55Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,52 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/er-meinte-er-sei-ein-derby-typ-gotos-ankuendigung-beim-kaffee-date-1282927/artikel",
+   "title": "\"Er meinte, er sei ein Derby-Typ\": Gotos Ankündigung beim Kaffee-Date",
+   "link": "https://www.kicker.de/er-meinte-er-sei-ein-derby-typ-gotos-ankuendigung-beim-kaffee-date-1282927/artikel",
+   "source": "kicker",
+   "published": "2026-12-21T06:19:47Z",
+   "teaser": "Gegen den Nachbarn aus Stuttgart gelingt dem SC Freiburg mit dem 2:1-Heimsieg der perfekte Jahresabschluss. Keisuke Goto hatte eine Vorahnung.",
+   "clubs": [
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/muslic-ueber-blessin-ich-weiss-alex-kann-es-nicht-hoeren-1283081/video",
+   "title": "Muslic über Blessin: \"Ich weiß, Alex kann es nicht hören\"",
+   "link": "https://www.kicker.de/muslic-ueber-blessin-ich-weiss-alex-kann-es-nicht-hoeren-1283081/video",
+   "source": "kicker",
+   "published": "2026-12-21T06:13:35Z",
+   "teaser": "Mit dem Last-Minute-Sieg gegen Gladbach beendet Schalke das turbulente Fußballjahr auf einer positiven Note. Trainer Miron Muslic freut sich bereits auf 20 \"brutale und hochemotionale Spiele\" 2027.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/21-kalenderjahre-in-folge-zu-treffen-das-schaffte-nur-einer-1281324/video",
+   "title": "21 Kalenderjahre in Folge zu treffen? Das schaffte nur einer",
+   "link": "https://www.kicker.de/21-kalenderjahre-in-folge-zu-treffen-das-schaffte-nur-einer-1281324/video",
+   "source": "kicker",
+   "published": "2026-12-21T05:43:47Z",
+   "teaser": "Claudio Pizarro hat in der Bundesliga definitiv seine Spuren hinterlassen. Zwischen seiner Ankunft 1999 und seinem Karriereende 2020 traf der Peruaner in 21 Kalenderjahren in Folge.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/vfb-gegen-leverkusen-einfach-aber-erfolgreich,bundesliga-update-rueckblick-spieltag-14-102.html",
+   "title": "Zu viel Hype, zu wenig Liebe",
+   "link": "https://www.sportschau.de/vfb-gegen-leverkusen-einfach-aber-erfolgreich,bundesliga-update-rueckblick-spieltag-14-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-21T00:23:26Z",
+   "teaser": "Nach den ersten 14 Spieltagen beantwortet das Podcast-Team des Bundesliga Updates Fragen aus der Community. Eine Hörerin wollte wissen, welche Spieler in dieser Saison überbewertet und welche unterschätzt werden – auf Englisch \"overrated\" …",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/blessin-jeder-der-da-mitziehen-will-kann-das-gerne-machen-1283077/video",
    "title": "Blessin: \"Jeder, der da mitziehen will, kann das gerne machen\"",
@@ -86,7 +132,7 @@
    "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-ueberrollt-ueberfordertes-union,video-bundesliga-1-fc-union-berlin-tsg-1899-hoffenheim-zusammenfassung-100.html",
    "source": "Sportschau",
    "published": "2026-12-20T23:00:44Z",
-   "teaser": "Die TSG Hoffenheim feiert bei Union Berlin einen 5:1-Kantersieg an der Alten Försterei. Für die Eisernen wird die Lage dagegen immer düsterer.",
+   "teaser": "Die TSG Hoffenheim feiert bei Union Berlin einen 5:1-Kantersieg. Für die \"Eisernen\" wird die Lage immer düsterer.",
    "clubs": [
     175,
     80
@@ -125,7 +171,7 @@
    "link": "https://www.sportschau.de/fussball/bundesliga/schalke-bricht-heimfluch-gegen-gladbach,video-bundesliga-fc-schalke-04-borussia-moenchengladbach-zusammenfassung-100.html",
    "source": "Sportschau",
    "published": "2026-12-20T23:00:32Z",
-   "teaser": "Die Königsblauen feiern gegen Gladbach ihr ersten Heimtore und den ersten Heimsieg der Saison. Mertcan Ayhan erzielt in der Nachspielzeit den entscheidenden Treffer.",
+   "teaser": "Schalke 04 feiert gegen Gladbach die ersten Heimtore und den ersten Heimsieg der Saison. Mertcan Ayhan erzielt in der Nachspielzeit den entscheidenden Treffer.",
    "clubs": [
     87,
     9
@@ -199,11 +245,11 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-   "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
+   "title": "Hoffenheim schießt Union Berlin tiefer in den Tabellenkeller",
    "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
    "source": "Sportschau",
    "published": "2026-12-20T23:00:09Z",
-   "teaser": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
+   "teaser": "Nach dem Sieg gegen die Bayern hatte Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
    "clubs": [
     40,
     175,
@@ -277,6 +323,19 @@
    "transfer": false
   },
   {
+   "id": "https://www.kicker.de/schalke-matchwinner-ayhan-gesteht-ungehorsam-1283045/artikel",
+   "title": "Schalke-Matchwinner Ayhan gesteht Ungehorsam",
+   "link": "https://www.kicker.de/schalke-matchwinner-ayhan-gesteht-ungehorsam-1283045/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T22:46:56Z",
+   "teaser": "Der FC Schalke machte sich und seinen Fans mit dem Last-Minute-Sieg über Gladbach das vielleicht schönste vorweihnachtliche Geschenk. Auf jeden Fall kannte die Freude am Sonntag kein Halten - da wog es auch nicht mehr ganz so schwer, dass …",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/licht-vertreibt-schatten-der-jahresabschluss-bringt-es-fuer-koeln-auf-den-punkt-1282752/artikel",
    "title": "Licht vertreibt Schatten: Der Jahresabschluss bringt es für Köln auf den Punkt",
    "link": "https://www.kicker.de/licht-vertreibt-schatten-der-jahresabschluss-bringt-es-fuer-koeln-auf-den-punkt-1282752/artikel",
@@ -331,6 +390,19 @@
    "transfer": false
   },
   {
+   "id": "https://www.kicker.de/wir-haben-uns-verdammt-nochmal-den-arsch-fuer-diesen-klub-aufzureissen-1283028/artikel",
+   "title": "\"Wir haben uns verdammt nochmal den Arsch für diesen Klub aufzureißen\"",
+   "link": "https://www.kicker.de/wir-haben-uns-verdammt-nochmal-den-arsch-fuer-diesen-klub-aufzureissen-1283028/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T21:11:40Z",
+   "teaser": "Buchstäblich in letzter Sekunde kassierte Borussia Mönchengladbach auf Schalke den Tiefschlag und stand trotz guter zweiter Hälfte mit leeren Händen da. Der Frust darüber saß tief - und verschaffte sich anschließend auch Luft.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/herkulesaufgabe-klassenerhalt-fans-muessen-sich-deutliche-sorgen-machen-1283024/video",
    "title": "Herkulesaufgabe Klassenerhalt: \"Fans müssen sich deutliche Sorgen machen\"",
    "link": "https://www.kicker.de/herkulesaufgabe-klassenerhalt-fans-muessen-sich-deutliche-sorgen-machen-1283024/video",
@@ -353,6 +425,19 @@
    "clubs": [
     87,
     9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rbb/rbb-analyse-zu-unions-15-gegen-hoffenheim-patschehaendchen-statt-plan-100.html",
+   "title": "Unions Debakel gegen TSG: Patschehändchen statt Plan",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-analyse-zu-unions-15-gegen-hoffenheim-patschehaendchen-statt-plan-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T20:32:21Z",
+   "teaser": "Im letzten Spiel des Jahres unterliegt der 1. FC Union der TSG Hoffenheim mit 1:5. Weil die Gäste es sehr gut machten. Und Union schleunigst ein paar gute Antworten auf sehr grundsätzliche Fragen finden muss.",
+   "clubs": [
+    175,
+    80
    ],
    "transfer": false
   },
@@ -391,6 +476,19 @@
    "teaser": "Mit einer bitteren Niederlage verabschiedet sich der VfB Stuttgart in die Winterpause. Der Traditionsklub läuft seinen Ansprüchen hinterher.",
    "clubs": [
     16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-zwischen-grosser-freude-und-noch-groesseren-zielen-100.html",
+   "title": "SC Freiburg zwischen großer Freude und noch größeren Zielen",
+   "link": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-zwischen-grosser-freude-und-noch-groesseren-zielen-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T19:45:02Z",
+   "teaser": "Nach dem Last-Minute-Sieg gegen den VfB Stuttgart steht der SC Freiburg auf Platz zwei und hat nur einen Punkt Rückstand auf den Spitzenreiter.",
+   "clubs": [
+    16,
+    112
    ],
    "transfer": false
   },
@@ -507,6 +605,19 @@
    "clubs": [
     16,
     112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
+   "title": "RB Leipzig: \"Unsere Mannschaft hat alles, um eine absolute Topmannschaft zu sein\"",
+   "link": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T13:51:37Z",
+   "teaser": "Nach den defensiv beunruhigenden Auftritten der letzten Wochen setzt RB Leipzig gegen Spitzenreiter Dortmund ein Ausrufezeichen. Sportchef Marcel Schäfer versieht sein Lob mit einem klaren Auftrag für das neue Jahr.",
+   "clubs": [
+    7,
+    1635
    ],
    "transfer": false
   },
@@ -2419,120 +2530,6 @@
     65
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/ausfall-in-muenchen-regeer-erleidet-gehirnerschuetterung-1280976/artikel",
-   "title": "Ausfall in München: Regeer erleidet Gehirnerschütterung",
-   "link": "https://www.kicker.de/ausfall-in-muenchen-regeer-erleidet-gehirnerschuetterung-1280976/artikel",
-   "source": "kicker",
-   "published": "2026-12-14T07:50:40Z",
-   "teaser": "Nicht nur aufgrund des Resultats schmerzt Werder Bremen die Niederlage gegen Bayer Leverkusen. Youri Regeer zog sich eine Gehirnerschütterung zu.",
-   "clubs": [
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wir-muessen-aufhoeren-darueber-zu-reden-dass-irgendwer-fehlt-1280981/artikel",
-   "title": "\"Wir müssen aufhören, darüber zu reden, dass irgendwer fehlt\"",
-   "link": "https://www.kicker.de/wir-muessen-aufhoeren-darueber-zu-reden-dass-irgendwer-fehlt-1280981/artikel",
-   "source": "kicker",
-   "published": "2026-12-14T07:46:59Z",
-   "teaser": "Das 1:3 bei der TSG Hoffenheim belegt, wie groß die Probleme des FC Bayern sind. Ersatzkapitän Jonathan Tah fasste seine Analyse in einen Satz - und will vom Thema Ausfälle nichts mehr hören.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-kaempft-mit-ambivalenter-gefuehlswelt-100.html",
-   "title": "Weihnachts-Euphorie? Eintracht Frankfurt kämpft mit ambivalenter Gefühlswelt",
-   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-kaempft-mit-ambivalenter-gefuehlswelt-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-14T06:13:04Z",
-   "teaser": "Die Richtung stimmt, die Länge der Schritte variiert bei Eintracht Frankfurt aber sehr: Der Punkt in Gladbach lässt Interpretationsspielraum, die Partie am kommenden Wochenende in Leverkusen hat entscheidenden Charakter.",
-   "clubs": [
-    6,
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gladbach-und-die-verspielten-punkte-das-ist-definitiv-in-den-koepfen-1280908/artikel",
-   "title": "Gladbach und die verspielten Punkte: \"Das ist definitiv in den Köpfen\"",
-   "link": "https://www.kicker.de/gladbach-und-die-verspielten-punkte-das-ist-definitiv-in-den-koepfen-1280908/artikel",
-   "source": "kicker",
-   "published": "2026-12-14T05:52:19Z",
-   "teaser": "Im fünften Pflichtspiel in Folge verspielt Borussia Mönchengladbach ein Sieg oder ein Remis in der letzten Viertelstunde. Die Reaktion auf den Gegentreffer zum 2:2 gegen Frankfurt war allerdings eine andere als in den Wochen zuvor. Darauf …",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-bundesliga-ist-zurueck-jetzt-die-naechsten-spieltage-simulieren-1218429/artikel",
-   "title": "Tabellenrechner: Wer wird Herbstmeister in der Bundesliga?",
-   "link": "https://www.kicker.de/die-bundesliga-ist-zurueck-jetzt-die-naechsten-spieltage-simulieren-1218429/artikel",
-   "source": "kicker",
-   "published": "2026-12-14T05:26:11Z",
-   "teaser": "Wer wird Herbstmeister? Wer klettert? Wer muss nach unten schauen? Im kicker-Tabellenrechner kannst du die nächsten Bundesliga-Spieltage durchspielen.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ilzer-froh-haben-wege-gefunden-das-bayern-spiel-zu-stressen-1280947/video",
-   "title": "Ilzer froh: \"Haben Wege gefunden, das Bayern-Spiel zu stressen\"",
-   "link": "https://www.kicker.de/ilzer-froh-haben-wege-gefunden-das-bayern-spiel-zu-stressen-1280947/video",
-   "source": "kicker",
-   "published": "2026-12-13T23:09:43Z",
-   "teaser": "Die Bayern erstmals in dieser Saison bezwungen: Nach dem 3:1-Triumph verrät Hoffenheim-Trainer Christian Ilzer, wie sein Team dem Rekordmeister mit permanentem Stress den Schneid abkaufte.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/stuttgarts-14-die-die-bremer-auf-die-palme-brachte-1279287/video",
-   "title": "Stuttgarts 14, die die Bremer auf die Palme brachte",
-   "link": "https://www.kicker.de/stuttgarts-14-die-die-bremer-auf-die-palme-brachte-1279287/video",
-   "source": "kicker",
-   "published": "2026-12-13T23:01:00Z",
-   "teaser": "Dieser Nummer 14 des VfB will Davie Selke an den Kragen. Im 14. Türchen unseres Video-Adventskalenders zeigen wir, warum.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/gladbach-vergeigt-befreiungsschlag-auch-gegen-frankfurt,spielbericht-gladbach-frankfurt-106.html",
-   "title": "Gladbach vergeigt Befreiungsschlag auch gegen Frankfurt",
-   "link": "https://www.sportschau.de/fussball/bundesliga/gladbach-vergeigt-befreiungsschlag-auch-gegen-frankfurt,spielbericht-gladbach-frankfurt-106.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:40Z",
-   "teaser": "Wieder war Borussia Mönchengladbach nah dran, wieder reichte es nicht zum Sieg: Das Schlusslicht lag gegen Eintracht Frankfurt zweimal vorn, teilte sich aber nur die Punkte.",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
-   "title": "Stuttgart kämpft sich gegen Union Berlin aus der Krise",
-   "link": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:38Z",
-   "teaser": "Der VfB Stuttgart hat sich mit einem knappen Heimsieg gegen den 1. FC Union aus seiner Ergebniskrise befreit. Die Berliner mussten lange in Unterzahl spielen.",
-   "clubs": [
-    16,
-    80
-   ],
-   "transfer": false
   }
  ]
 }
