@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:16:10Z",
+ "updated": "2026-12-21T01:31:07Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,293 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/blessin-jeder-der-da-mitziehen-will-kann-das-gerne-machen-1283077/video",
+   "title": "Blessin: \"Jeder, der da mitziehen will, kann das gerne machen\"",
+   "link": "https://www.kicker.de/blessin-jeder-der-da-mitziehen-will-kann-das-gerne-machen-1283077/video",
+   "source": "kicker",
+   "published": "2026-12-20T23:31:48Z",
+   "teaser": "Gladbach verpasst auf Schalke, nach einem harten Kampf Punkte mit ins nächste Jahr zu nehmen. Trainer Alexander Blessin kündigt derweil Transfers in der Winterperiode an.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+   "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
+   "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:53Z",
+   "teaser": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
+   "title": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:53Z",
+   "teaser": "Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
+   "clubs": [
+    100,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/keisuke-goto-bringt-breisgau-zum-kochen,video-bundesliga-sc-freiburg-vfb-stuttgart-zusammenfassung-100.html",
+   "title": "Bundesliga: Freiburg schockt den VfB Stuttgart spät",
+   "link": "https://www.sportschau.de/fussball/bundesliga/keisuke-goto-bringt-breisgau-zum-kochen,video-bundesliga-sc-freiburg-vfb-stuttgart-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:50Z",
+   "teaser": "Der SC Freiburg entscheidet das Duell gegen den VfB Stuttgart mit 2:1 für sich. Beide Teams spielen auf Sieg, ehe Freiburgs Goto in der Nachspielzeit den Lucky Punch setzt.",
+   "clubs": [
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
+   "title": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort",
+   "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:49Z",
+   "teaser": "Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-ueberrollt-ueberfordertes-union,video-bundesliga-1-fc-union-berlin-tsg-1899-hoffenheim-zusammenfassung-100.html",
+   "title": "Bundesliga: Hoffenheim überrollt überfordertes Union Berlin",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-ueberrollt-ueberfordertes-union,video-bundesliga-1-fc-union-berlin-tsg-1899-hoffenheim-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:44Z",
+   "teaser": "Die TSG Hoffenheim feiert bei Union Berlin einen 5:1-Kantersieg an der Alten Försterei. Für die Eisernen wird die Lage dagegen immer düsterer.",
+   "clubs": [
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/koeln-und-el-mala-kontern-mainzer-fruehstart,video-bundesliga-1-fsv-mainz-05-1-fc-koeln-zusammenfassung-100.html",
+   "title": "Bundesliga: Köln und El Mala kontern den Mainzer Frühstart",
+   "link": "https://www.sportschau.de/fussball/bundesliga/koeln-und-el-mala-kontern-mainzer-fruehstart,video-bundesliga-1-fsv-mainz-05-1-fc-koeln-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:42Z",
+   "teaser": "Der 1. FSV Mainz 05 und der 1. FC Köln trennen sich am 14. Bundesliga-Spieltag mit 2:2 und überwintern mit jeweils 17 Punkten im Tabellenmittelfeld.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+   "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
+   "link": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:35Z",
+   "teaser": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/schalke-bricht-heimfluch-gegen-gladbach,video-bundesliga-fc-schalke-04-borussia-moenchengladbach-zusammenfassung-100.html",
+   "title": "Bundesliga: Schalke bricht den Heimfluch gegen Gladbach",
+   "link": "https://www.sportschau.de/fussball/bundesliga/schalke-bricht-heimfluch-gegen-gladbach,video-bundesliga-fc-schalke-04-borussia-moenchengladbach-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:32Z",
+   "teaser": "Die Königsblauen feiern gegen Gladbach ihr ersten Heimtore und den ersten Heimsieg der Saison. Mertcan Ayhan erzielt in der Nachspielzeit den entscheidenden Treffer.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
+   "title": "SC Freiburg überwintert auf Platz zwei",
+   "link": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:24Z",
+   "teaser": "Der SC Freiburg hat mit einem Tor in letzter Sekunde den Sprung auf den zweiten Tabellenplatz geschafft - und den engagierten VfB Stuttgart geschockt.",
+   "clubs": [
+    16,
+    112
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-dreht-die-partie-gegen-paderborn,video-bundesliga-fc-augsburg-sc-paderborn-07-zusammenfassung-100.html",
+   "title": "Bundesliga: Augsburg dreht die Partie gegen Paderborn",
+   "link": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-dreht-die-partie-gegen-paderborn,video-bundesliga-fc-augsburg-sc-paderborn-07-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:19Z",
+   "teaser": "Der FC Augsburg feiert zum Jahresabschluss einen 3:2-Erfolg gegen den SC Paderborn. Nach der Pause kommen die Hausherren deutlich verbessert aus der Kabine und schlagen eiskalt zu.",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/nkunku-verhindert-dortmunder-weihnachtsmeisterschaft,video-bundesliga-rb-leipzig-borussia-dortmund-zusammenfassung-100.html",
+   "title": "Bundesliga: RB Leipzig stoppt Borussia Dortmund",
+   "link": "https://www.sportschau.de/fussball/bundesliga/nkunku-verhindert-dortmunder-weihnachtsmeisterschaft,video-bundesliga-rb-leipzig-borussia-dortmund-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:14Z",
+   "teaser": "RB Leipzig beendet mit einem 2:0-Heimsieg gegen Borussia Dortmund seine Mini-Krise nach zwei Bundesliga-Niederlagen in Folge und vermiest dem BVB das Weihnachtsfest.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-stoppt-gegen-bremen-abwaertstrend,video-bundesliga-fc-bayern-muenchen-sv-werder-bremen-zusammenfassung-100.html",
+   "title": "Bundesliga: Bayern stoppt gegen Bremen den Abwärtstrend",
+   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-stoppt-gegen-bremen-abwaertstrend,video-bundesliga-fc-bayern-muenchen-sv-werder-bremen-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:12Z",
+   "teaser": "Die Mini-Krise des FC Bayern München scheint vorerst beendet zu sein. Mit einem souveränen Sieg gegen Werder Bremen verabschiedet sich der Rekordmeister in die Winterpause.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+   "title": "Bayern München findet gegen Werder Bremen zurück in die Spur",
+   "link": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:11Z",
+   "teaser": "Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
+   "clubs": [
+    40,
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+   "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:09Z",
+   "teaser": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
+   "clubs": [
+    40,
+    175,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-ueberrennt-frankfurt-in-ueberzahl,video-bundesliga-bayer-04-leverkusen-eintracht-frankfurt-zusammenfassung-100.html",
+   "title": "Bundesliga: Leverkusen überrennt Frankfurt in Überzahl",
+   "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-ueberrennt-frankfurt-in-ueberzahl,video-bundesliga-bayer-04-leverkusen-eintracht-frankfurt-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:08Z",
+   "teaser": "Bayer Leverkusen verabschiedet sich mit einem 4:1-Sieg gegen Frankfurt in die Weihnachtspause. Das Ergebnis fällt jedoch deutlicher aus, als es der Spielverlauf vermuten lässt.",
+   "clubs": [
+    6,
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-904-schalke-feiert-last-minute-sieg-gegen-gladbach-100.html",
+   "title": "90+4! Schalke feiert Last-Minute-Sieg gegen Gladbach",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-904-schalke-feiert-last-minute-sieg-gegen-gladbach-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:06Z",
+   "teaser": "Was für ein Finish! Der FC Schalke hat nicht nur sein erstes Heimtor in dieser Saison erzielt, tief in der Nachspielzeit gelang Mertcan Ayhan sogar der Siegtreffer gegen Gladbach.",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/hamburg-klaut-einen-punkt-aus-elversberg,video-bundesliga-sv-07-elversberg-hamburger-sv-zusammenfassung-100.html",
+   "title": "Bundesliga: HSV klaut einen Punkt aus Elversberg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/hamburg-klaut-einen-punkt-aus-elversberg,video-bundesliga-sv-07-elversberg-hamburger-sv-zusammenfassung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:06Z",
+   "teaser": "Elversberg und Hamburg trennen sich mit 1:1. Für den HSV ist das Remis trotz Leistungssteigerung im zweiten Durchgang schmeichelhaft.",
+   "clubs": [
+    100,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+   "title": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn",
+   "link": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
+   "source": "Sportschau",
+   "published": "2026-12-20T23:00:05Z",
+   "teaser": "Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ich-war-eigentlich-hinten-eingeteilt-matchwinner-ayhan-gesteht-ungehorsam-1283045/artikel",
+   "title": "\"Ich war eigentlich hinten eingeteilt\": Matchwinner Ayhan gesteht Ungehorsam",
+   "link": "https://www.kicker.de/ich-war-eigentlich-hinten-eingeteilt-matchwinner-ayhan-gesteht-ungehorsam-1283045/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T22:46:56Z",
+   "teaser": "Der FC Schalke machte sich und seinen Fans mit dem Last-Minute-Sieg über Gladbach das vielleicht schönste vorweihnachtliche Geschenk. Auf jeden Fall kannte die Freude am Sonntag kein Halten - da wog es auch nicht mehr ganz so schwer, dass …",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/licht-vertreibt-schatten-der-jahresabschluss-bringt-es-fuer-koeln-auf-den-punkt-1282752/artikel",
+   "title": "Licht vertreibt Schatten: Der Jahresabschluss bringt es für Köln auf den Punkt",
+   "link": "https://www.kicker.de/licht-vertreibt-schatten-der-jahresabschluss-bringt-es-fuer-koeln-auf-den-punkt-1282752/artikel",
+   "source": "kicker",
+   "published": "2026-12-20T22:27:09Z",
+   "teaser": "Mal schlimm, mal ansehnlich: Der 1. FC Köln zeigt auch beim 2:2 in Mainz, weshalb er mit gemischten Gefühlen aus dem Jahr 2026 geht.",
+   "clubs": [
+    81,
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/so-niedergeschlagen-habe-ich-blessin-in-gladbach-noch-nicht-erlebt-1283063/video",
+   "title": "\"So niedergeschlagen habe ich Blessin in Gladbach noch nicht erlebt\"",
+   "link": "https://www.kicker.de/so-niedergeschlagen-habe-ich-blessin-in-gladbach-noch-nicht-erlebt-1283063/video",
+   "source": "kicker",
+   "published": "2026-12-20T22:25:53Z",
+   "teaser": "Der FC Schalke 04 feiert einen furiosen Last-Minute-Sieg gegen Borussia Mönchengladbach. Während die Knappen sich nach zwei Siegen in Folge Luft im Abstiegskampf verschaffen, wird es für die Fohlen immer brisanter. Aus Gelsenkirchen …",
+   "clubs": [
+    87,
+    9
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/dauerbrenner-upamecano-und-fuenf-debuetanten-die-kicker-elf-des-14-spieltags-1283031/slideshow",
    "title": "Dauerbrenner Upamecano und fünf Debütanten: Die kicker-Elf des 14. Spieltags",
    "link": "https://www.kicker.de/dauerbrenner-upamecano-und-fuenf-debuetanten-die-kicker-elf-des-14-spieltags-1283031/slideshow",
@@ -27,19 +314,6 @@
     1635,
     175,
     95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-   "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
-   "link": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-20T21:31:21Z",
-   "teaser": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
-   "clubs": [
-    81,
-    65
    ],
    "transfer": false
   },
@@ -134,20 +408,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-   "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-20T18:50:54Z",
-   "teaser": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
-   "clubs": [
-    40,
-    175,
-    80
-   ],
-   "transfer": false
-  },
-  {
    "id": "https://www.kicker.de/schusters-jubel-mit-folgen-meine-frau-wird-stinkig-sein-1282933/artikel",
    "title": "Schusters Jubel mit Folgen: \"Meine Frau wird stinkig sein\"",
    "link": "https://www.kicker.de/schusters-jubel-mit-folgen-meine-frau-wird-stinkig-sein-1282933/artikel",
@@ -197,19 +457,6 @@
     87,
     100,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
-   "title": "SC Freiburg überwintert auf Platz zwei",
-   "link": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-20T16:53:00Z",
-   "teaser": "Der SC Freiburg hat mit einem Tor in letzter Sekunde den Sprung auf den zweiten Tabellenplatz geschafft - und den engagierten VfB Stuttgart geschockt.",
-   "clubs": [
-    16,
-    112
    ],
    "transfer": false
   },
@@ -593,19 +840,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-   "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
-   "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T20:14:27Z",
-   "teaser": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
-   "clubs": [
-    7,
-    1635
-   ],
-   "transfer": false
-  },
-  {
    "id": "https://www.kicker.de/huetter-ganz-ehrlich-ich-haette-mir-weit-mehr-erwartet-von-leverkusen-1282673/video",
    "title": "Hütter: \"Ganz ehrlich, ich hätte mir weit mehr erwartet von Leverkusen\"",
    "link": "https://www.kicker.de/huetter-ganz-ehrlich-ich-haette-mir-weit-mehr-erwartet-von-leverkusen-1282673/video",
@@ -730,32 +964,6 @@
    "transfer": false
   },
   {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
-   "title": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T17:29:30Z",
-   "teaser": "Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
-   "clubs": [
-    100,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
-   "title": "FC Augsburg kämpft sich zum Heimsieg gegen SC Paderborn",
-   "link": "https://www.sportschau.de/fussball/bundesliga/augsburg-kaempft-sich-zum-heimsieg-gegen-paderborn,spielbericht-fc-augsburg-sc-paderborn-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T17:19:25Z",
-   "teaser": "Der FC Augsburg ist in der Fußball-Bundesliga auf Europa-Kurs. Beim Abschied von Kapitän Jeffrey Gouweleeuw feierte der FCA einen umkämpften Heimsieg gegen den SC Paderborn.",
-   "clubs": [
-    95,
-    31
-   ],
-   "transfer": false
-  },
-  {
    "id": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-borussia-dortmund,audiostream-rb-leipzig-gegen-borussia-dortmund-112.html",
    "title": "Live hören: RB Leipzig gegen Borussia Dortmund - Bundesliga",
    "link": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-borussia-dortmund,audiostream-rb-leipzig-gegen-borussia-dortmund-112.html",
@@ -765,19 +973,6 @@
    "clubs": [
     7,
     1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
-   "title": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort",
-   "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T16:28:22Z",
-   "teaser": "Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
-   "clubs": [
-    6,
-    91
    ],
    "transfer": false
   },
@@ -1126,32 +1321,6 @@
    "clubs": [
     40,
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
-   "title": "Bayern München findet gegen Werder Bremen zurück in die Spur",
-   "link": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T21:22:47Z",
-   "teaser": "Der zuletzt taumelnde FC Bayern München beendet das Fußballjahr 2026 versöhnlich. Den Sieg gegen Bremen ermöglichen auch zwei Startelf-Rückkehrer.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-904-schalke-feiert-last-minute-sieg-gegen-gladbach-100.html",
-   "title": "90+4! Schalke feiert Last-Minute-Sieg gegen Gladbach",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-904-schalke-feiert-last-minute-sieg-gegen-gladbach-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T21:20:00Z",
-   "teaser": "Was für ein Finish! Der FC Schalke hat nicht nur sein erstes Heimtor in dieser Saison erzielt, tief in der Nachspielzeit gelang Mertcan Ayhan sogar der Siegtreffer gegen Gladbach.",
-   "clubs": [
-    87,
-    9
    ],
    "transfer": false
   },
@@ -2362,178 +2531,6 @@
    "clubs": [
     16,
     80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/stuttgart-atmet-gegen-dezimierte-unioner-auf,video-bundesliga-vfb-stuttgart-1-fc-union-berlin-zusammenfassung-100.html",
-   "title": "Stuttgart atmet gegen dezimierte Unioner auf",
-   "link": "https://www.sportschau.de/fussball/bundesliga/stuttgart-atmet-gegen-dezimierte-unioner-auf,video-bundesliga-vfb-stuttgart-1-fc-union-berlin-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:37Z",
-   "teaser": "Der VfB Stuttgart gewinnt das letzte Heimspiel des Jahres mit 2:1 gegen Union Berlin. Die Eisernen spielten nach einer Gelb-Roten Karte ab der 36. Minute in Unterzahl.",
-   "clubs": [
-    16,
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/zwei-fuehrungen-reichen-gladbach-gegen-frankfurt-nicht,video-bundesliga-borussia-moenchengladbach-eintracht-frankfurt-zusammenfassung-100.html",
-   "title": "Zwei Führungen reichen Gladbach gegen Frankfurt nicht",
-   "link": "https://www.sportschau.de/fussball/bundesliga/zwei-fuehrungen-reichen-gladbach-gegen-frankfurt-nicht,video-bundesliga-borussia-moenchengladbach-eintracht-frankfurt-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:35Z",
-   "teaser": "Borussia Mönchengladbach lieferte gegen die Frankfurter Eintracht einen großen Kampf. Doch der erhoffte Befreiungsschlag für die \"Fohlen\" blieb aus.",
-   "clubs": [
-    91,
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
-   "title": "Traumtor Onyeka: SV Elversberg überrollt den SC Paderborn",
-   "link": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:33Z",
-   "teaser": "Klare Sache im Aufsteiger-Duell der Fußball-Bundesliga: Die SV Elversberg feierte beim SC Paderborn einen deutlichen Auswärtssieg - inklusive Traumtor.",
-   "clubs": [
-    31,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-verschaerft-die-bayern-krise,video-bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-zusammenfassung-100.html",
-   "title": "Hoffenheim verschärft die Bayern-Krise",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-verschaerft-die-bayern-krise,video-bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:31Z",
-   "teaser": "Die TSG Hoffenheim hat sich im Abstiegskampf Luft verschafft und gleichzeitig die Bayern tiefer in die Krise gestoßen. In Sinsheim war Adam Hlozek der Spieler des Abends.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/moore-glaenzt-bei-koelner-offensivspektaktel,video-bundesliga-1-fc-koeln-rb-leipzig-zusammenfassung-100.html",
-   "title": "Moore glänzt bei Kölner Offensivspektakel",
-   "link": "https://www.sportschau.de/fussball/bundesliga/moore-glaenzt-bei-koelner-offensivspektaktel,video-bundesliga-1-fc-koeln-rb-leipzig-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:27Z",
-   "teaser": "Der 1. FC Köln hat Favorit RB Leipzig in der Bundesliga geschlagen. Die Gastgeber überzeugen mit exzellentem Konterspiel und einem starken Rückhalt in Torwart Ron-Robert Zieler.",
-   "clubs": [
-    1635,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/schalke-schiesst-sich-gegen-hsv-frust-von-der-seele,spielbericht-bundesliga-hamburg-schalke-100.html",
-   "title": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag",
-   "link": "https://www.sportschau.de/fussball/bundesliga/schalke-schiesst-sich-gegen-hsv-frust-von-der-seele,spielbericht-bundesliga-hamburg-schalke-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:26Z",
-   "teaser": "Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg in der Fußball-Bundesliga eingefahren.",
-   "clubs": [
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/standards-lassen-dortmund-gegen-augsburg-jubeln,video-bundesliga-borussia-dortmund-fc-augsburg-zusammenfassung-100.html",
-   "title": "Standards lassen Dortmund gegen Augsburg jubeln",
-   "link": "https://www.sportschau.de/fussball/bundesliga/standards-lassen-dortmund-gegen-augsburg-jubeln,video-bundesliga-borussia-dortmund-fc-augsburg-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:24Z",
-   "teaser": "Borussia Dortmund jubelt dank vier Toren in Halbzeit eins über den nächsten Sieg in der Fußball-Bundesliga. Die Fuggerstädter Aufholjagd kommt zu spät.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html",
-   "title": "Freiburg dreht Rückstand gegen Mainz und überholt die Bayern",
-   "link": "https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:19Z",
-   "teaser": "Der SC Freiburg setzt sich am 13. Bundesliga-Spieltag souverän beim 1. FSV Mainz 05 durch. Mann des Spiels auf Seiten der Breisgauer ist Stürmer Igor Matanovic.",
-   "clubs": [
-    40,
-    112,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
-   "title": "Leverkusen nach Bremen-Sieg erster BVB-Verfolger",
-   "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:19Z",
-   "teaser": "Bayer 04 Leverkusen hat Werder Bremen in der Bundesliga souverän besiegt. Für ihre Leistung wird die Werkself mit dem zweiten Tabellenplatz belohnt.",
-   "clubs": [
-    7,
-    6,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html",
-   "title": "Hoffenheims Hlozek bestraft verunsicherte Bayern",
-   "link": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:18Z",
-   "teaser": "Der ersatzgeschwächte FC Bayern ist derzeit ein Schatten seiner selbst. Bei der TSG Hoffenheim verloren die Münchner fahrlässig und verdient.",
-   "clubs": [
-    40,
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
-   "title": "Freiburg bleibt dem BVB auf den Fersen",
-   "link": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:15Z",
-   "teaser": "Der SC Freiburg behauptet sich in der Tabellenspitze der Fußball-Bundesliga und gewinnt deutlich und überzeugend in Mainz. Igor Matanovic war mit einem Doppelpack spielentscheidend.",
-   "clubs": [
-    7,
-    112,
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
-   "title": "BVB schlägt Augsburg und verteidigt die Tabellenführung",
-   "link": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:09Z",
-   "teaser": "Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg.",
-   "clubs": [
-    7,
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/entfesselte-schalker-drehen-in-hamburg-auf,video-bundesliga-hamburger-sv-fc-schalke-04-zusammenfassung-100.html",
-   "title": "Entfesselte Schalker drehen in Hamburg auf",
-   "link": "https://www.sportschau.de/fussball/bundesliga/entfesselte-schalker-drehen-in-hamburg-auf,video-bundesliga-hamburger-sv-fc-schalke-04-zusammenfassung-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-13T23:00:08Z",
-   "teaser": "Der FC Schalke 04 hat nach neun Spielen ohne Sieg einen Erfolg in der Bundesliga gefeiert und beim HSV hochverdient mit 3:1 gewonnen.",
-   "clubs": [
-    100,
-    9
    ],
    "transfer": false
   }
