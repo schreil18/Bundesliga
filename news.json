@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:49:59Z",
+ "updated": "2026-12-22T00:24:27Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,41 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/wolfsburg-und-werder-qualifizieren-sich-fuer-finalserie-der-u-21-liga-1283477/artikel",
+   "title": "Wolfsburg und Werder qualifizieren sich für Finalserie der U-21-Liga",
+   "link": "https://www.kicker.de/wolfsburg-und-werder-qualifizieren-sich-fuer-finalserie-der-u-21-liga-1283477/artikel",
+   "source": "kicker",
+   "published": "2026-12-21T23:01:00Z",
+   "teaser": "Die erste Halbserie der zu dieser Saison eingeführten Bundesliga Talent Series ist abgeschlossen: Mit dem VfL Wolfsburg und Werder Bremen stehen zwei Teams bereits in der Finalserie.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-causa-claude-maurice-und-das-truegerische-laecheln-1282803/artikel",
+   "title": "Die Causa Claude-Maurice - und das trügerische Lächeln",
+   "link": "https://www.kicker.de/die-causa-claude-maurice-und-das-truegerische-laecheln-1282803/artikel",
+   "source": "kicker",
+   "published": "2026-12-21T19:30:00Z",
+   "teaser": "Mit drei Scorerpunkten schwang sich Alexis Claude-Maurice gegen Paderborn zum Matchwinner auf. War es sein letzter Einsatz für den FC Augsburg?",
+   "clubs": [
+    95,
+    31
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/die-jungstars-comebacker-und-durchstarter-der-bundesliga,besondere-spieler-saison-100.html",
+   "title": "Die Jungstars, Comebacker und Durchstarter der Bundesliga",
+   "link": "https://www.sportschau.de/fussball/bundesliga/die-jungstars-comebacker-und-durchstarter-der-bundesliga,besondere-spieler-saison-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-21T19:21:17Z",
+   "teaser": "Der erste Teil der Saison 2026/27 ist vorbei - und er hat außergewöhnliche Spieler-Geschichten hervorgebracht. Die vielleicht besondersten haben wir in unserer Bildergalerie zusammengetragen.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/costas-auftraege-nach-dem-neuen-vertrag-1282818/artikel",
    "title": "Costas Aufträge nach dem neuen Vertrag",
@@ -2495,40 +2530,6 @@
     7,
     95
    ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wehrle-zu-spielerverkaeufen-das-ist-schlichtweg-falsch-1281627/artikel",
-   "title": "Wehrle zu Spielerverkäufen: \"Das ist schlichtweg falsch\"",
-   "link": "https://www.kicker.de/wehrle-zu-spielerverkaeufen-das-ist-schlichtweg-falsch-1281627/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T10:19:42Z",
-   "teaser": "Der VfB Stuttgart und insbesondere Kapitän Deniz Undav bekommen aktuell von allen Seiten Gegenwind. Alexander Wehrle sieht indes keine Krise - und den VfB auch finanziell nicht unter Druck.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/mittelstaedt-ueber-undav-jeder-einzelne-steht-hinter-ihm-1281536/artikel",
-   "title": "Mittelstädt über Undav: \"Jeder Einzelne steht hinter ihm\"",
-   "link": "https://www.kicker.de/mittelstaedt-ueber-undav-jeder-einzelne-steht-hinter-ihm-1281536/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T06:49:11Z",
-   "teaser": "Beim VfB Stuttgart rückt man zusammen: Stellvertretend für die Mannschaft stärkt Maximilian Mittelstädt dem formschwachen Deniz Undav demonstrativ den Rücken.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/als-16-tore-zur-kicker-torjaegerkanone-reichten-1281022/video",
-   "title": "Als 16 Tore zur kicker-Torjägerkanone reichten",
-   "link": "https://www.kicker.de/als-16-tore-zur-kicker-torjaegerkanone-reichten-1281022/video",
-   "source": "kicker",
-   "published": "2026-12-15T23:01:00Z",
-   "teaser": "Niclas Füllkrug und Christopher Nkunku reichten in der Bundesliga-Saison 22/23 16 Tore aus, um sich die kicker-Torjägerkanone zu sichern.",
-   "clubs": [],
    "transfer": false
   }
  ]
