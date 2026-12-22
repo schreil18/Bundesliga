@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:24:27Z",
+ "updated": "2026-12-22T06:59:09Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,28 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/die-nummer-22-und-der-traumstart-im-hsv-trikot-1281117/video",
+   "title": "Die Nummer 22 und der Traumstart im HSV-Trikot",
+   "link": "https://www.kicker.de/die-nummer-22-und-der-traumstart-im-hsv-trikot-1281117/video",
+   "source": "kicker",
+   "published": "2026-12-22T05:58:26Z",
+   "teaser": "Als Weltstar kam Ruud van Nistelrooy zum HSV und in seinem zweiten Einsatz schien er alle Versprechen einzuhalten. Innerhalb weniger Minuten schnürte Hamburgs 22 seinen ersten Doppelpack.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Neymar verlängert bei Santos - Eichner winkt neuer Job",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T05:34:21Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/wolfsburg-und-werder-qualifizieren-sich-fuer-finalserie-der-u-21-liga-1283477/artikel",
    "title": "Wolfsburg und Werder qualifizieren sich für Finalserie der U-21-Liga",
@@ -46,7 +68,7 @@
    "link": "https://www.sportschau.de/fussball/bundesliga/die-jungstars-comebacker-und-durchstarter-der-bundesliga,besondere-spieler-saison-100.html",
    "source": "Sportschau",
    "published": "2026-12-21T19:21:17Z",
-   "teaser": "Der erste Teil der Saison 2026/27 ist vorbei - und er hat außergewöhnliche Spieler-Geschichten hervorgebracht. Die vielleicht besondersten haben wir in unserer Bildergalerie zusammengetragen.",
+   "teaser": "Der erste Teil der Saison 2026/27 ist vorbei, und er hat außergewöhnliche Spieler-Geschichten hervorgebracht. Die vielleicht bemerkenswertesten haben wir in unserer Bildergalerie zusammengetragen.",
    "clubs": [],
    "transfer": false
   },
@@ -59,18 +81,6 @@
    "teaser": "Der HSV hat eine sehr vorzeigbare Punkteausbeute und trotz der errungenen 17 Zähler viele Aufgaben. Die angestrebte Weiterentwicklung hängt auch vom Personalbestand ab.",
    "clubs": [
     100
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Eichner winkt neuer Job - Nächster Bayern-Anlauf bei Ngumoha?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-21T15:42:20Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    40
    ],
    "transfer": true
   },
@@ -2517,19 +2527,6 @@
    "published": "2026-12-16T12:58:48Z",
    "teaser": "Nach zähen Verletzungsproblemen kam Felix Götze in dieser Saison erst spät in Tritt. Zum Jahresende könnte er nun wieder zu einer zentralen Figur im Spiel des Aufsteigers werden.",
    "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/quarterback-veerman-und-der-vorteil-der-kurzen-paesse-1281549/artikel",
-   "title": "Quarterback Veerman und der Vorteil der kurzen Pässe",
-   "link": "https://www.kicker.de/quarterback-veerman-und-der-vorteil-der-kurzen-paesse-1281549/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T10:34:52Z",
-   "teaser": "Spätestens mit den drei Vorlagen gegen den FC Augsburg hat sich Joey Veerman bei Borussia Dortmund in den Vordergrund gespielt. Von einem auffällig unauffälligen Motor und einem überfälligen Schritt.",
-   "clubs": [
-    7,
-    95
-   ],
    "transfer": false
   }
  ]
