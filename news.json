@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:55:08Z",
+ "updated": "2026-12-22T20:47:21Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,38 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Teuchert vor Zweitliga-Rückkehr - Verliert Tuchel seinen Assistenten?",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T18:34:09Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
+   "title": "Welche deutschen Talente sich zur Freude von Jürgen Klopp entfalten",
+   "link": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-22T16:22:24Z",
+   "teaser": "Erst Younes Ebnoutalib und Wael Mohya, bald vielleicht Mick Schmetgens und Francis Onyeka: Jürgen Klopp schöpft in der Bundesliga aus einem größeren Talentpool als gedacht.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/ein-plan-mit-haken-leipzig-forciert-leih-abbruch-von-bitshiabu-1283644/artikel",
+   "title": "Ein Plan mit Haken: Leipzig forciert Leih-Abbruch von Bitshiabu",
+   "link": "https://www.kicker.de/ein-plan-mit-haken-leipzig-forciert-leih-abbruch-von-bitshiabu-1283644/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T15:38:08Z",
+   "teaser": "Mit der Ausleihe zu Galatasaray Istanbul sollte die Karriere von El Chadaille Bitshiabu wieder Fahrt aufnehmen. Doch das Gegenteil ist der Fall, weshalb RB Leipzig den Abbruch der Leihe forciert. Es gibt allerdings einen Haken.",
+   "clubs": [
+    1635
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/naechste-etappe-in-richtung-comeback-neuer-steht-wieder-auf-dem-platz-1283637/artikel",
    "title": "Nächste Etappe in Richtung Comeback: Neuer steht wieder auf dem Platz",
@@ -39,18 +71,6 @@
     16
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Entscheidung bei Langeneke gefallen? - HSV belohnt Youngster",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-22T14:02:35Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    100
-   ],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/krawalle-vor-dem-derby-schalke-nennt-erste-erkenntnisse-und-aendert-sein-sicherheitskonzept-1283612/artikel",
@@ -2509,28 +2529,6 @@
    "source": "kicker",
    "published": "2026-12-17T08:19:46Z",
    "teaser": "Dante sprach im Interview mit dem kicker über Vincent Kompany, dessen Arbeit und den Austausch mit dem Trainer der Profis.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-kapitaen-ohne-binde-el-khannouss-zahlt-das-neue-vertrauen-zurueck-1281662/artikel",
-   "title": "Ein Kapitän ohne Binde: El Khannouss zahlt das neue Vertrauen zurück",
-   "link": "https://www.kicker.de/ein-kapitaen-ohne-binde-el-khannouss-zahlt-das-neue-vertrauen-zurueck-1281662/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T05:17:26Z",
-   "teaser": "Während in Stuttgart fast alle um ihn herum kriseln, zeigt Bilal El Khannouss (22) auf einmal Führungsqualitäten. Der Marokkaner blüht in neuer Rolle und mit neuem Vertrauen ausgestattet auf.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/17-gelbe-karten-zum-unruehmlichen-bundesliga-rekord-1281046/video",
-   "title": "17 Gelbe Karten zum unrühmlichen Bundesliga-Rekord",
-   "link": "https://www.kicker.de/17-gelbe-karten-zum-unruehmlichen-bundesliga-rekord-1281046/video",
-   "source": "kicker",
-   "published": "2026-12-17T05:09:04Z",
-   "teaser": "Mit 17 Gelben Karten stellte Klaus Gjasula einen Bundesliga-Rekord auf. Im 17. Türchen unseres Video-Adventskalenders zeigen wir den historischen Moment.",
    "clubs": [],
    "transfer": false
   }
