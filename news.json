@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:59:09Z",
+ "updated": "2026-12-22T14:55:08Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,139 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/naechste-etappe-in-richtung-comeback-neuer-steht-wieder-auf-dem-platz-1283637/artikel",
+   "title": "Nächste Etappe in Richtung Comeback: Neuer steht wieder auf dem Platz",
+   "link": "https://www.kicker.de/naechste-etappe-in-richtung-comeback-neuer-steht-wieder-auf-dem-platz-1283637/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T14:16:30Z",
+   "teaser": "Das Comeback von Manuel Neuer beim FC Bayern rückt näher. Am Dienstag konnte der Weltmeister von 2014 erstmals seit Anfang November wieder torwartspezifisch trainieren.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/teenie-flut-beim-bvb-abfallendes-vfb-trio-18-besondere-fakten-zu-den-bundesligisten-1282685/artikel",
+   "title": "Teenie-Flut beim BVB, abfallendes VfB-Trio: 18 besondere Fakten zu den Bundesligisten",
+   "link": "https://www.kicker.de/teenie-flut-beim-bvb-abfallendes-vfb-trio-18-besondere-fakten-zu-den-bundesligisten-1282685/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T14:04:19Z",
+   "teaser": "Der eine benötigte nur acht Sekunden, die anderen 569 Minuten. Wir präsentieren Rekorde, Besonderheiten und Tiefpunkte der bisherigen Saison.",
+   "clubs": [
+    7,
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Entscheidung bei Langeneke gefallen? - HSV belohnt Youngster",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T14:02:35Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    100
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/krawalle-vor-dem-derby-schalke-nennt-erste-erkenntnisse-und-aendert-sein-sicherheitskonzept-1283612/artikel",
+   "title": "Krawalle vor dem Derby: Schalke nennt erste Erkenntnisse und ändert sein Sicherheitskonzept",
+   "link": "https://www.kicker.de/krawalle-vor-dem-derby-schalke-nennt-erste-erkenntnisse-und-aendert-sein-sicherheitskonzept-1283612/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T13:28:20Z",
+   "teaser": "Der FC Schalke 04 hat erste Erkenntnisse über die Ausschreitungen vor dem Revierderby gegen Borussia Dortmund veröffentlicht und wird sein Konzept bei Hochrisikospielen ändern.",
+   "clubs": [
+    7,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-kroesche-frankfurt-trennt-sich-auch-von-sportdirektor-hardung-1283609/artikel",
+   "title": "Nach Krösche: Frankfurt trennt sich auch von Sportdirektor Hardung",
+   "link": "https://www.kicker.de/nach-kroesche-frankfurt-trennt-sich-auch-von-sportdirektor-hardung-1283609/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T12:45:48Z",
+   "teaser": "Nach Markus Krösche verlässt auch Sportdirektor Timmo Hardung Eintracht Frankfurt. Das verkündete die SGE am Dienstag. Die Sportliche Leitung rund um den neuen Sportvorstand Joti Chatzialexiou stellt sich damit neu auf.",
+   "clubs": [
+    91
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/frankfurt-muss-gegen-schalke-auf-baum-verzichten-1283429/artikel",
+   "title": "Frankfurt muss gegen Schalke auf Baum verzichten",
+   "link": "https://www.kicker.de/frankfurt-muss-gegen-schalke-auf-baum-verzichten-1283429/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T12:35:56Z",
+   "teaser": "Eintracht Frankfurt muss im Heimspiel gegen Schalke auf Elias Baum verzichten. Der Außenverteidiger wurde nach seiner Roten Karte gegen Leverkusen für ein Spiel gesperrt.",
+   "clubs": [
+    6,
+    91,
+    9
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-dortmunds-waldemar-anton-fuer-drei-spiele-gesperrt-100.html",
+   "title": "Dortmunds Waldemar Anton für drei Spiele gesperrt",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-dortmunds-waldemar-anton-fuer-drei-spiele-gesperrt-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-22T12:29:00Z",
+   "teaser": "Borussia Dortmund muss im Titelkampf der Fußball-Bundesliga bis zum Ende der Hinrunde auf Abwehr-Stütze Waldemar Anton verzichten.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/winterpause-verlaengert-dfb-sperrt-anton-nach-taetlichkeit-1282795/artikel",
+   "title": "Winterpause verlängert: DFB sperrt Anton nach Tätlichkeit",
+   "link": "https://www.kicker.de/winterpause-verlaengert-dfb-sperrt-anton-nach-taetlichkeit-1282795/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T11:51:04Z",
+   "teaser": "Waldemar Anton kassierte in Leipzig die dritte Rote Karte seiner Profikarriere. Nun gab das DFB-Sportgericht das Strafmaß für den BVB-Innenverteidiger bekannt.",
+   "clubs": [
+    7,
+    1635
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/talent-series-85800-zusaetzliche-spielminuten-fuer-790-spieler,talent-series-fuer-bundesliga-ein-erfolg-100.html",
+   "title": "Nachwuchsförderung: Bundesliga wertet Talent Series als Erfolg",
+   "link": "https://www.sportschau.de/fussball/bundesliga/talent-series-85800-zusaetzliche-spielminuten-fuer-790-spieler,talent-series-fuer-bundesliga-ein-erfolg-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-22T11:16:21Z",
+   "teaser": "Die Bundesliga Talent Series soll jungen Spielern unter Ausschluss der Öffentlichkeit die oft vermisste Einsatzzeit bringen. Die Bundesliga wertet die Hinrunde bereits als vollen Erfolg.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-so-laeuft-es-in-der-talent-series-was-zaehlt-ist-zeit-aufm-platz-100.html",
+   "title": "Bundesliga Talent Series: Was zählt, ist Zeit aufm Platz",
+   "link": "https://www.sportschau.de/regional/hr/hr-so-laeuft-es-in-der-talent-series-was-zaehlt-ist-zeit-aufm-platz-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-22T10:57:06Z",
+   "teaser": "Mit der Talent Series hat die Bundesliga im Sommer einen neuen Wettbewerb geschaffen, um Talenten mehr Spielpraxis zu ermöglichen. Das könnte eine gute Idee gewesen sein.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/vfb-stuttgart-verlaengert-zusammenarbeit-mit-sportfive-langfristig-1283567/artikel",
+   "title": "VfB Stuttgart verlängert Zusammenarbeit mit Sportfive langfristig",
+   "link": "https://www.kicker.de/vfb-stuttgart-verlaengert-zusammenarbeit-mit-sportfive-langfristig-1283567/artikel",
+   "source": "kicker",
+   "published": "2026-12-22T10:38:50Z",
+   "teaser": "Sportfive bleibt Vermarktungspartner des VfB Stuttgart. Der Bundesligist hat die Zusammenarbeit mit der internationalen Sportbusiness- und Marketingagentur langfristig verlängert.",
+   "clubs": [
+    16
+   ],
+   "transfer": true
+  },
+  {
    "id": "https://www.kicker.de/die-nummer-22-und-der-traumstart-im-hsv-trikot-1281117/video",
    "title": "Die Nummer 22 und der Traumstart im HSV-Trikot",
    "link": "https://www.kicker.de/die-nummer-22-und-der-traumstart-im-hsv-trikot-1281117/video",
@@ -26,16 +159,6 @@
     100
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Neymar verlängert bei Santos - Eichner winkt neuer Job",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-22T05:34:21Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/wolfsburg-und-werder-qualifizieren-sich-fuer-finalserie-der-u-21-liga-1283477/artikel",
@@ -85,6 +208,18 @@
    "transfer": true
   },
   {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-schalke-sucht-spieler-mit-tempo-in-kopf-und-fuss-100.html",
+   "title": "Schalke sucht Spieler mit Tempo in Kopf und Fuß",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-schalke-sucht-spieler-mit-tempo-in-kopf-und-fuss-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-21T16:44:00Z",
+   "teaser": "Schalke hofft auf eine ähnlich starke Transferperiode wie im vergangenen Winter. Frank Baumann gibt Einblick in seine Pläne.",
+   "clubs": [
+    9
+   ],
+   "transfer": true
+  },
+  {
    "id": "https://www.kicker.de/talfahrt-hat-folgen-union-nimmt-umfassende-aenderungen-am-staff-vor-1283401/artikel",
    "title": "Talfahrt hat Folgen: Union nimmt umfassende Änderungen am Staff vor",
    "link": "https://www.kicker.de/talfahrt-hat-folgen-union-nimmt-umfassende-aenderungen-am-staff-vor-1283401/artikel",
@@ -122,7 +257,7 @@
   },
   {
    "id": "https://www.sportschau.de/fussball/bundesliga/die-neue-konstellation-im-keller,abstiegskampf-mit-zwei-klaren-verlierern-vor-dem-jahreswechsel-100.html",
-   "title": "Die neue Konstellation im Keller",
+   "title": "Ein Tor, das alles verändert hat - die neue Konstellation im Keller",
    "link": "https://www.sportschau.de/fussball/bundesliga/die-neue-konstellation-im-keller,abstiegskampf-mit-zwei-klaren-verlierern-vor-dem-jahreswechsel-100.html",
    "source": "Sportschau",
    "published": "2026-12-21T13:44:18Z",
@@ -2396,136 +2531,6 @@
    "source": "kicker",
    "published": "2026-12-17T05:09:04Z",
    "teaser": "Mit 17 Gelben Karten stellte Klaus Gjasula einen Bundesliga-Rekord auf. Im 17. Türchen unseres Video-Adventskalenders zeigen wir den historischen Moment.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/lewandowskis-gedanken-zur-bayern-rueckkehr-ich-wuerde-gerne-helfen-1281787/artikel",
-   "title": "Lewandowskis Gedanken zur Bayern-Rückkehr: \"Ich würde gerne helfen\"",
-   "link": "https://www.kicker.de/lewandowskis-gedanken-zur-bayern-rueckkehr-ich-wuerde-gerne-helfen-1281787/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T19:12:27Z",
-   "teaser": "Im Rahmen der Enthüllung eines Wandgemäldes, das sein Konterfei zeigt, gab sich Robert Lewandowski in Plauderlaune. Er würde dem FC Bayern München in dessen aktueller Situation \"gerne helfen\", hält einen Winterwechsel zum Rekordmeister …",
-   "clubs": [
-    40
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/gouweleeuw-mit-emotionalen-worten-kreis-schliesst-sich-fuer-mich-1281739/video",
-   "title": "Gouweleeuw mit emotionalen Worten: \"Kreis schließt sich für mich\"",
-   "link": "https://www.kicker.de/gouweleeuw-mit-emotionalen-worten-kreis-schliesst-sich-fuer-mich-1281739/video",
-   "source": "kicker",
-   "published": "2026-12-16T15:16:58Z",
-   "teaser": "Jeffrey Gouweleeuw beendet überraschend bereits zur Winterpause seine Karriere. Nach langen Jahren in Augsburg richtete er in einer Videobotschaft emotionale Worte an die Fans.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gouweleeuw-vor-dem-abschied-die-bundesliga-rekordspieler-der-18-erstligisten-1009243/slideshow",
-   "title": "Gouweleeuw vor dem Abschied: Die Bundesliga-Rekordspieler der 18 Erstligisten",
-   "link": "https://www.kicker.de/gouweleeuw-vor-dem-abschied-die-bundesliga-rekordspieler-der-18-erstligisten-1009243/slideshow",
-   "source": "kicker",
-   "published": "2026-12-16T15:10:43Z",
-   "teaser": "Jeffrey Gouweleeuw beendet am Samstag seine Karriere als amtierender Rekordspieler des FC Augsburg in der Bundesliga. Aber wer hat bei den anderen 17 Bundesligisten die Nase vorn? Ein Überblick.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel",
-   "title": "Großes Leistungsgefälle in der Eintracht-Abwehr: Winter-Transfers als Chance und Verpflichtung",
-   "link": "https://www.kicker.de/grosses-leistungsgefaelle-in-der-eintracht-abwehr-winter-transfers-als-chance-und-verpflichtung-1281587/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T15:02:46Z",
-   "teaser": "Die Eintracht-Abwehr steht weiterhin nicht sattelfest, in Leverkusen kommt es einmal mehr zur Reifeprüfung. Danach ist Sportvorstand Joti Chatzialexiou gefordert: Wie viele neue Verteidiger sollte er im Winter an Land ziehen?",
-   "clubs": [
-    6
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-fc-augsburg-rekordspieler-gouweleeuw-beendet-karriere-102.html",
-   "title": "Augsburgs Rekordspieler Gouweleeuw beendet zur Winterpause seine Karriere",
-   "link": "https://www.sportschau.de/regional/br/br-fc-augsburg-rekordspieler-gouweleeuw-beendet-karriere-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-16T14:43:00Z",
-   "teaser": "Der Augsburger Jeffrey Gouweleeuw beendet seine aktive Karriere zur Winterpause. Mit 277 Bundesligaspielen für den FCA ist der Innenverteidiger Rekordspieler des Vereins und wird beim letzten Heimspiel dieses Jahres gegen Paderborn …",
-   "clubs": [
-    95,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/polzins-naechster-umbau-ist-gewollt-1281709/artikel",
-   "title": "Polzins nächster Umbau ist gewollt",
-   "link": "https://www.kicker.de/polzins-naechster-umbau-ist-gewollt-1281709/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T14:34:18Z",
-   "teaser": "Für den HSV geht es nach Wochen und Monaten mit etlichen Ausfällen in Elversberg darum, die vorzeigbare Ausgangslage aufrechtzuerhalten. Die Personalsituation lässt erstmals wieder vereinzelte Optionen zu.",
-   "clubs": [
-    100,
-    198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nur-146-einsatzminuten-fuer-trimmel-fuer-mich-ist-das-die-schwierigste-saison-bei-union-1281688/artikel",
-   "title": "Nur 146 Einsatzminuten für Trimmel: \"Für mich ist das die schwierigste Saison bei Union\"",
-   "link": "https://www.kicker.de/nur-146-einsatzminuten-fuer-trimmel-fuer-mich-ist-das-die-schwierigste-saison-bei-union-1281688/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T14:04:02Z",
-   "teaser": "Der 39-Jährige ist aktuell auf dem Platz nicht gefragt, denkt aber trotzdem nicht daran, im Sommer seine Karriere zu beenden. Sein Vertrag bei den Eisernen läuft aus.",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/abschied-am-samstag-gouweleeuw-beendet-karriere-schon-im-winter-1281699/artikel",
-   "title": "Abschied am Samstag: Gouweleeuw beendet Karriere schon im Winter",
-   "link": "https://www.kicker.de/abschied-am-samstag-gouweleeuw-beendet-karriere-schon-im-winter-1281699/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T13:59:05Z",
-   "teaser": "Er ist Bundesliga-Rekordspieler des FC Augsburg und der Niederländer mit den meisten Einsätzen in der Liga-Historie. Obwohl sein Vertrag bis Saisonende gelaufen wäre, beendet Jeff Gouweleeuw am Samstag seine Karriere.",
-   "clubs": [
-    95
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/el-mala-scherzt-bei-moore-frage-eigentlich-hassen-wir-uns-1281695/video",
-   "title": "El Mala scherzt bei Moore-Frage: \"Eigentlich hassen wir uns\"",
-   "link": "https://www.kicker.de/el-mala-scherzt-bei-moore-frage-eigentlich-hassen-wir-uns-1281695/video",
-   "source": "kicker",
-   "published": "2026-12-16T13:20:28Z",
-   "teaser": "Nachdem Said El Mala bereits online deutlich mit Gerüchten aufräumte, es könnte atmosphärische Störungen zwischen ihm und Mikey Moore geben, griff er diese nun scherzhaft nochmals auf.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/el-mala-und-sein-moment-des-jahres-boah-jetzt-hast-du-mich-erwischt-1281691/video",
-   "title": "El Mala und sein Moment des Jahres: \"Boah, jetzt hast du mich erwischt\"",
-   "link": "https://www.kicker.de/el-mala-und-sein-moment-des-jahres-boah-jetzt-hast-du-mich-erwischt-1281691/video",
-   "source": "kicker",
-   "published": "2026-12-16T13:10:59Z",
-   "teaser": "In der Mixed Zone vor dem letzten Spiel des Jahres in Mainz blickte Said El Mala auf sein Fußballjahr 2026 zurück. Dazu sprach er auch noch über das Thema Neujahrsvorsätze.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/an-alter-wirkungsstaette-goetzes-wichtigkeit-mit-wort-und-tat-1281646/artikel",
-   "title": "An alter Wirkungsstätte: Götzes Wichtigkeit mit Wort und Tat",
-   "link": "https://www.kicker.de/an-alter-wirkungsstaette-goetzes-wichtigkeit-mit-wort-und-tat-1281646/artikel",
-   "source": "kicker",
-   "published": "2026-12-16T12:58:48Z",
-   "teaser": "Nach zähen Verletzungsproblemen kam Felix Götze in dieser Saison erst spät in Tritt. Zum Jahresende könnte er nun wieder zu einer zentralen Figur im Spiel des Aufsteigers werden.",
    "clubs": [],
    "transfer": false
   }
