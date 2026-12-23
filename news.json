@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:15:08Z",
+ "updated": "2026-12-23T07:47:06Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,30 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/fall-potocnik-staatsanwaltschaft-stellt-verfahren-ein-1283757/artikel",
+   "title": "Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein",
+   "link": "https://www.kicker.de/fall-potocnik-staatsanwaltschaft-stellt-verfahren-ein-1283757/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T06:20:44Z",
+   "teaser": "Der jahrelange Transferstreit zwischen Bundesligist 1. FC Köln und Olimpija Ljubljana um das slowenische Sturmtalent Jaka Cuber Potocnik ist endgültig beendet.",
+   "clubs": [
+    65
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/intensives-jahr-mit-kleinem-downer-laimer-ist-fussballer-des-jahres-in-oesterreich-1283756/artikel",
+   "title": "\"Intensives Jahr mit kleinem Downer\": Laimer ist Fußballer des Jahres in Österreich",
+   "link": "https://www.kicker.de/intensives-jahr-mit-kleinem-downer-laimer-ist-fussballer-des-jahres-in-oesterreich-1283756/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T05:40:26Z",
+   "teaser": "Krönender Abschluss eines erfolgreichen Jahres. Nach dem Gewinn des Doubles mit dem FC Bayern wird Konrad Laimer in seiner Heimat zum Fußballer des Jahres gekürt.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/ein-treffer-vom-mittelkreis-ueber-den-sich-nur-der-gegner-freut-1281430/video",
    "title": "Ein Treffer vom Mittelkreis, über den sich nur der Gegner freut",
@@ -2512,26 +2536,6 @@
     40,
     134
    ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dante-upamecano-ist-der-beste-innenverteidiger-der-welt-1279852/video",
-   "title": "Dante: Upamecano ist der beste Innenverteidiger der Welt",
-   "link": "https://www.kicker.de/dante-upamecano-ist-der-beste-innenverteidiger-der-welt-1279852/video",
-   "source": "kicker",
-   "published": "2026-12-17T08:20:20Z",
-   "teaser": "Dante sprach im Interview mit dem kicker über Dayot Upamecano und sieht im Franzosen den aktuell besten Innenverteidiger der Welt.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dantes-lustige-anekdote-zu-heynckes-dante-hombre-1279851/video",
-   "title": "Dantes lustige Anekdote zu Heynckes: \"Dante hombre!\"",
-   "link": "https://www.kicker.de/dantes-lustige-anekdote-zu-heynckes-dante-hombre-1279851/video",
-   "source": "kicker",
-   "published": "2026-12-17T08:20:05Z",
-   "teaser": "Dante sprach im Interview mit dem kicker über seine ehemaligen Trainer. Dabei hatte er nur Lob für Pep Guardiola, Lucien Favre und Jupp Heynckes. Zu Letzterem hat er bis heute noch regelmäßig Kontakt.",
-   "clubs": [],
    "transfer": false
   }
  ]
