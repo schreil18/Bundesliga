@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:47:21Z",
+ "updated": "2026-12-23T01:15:08Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,18 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/ein-treffer-vom-mittelkreis-ueber-den-sich-nur-der-gegner-freut-1281430/video",
+   "title": "Ein Treffer vom Mittelkreis, über den sich nur der Gegner freut",
+   "link": "https://www.kicker.de/ein-treffer-vom-mittelkreis-ueber-den-sich-nur-der-gegner-freut-1281430/video",
+   "source": "kicker",
+   "published": "2026-12-22T23:01:00Z",
+   "teaser": "Christoph Kramer erlebte im November 2014 einen rabenschwarzen Tag gegen den BVB. Das Eigentor der Nummer 23 zum 0:1-Endstand ist eines der kuriosesten der Bundesliga-Geschichte.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
    "title": "Teuchert vor Zweitliga-Rückkehr - Verliert Tuchel seinen Assistenten?",
@@ -2519,16 +2531,6 @@
    "source": "kicker",
    "published": "2026-12-17T08:20:05Z",
    "teaser": "Dante sprach im Interview mit dem kicker über seine ehemaligen Trainer. Dabei hatte er nur Lob für Pep Guardiola, Lucien Favre und Jupp Heynckes. Zu Letzterem hat er bis heute noch regelmäßig Kontakt.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dante-ueber-vorbild-kompany-er-ist-krass-1279850/video",
-   "title": "Dante über \"Vorbild\" Kompany: \"Er ist krass\"",
-   "link": "https://www.kicker.de/dante-ueber-vorbild-kompany-er-ist-krass-1279850/video",
-   "source": "kicker",
-   "published": "2026-12-17T08:19:46Z",
-   "teaser": "Dante sprach im Interview mit dem kicker über Vincent Kompany, dessen Arbeit und den Austausch mit dem Trainer der Profis.",
    "clubs": [],
    "transfer": false
   }
