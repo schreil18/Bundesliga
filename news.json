@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:42:09Z",
+ "updated": "2026-12-23T21:14:45Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,52 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/alle-infos-zum-winter-transferfenster-und-was-im-europapokal-gilt-964067/artikel",
+   "title": "Alle Infos zum Winter-Transferfenster - und was im Europapokal gilt",
+   "link": "https://www.kicker.de/alle-infos-zum-winter-transferfenster-und-was-im-europapokal-gilt-964067/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T17:44:48Z",
+   "teaser": "Wann öffnet und schließt das Winter-Transferfenster? Was ist danach noch möglich? Und wann dürfen Neuzugänge in der Champions League nachgemeldet werden? Ein Überblick über die wichtigsten Infos zur Wechselperiode im Januar.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/gruell-und-werder-im-gleichschritt-aus-dem-tritt-geraten-1283866/artikel",
+   "title": "Grüll und Werder: Im Gleichschritt aus dem Tritt geraten",
+   "link": "https://www.kicker.de/gruell-und-werder-im-gleichschritt-aus-dem-tritt-geraten-1283866/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T17:20:04Z",
+   "teaser": "Als es bei Marco Grüll zu Beginn der Saison lief, lief es beim SV Werder Bremen - und als das zuletzt nicht mehr so der Fall war, machte sich das ebenfalls bemerkbar.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/einer-der-besten-trainer-der-bundesliga-wehrle-kuendigt-vertragsgespraeche-mit-hoeness-an-1283922/artikel",
+   "title": "\"Einer der besten Trainer der Bundesliga\": Wehrle kündigt Vertragsgespräche mit Hoeneß an",
+   "link": "https://www.kicker.de/einer-der-besten-trainer-der-bundesliga-wehrle-kuendigt-vertragsgespraeche-mit-hoeness-an-1283922/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T16:41:50Z",
+   "teaser": "Der VfB Stuttgart überwintert mit nur 17 Punkten aus 14 Spielen auf dem 13. Platz - zu wenig für die Ansprüche der Schwaben. Dennoch stärkt Vorstandsvorsitzender Alexander Wehrle Trainer Sebastian Hoeneß nicht nur den Rücken, er kündigt …",
+   "clubs": [
+    16
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel",
+   "title": "Tahs Kritik wegen Musiala: Bayern-Bosse \"könnten sich entschuldigen\"",
+   "link": "https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T15:57:16Z",
+   "teaser": "Auch Jonathan Tah haben die Aussagen der Bayern-Verantwortlichen in der Causa Jamal Musiala irritiert. In einem Interview stellt sich der Ersatzkapitän hinter seinen Mitspieler.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
    "title": "Köln ruft Bakatukanda zurück - Teuchert vor Zweitliga-Rückkehr",
@@ -2485,56 +2531,6 @@
    "clubs": [
     40,
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/neue-chance-fuer-lynen-werders-personal-puzzle-fuer-den-zahnarzt-besuch-in-muenchen-1281904/artikel",
-   "title": "Neue Chance für Lynen: Werders Personal-Puzzle für den \"Zahnarzt-Besuch\" in München",
-   "link": "https://www.kicker.de/neue-chance-fuer-lynen-werders-personal-puzzle-fuer-den-zahnarzt-besuch-in-muenchen-1281904/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T11:08:06Z",
-   "teaser": "Nach zuletzt zwei Niederlagen endet das Jahr für Werder Bremen am Freitag mit dem Auftritt beim FC Bayern. Ob die Reise in den Süden derart schmerzhaft wird, wie von Sebastian Prödl anno 2015 angedeutet, wird maßgeblich an Senne Lynen …",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/neue-bayern-sorgen-vor-bremen-es-gibt-wieder-ein-paar-fragezeichen-1281890/artikel",
-   "title": "Neue Bayern-Sorgen vor Bremen: \"Es gibt wieder ein paar Fragezeichen\"",
-   "link": "https://www.kicker.de/neue-bayern-sorgen-vor-bremen-es-gibt-wieder-ein-paar-fragezeichen-1281890/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T09:57:07Z",
-   "teaser": "Am Freitag bekommt es der FC Bayern mit Werder Bremen zu tun. Die brenzlige Personallage scheint sich sogar zu verschärfen.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wird-so-viel-spekuliert-freund-reagiert-auf-lewandowski-interview-1281928/video",
-   "title": "\"Wird so viel spekuliert\": Freund reagiert auf Lewandowski-Interview",
-   "link": "https://www.kicker.de/wird-so-viel-spekuliert-freund-reagiert-auf-lewandowski-interview-1281928/video",
-   "source": "kicker",
-   "published": "2026-12-17T09:54:37Z",
-   "teaser": "Christoph Freund reagierte auf der Pressekonferenz des FC Bayern auf die Aussagen von Robert Lewandowski in einem polnischen Interview.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-bayern-ist-nicht-wie-vereine-in-der-premier-league-1281925/video",
-   "title": "Kompany: \"Bayern ist nicht wie Vereine in der Premier League\"",
-   "link": "https://www.kicker.de/kompany-bayern-ist-nicht-wie-vereine-in-der-premier-league-1281925/video",
-   "source": "kicker",
-   "published": "2026-12-17T09:46:51Z",
-   "teaser": "Vincent Kompany erklärte seine Sicht auf Bayerns anstehende Reise nach Nairobi und das Testspiel gegen Ajax Amsterdam.",
-   "clubs": [
-    40
    ],
    "transfer": false
   }
