@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:47:06Z",
+ "updated": "2026-12-23T15:42:09Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,42 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Köln ruft Bakatukanda zurück - Teuchert vor Zweitliga-Rückkehr",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T15:32:18Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    65
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/als-fink-fuer-den-ksc-die-bayern-aus-dem-pokal-schoss-1283886/video",
+   "title": "Als Fink für den KSC die Bayern aus dem Pokal schoss",
+   "link": "https://www.kicker.de/als-fink-fuer-den-ksc-die-bayern-aus-dem-pokal-schoss-1283886/video",
+   "source": "kicker",
+   "published": "2026-12-23T13:33:15Z",
+   "teaser": "Thorsten Fink kehrt 29 Jahren nach seinen Wechsel zum FC Bayern nach Karlsruhe zurück. In seiner letzten Saison traf er für die Badener gleich gegen beide Münchner Vereine.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/frueherer-eintracht-praesident-ohms-ist-tot-1283849/artikel",
+   "title": "Früherer Eintracht-Präsident Ohms ist tot",
+   "link": "https://www.kicker.de/frueherer-eintracht-praesident-ohms-ist-tot-1283849/artikel",
+   "source": "kicker",
+   "published": "2026-12-23T11:22:58Z",
+   "teaser": "Matthias Ohms führte Eintracht Frankfurt durch eine sportlich erfolgreiche Phase und half dem Klub zuvor mit einer Millionenbürgschaft. Doch seine Präsidentschaft endete mit dem Abstieg 1996. Nun ist Ohms verstorben.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/fall-potocnik-staatsanwaltschaft-stellt-verfahren-ein-1283757/artikel",
    "title": "Fall Potocnik: Staatsanwaltschaft stellt Verfahren ein",
@@ -52,18 +88,8 @@
    "transfer": false
   },
   {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Teuchert vor Zweitliga-Rückkehr - Verliert Tuchel seinen Assistenten?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-22T18:34:09Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
-  },
-  {
    "id": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
-   "title": "Welche deutschen Talente sich zur Freude von Jürgen Klopp entfalten",
+   "title": "Neue für Klopp? Die Bundesliga strotzt vor deutschen Talenten",
    "link": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
    "source": "Sportschau",
    "published": "2026-12-22T16:22:24Z",
@@ -2509,32 +2535,6 @@
    "teaser": "Vincent Kompany erklärte seine Sicht auf Bayerns anstehende Reise nach Nairobi und das Testspiel gegen Ajax Amsterdam.",
    "clubs": [
     40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
-   "title": "Umfrage: Gewinnt Bayern den Jahresabschluss gegen Bremen?",
-   "link": "https://www.kicker.de/umfrage-gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T09:02:11Z",
-   "teaser": "Im letzten Heimspiel des Jahres trifft der FC Bayern am Freitagabend auf Werder Bremen. Gelingt den Münchnern dabei ein Sieg?",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
-   "title": "Gewinnt Bayern den Jahresabschluss gegen Bremen?",
-   "link": "https://www.kicker.de/gewinnt-bayern-den-jahresabschluss-gegen-bremen-1281898/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T09:02:11Z",
-   "teaser": "Im letzten Heimspiel des Jahres trifft der FC Bayern am Freitagabend auf Werder Bremen. Gelingt den Münchnern dabei ein Sieg?",
-   "clubs": [
-    40,
-    134
    ],
    "transfer": false
   }
