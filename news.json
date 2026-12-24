@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:49:00Z",
+ "updated": "2026-12-24T08:42:37Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,26 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/schnellstes-tor-und-juengster-profi-zwoelf-fragen-zu-zwoelf-monaten-bundesliga-1283708/artikel",
+   "title": "Schnellstes Tor und jüngster Profi: Zwölf Fragen zu zwölf Monaten Bundesliga",
+   "link": "https://www.kicker.de/schnellstes-tor-und-juengster-profi-zwoelf-fragen-zu-zwoelf-monaten-bundesliga-1283708/artikel",
+   "source": "kicker",
+   "published": "2026-12-24T07:16:37Z",
+   "teaser": "Das Bundesliga-Jahr 2026 war ein aufregendes - und brachte zahlreiche neue Rekorde mit sich. Hast du noch alle Fakten und Highlights auf dem Schirm? Teste dein Wissen im kicker-Jahresquiz.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/unvergessene-szene-thiagos-pass-zum-weihnachtsmann-1175166/video",
+   "title": "Unvergessene Szene: Thiagos Pass zum Weihnachtsmann",
+   "link": "https://www.kicker.de/unvergessene-szene-thiagos-pass-zum-weihnachtsmann-1175166/video",
+   "source": "kicker",
+   "published": "2026-12-24T07:13:28Z",
+   "teaser": "Im Jahr 2016 dachte sich Bayerns Mittelfeldstratege Thiago zwei Tage vor dem Fest: Heute gebe ich dem Christkind mal etwas zurück. Man könnte meinen, sein peripheres Sehen hat der Spanier als Gabe vom Heiland bekommen. Blöd ist nur, wenn …",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/im-video-union-fans-treffen-sich-zum-weihnachtssingen-1283984/video",
    "title": "Im Video: Union-Fans treffen sich zum Weihnachtssingen",
@@ -2507,30 +2527,6 @@
     31,
     198
    ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/br/br-fc-bayern-in-der-krise-wo-bleibt-die-reaktion-der-mannschaft-102.html",
-   "title": "Krise beim FCB - Kompany glaubt \"an Wachstum in diesem Moment\"",
-   "link": "https://www.sportschau.de/regional/br/br-fc-bayern-in-der-krise-wo-bleibt-die-reaktion-der-mannschaft-102.html",
-   "source": "Sportschau",
-   "published": "2026-12-17T12:42:57Z",
-   "teaser": "Beim FC Bayern herrscht vor Weihnachten Krisenstimmung. Nach der Pleite in Hoffenheim fordert Trainer Vincent Kompany gegen Werder Bremen im letzten Spiel des Jahres eine Reaktion seiner Mannschaft.",
-   "clubs": [
-    40,
-    175,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/das-bundesliga-quiz-zum-14-spieltag-1281975/artikel",
-   "title": "Das Bundesliga-Quiz zum 14. Spieltag",
-   "link": "https://www.kicker.de/das-bundesliga-quiz-zum-14-spieltag-1281975/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T11:40:59Z",
-   "teaser": "Wie gut bist du auf den 14. Spieltag der Bundesliga-Saison 2026/27 vorbereitet?",
-   "clubs": [],
    "transfer": false
   }
  ]
