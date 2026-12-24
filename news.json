@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:42:37Z",
+ "updated": "2026-12-24T16:22:48Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,50 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/frueherer-hsv-profi-soler-verstorben-1284088/artikel",
+   "title": "Früherer HSV-Profi Soler verstorben",
+   "link": "https://www.kicker.de/frueherer-hsv-profi-soler-verstorben-1284088/artikel",
+   "source": "kicker",
+   "published": "2026-12-24T14:25:22Z",
+   "teaser": "Der frühere norwegische Nationalspieler und ehemalige HSV-Profi Erik Soler ist an Heiligabend im Alter von 66 Jahren gestorben.",
+   "clubs": [
+    100
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-younes-ebnoutalibs-eintracht-jahr-die-heldenreise-100.html",
+   "title": "Younes Ebnoutalibs Eintracht-Jahr: Die Heldenreise",
+   "link": "https://www.sportschau.de/regional/hr/hr-younes-ebnoutalibs-eintracht-jahr-die-heldenreise-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-24T14:04:11Z",
+   "teaser": "Anfang 2026 kam Younes Ebnoutalib aus der zweiten Liga. Ende 2026 ist er Topstürmer und Nationalspieler. Rückblick auf ein außergewöhnliches Jahr.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/verdorbene-weihnachten-fuer-tuchel-und-senft-wenn-trainer-vor-den-feiertagen-gehen-muessen-1078512/artikel",
+   "title": "Verdorbene Weihnachten für Tuchel und Senft: Wenn Trainer vor den Feiertagen gehen müssen",
+   "link": "https://www.kicker.de/verdorbene-weihnachten-fuer-tuchel-und-senft-wenn-trainer-vor-den-feiertagen-gehen-muessen-1078512/artikel",
+   "source": "kicker",
+   "published": "2026-12-24T14:00:00Z",
+   "teaser": "Auch rund um die Weihnachtsfeiertage macht das knallharte Fußball-Business keinen Halt, wie unter anderem Thomas Tuchel oder Heiko Herrlich schon leidvoll erfahren mussten. Und nun auch Maximilian Senft.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-el-mala-geht-voran-acht-millionen-mann-aussen-vor-100.html",
+   "title": "El Mala geht voran - Acht-Millionen-Mann außen vor",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-el-mala-geht-voran-acht-millionen-mann-aussen-vor-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-24T13:43:00Z",
+   "teaser": "Der 1. FC Köln hat wechselhafte Monate hinter sich. Zur Winterpause lassen sich dennoch klare Gewinner und Verlierer ausmachen.",
+   "clubs": [
+    65
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/schnellstes-tor-und-juengster-profi-zwoelf-fragen-zu-zwoelf-monaten-bundesliga-1283708/artikel",
    "title": "Schnellstes Tor und jüngster Profi: Zwölf Fragen zu zwölf Monaten Bundesliga",
@@ -95,14 +139,12 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Köln ruft Bakatukanda zurück - Teuchert vor Zweitliga-Rückkehr",
+   "title": "Barry bleibt Tuchel-Assistent - 110-Millionen-Euro-Klausel für Prestianni",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-23T15:32:18Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    65
-   ],
+   "clubs": [],
    "transfer": true
   },
   {
@@ -2477,55 +2519,6 @@
    "teaser": "Das Fehlen des verletzten Kapitäns schmerzt die Hamburger sehr. Am Samstag beim Aufsteiger müssen erneut andere Spieler seine Kämpferrolle einnehmen.",
    "clubs": [
     100
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/der-bvb-als-vorbild-leipzigs-suche-nach-der-stabilitaet-1282025/artikel",
-   "title": "Der BVB als Vorbild: Leipzigs Suche nach der Stabilität",
-   "link": "https://www.kicker.de/der-bvb-als-vorbild-leipzigs-suche-nach-der-stabilitaet-1282025/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T13:31:45Z",
-   "teaser": "Am Samstag hat RB Leipzig Tabellenführer Borussia Dortmund zu Gast. Trainer Martin Demichelis wünscht sich eine kompaktere Defensive und kann dabei wohl wieder auf einen zuletzt angeschlagenen Leistungsträger setzen.",
-   "clubs": [
-    7,
-    1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/von-kryo-kapsel-bis-marvin-ducksch-die-wunschzettel-der-bundesligisten,wunschzettel-bundesliga-100.html",
-   "title": "Von Kryo-Kapsel bis Marvin Ducksch - die Wunschzettel der Bundesligisten",
-   "link": "https://www.sportschau.de/fussball/bundesliga/von-kryo-kapsel-bis-marvin-ducksch-die-wunschzettel-der-bundesligisten,wunschzettel-bundesliga-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-17T13:31:25Z",
-   "teaser": "Was wünschen sich eigentlich die Fußball-Bundesligisten zu Weihnachten?",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-es-geht-nicht-um-aenderungen-1281943/artikel",
-   "title": "Kompany: \"Es geht nicht um Änderungen\"",
-   "link": "https://www.kicker.de/kompany-es-geht-nicht-um-aenderungen-1281943/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T13:23:07Z",
-   "teaser": "Der FC Bayern will raus aus der Krise, aber wie? Trainer Vincent Kompany bleibt natürlich optimistisch.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wir-werden-besser-elversbergs-entwicklung-ist-noch-lange-nicht-abgeschlossen-1281533/artikel",
-   "title": "\"Wir werden besser\": Elversbergs Entwicklung ist noch lange nicht abgeschlossen",
-   "link": "https://www.kicker.de/wir-werden-besser-elversbergs-entwicklung-ist-noch-lange-nicht-abgeschlossen-1281533/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T13:03:12Z",
-   "teaser": "Durch zwei deutliche Siege gegen Stuttgart sowie Paderborn ist die SV Elversberg zurück in die Erfolgsspur zurückgekehrt und auch in der Tabelle wieder geklettert. Nun winkt den Saarländern sogar ein Überwintern auf einem Europapokalplatz. …",
-   "clubs": [
-    16,
-    31,
-    198
    ],
    "transfer": false
   }
