@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:14:45Z",
+ "updated": "2026-12-24T01:49:00Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,18 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/im-video-union-fans-treffen-sich-zum-weihnachtssingen-1283984/video",
+   "title": "Im Video: Union-Fans treffen sich zum Weihnachtssingen",
+   "link": "https://www.kicker.de/im-video-union-fans-treffen-sich-zum-weihnachtssingen-1283984/video",
+   "source": "kicker",
+   "published": "2026-12-23T21:31:00Z",
+   "teaser": "Im Stadion An der Alten Försterei trafen sich am Abend vor dem Weihnachtstag Scharen an Union-Fans, um gemeinsam Weihnachtslieder zu singen und zusammenzukommen. Das führte bekanntermaßen zu tollen Bildern aus Berlin.",
+   "clubs": [
+    80
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/alle-infos-zum-winter-transferfenster-und-was-im-europapokal-gilt-964067/artikel",
    "title": "Alle Infos zum Winter-Transferfenster - und was im Europapokal gilt",
@@ -2519,19 +2531,6 @@
    "published": "2026-12-17T11:40:59Z",
    "teaser": "Wie gut bist du auf den 14. Spieltag der Bundesliga-Saison 2026/27 vorbereitet?",
    "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-kann-eigentlich-noch-spielen-kompany-ploetzlich-zurueckhaltend-1281968/video",
-   "title": "\"Wer kann eigentlich noch spielen?\": Kompany plötzlich zurückhaltend",
-   "link": "https://www.kicker.de/wer-kann-eigentlich-noch-spielen-kompany-ploetzlich-zurueckhaltend-1281968/video",
-   "source": "kicker",
-   "published": "2026-12-17T11:08:12Z",
-   "teaser": "Die gewohnte Offenheit bei Personalfragen ließ Bayern-Trainer Vincent Kompany auf der PK vor dem Jahresabschluss gegen Bremen vermissen. Für kicker-Reporter Mario Krischel ein Indiz, dass es bei den Münchnern wohl noch mehr Ausfälle geben …",
-   "clubs": [
-    40,
-    134
-   ],
    "transfer": false
   }
  ]
