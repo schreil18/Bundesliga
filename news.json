@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:28:10Z",
+ "updated": "2026-12-25T21:31:56Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,16 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Kehrt Ducksch in die Bundesliga zurück? - Richarlison wechselt in die Türkei",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-25T19:31:27Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/schwarz-weiss-denken-bei-karl-hilft-niemandem-1283219/artikel",
    "title": "Schwarz-Weiß-Denken bei Karl hilft niemandem",
@@ -33,7 +43,7 @@
    "link": "https://www.kicker.de/imposant-aufwendig-kreativ-die-choreos-des-jahres-2026-1282093/slideshow",
    "source": "kicker",
    "published": "2026-12-25T13:51:36Z",
-   "teaser": "In diesem Jahr ließen die Fans sich lumpen und stellten ihre Kreativität und Engagement auf eindrucksvolle Art und Weise unter Beweis. Eine Auswahl der besten Choreografien 2026 - ohne Anspruch auf Vollständigkeit.",
+   "teaser": "Auch in diesem Jahr ließen die Fans sich nicht lumpen und stellten Kreativität und Engagement auf eindrucksvolle Art und Weise unter Beweis. Eine Auswahl der besten Choreografien 2026 - ohne Anspruch auf Vollständigkeit.",
    "clubs": [],
    "transfer": false
   },
@@ -102,18 +112,6 @@
    "teaser": "Wenn bei einem Fußballspiel Schnee dazu kommt, sorgt das für die wildesten Geschichten. Da muss ein Schiedsrichter schon mal auf die Suche nach dem Elfmeterpunkt gehen oder ein Spieler sich über ein vom Schnee geklautes Tor ärgern ...",
    "clubs": [],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Richarlison wechselt in die Türkei - Inter will Calhanoglu halten - Verlässt Juranovic Union?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-25T07:27:29Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    80
-   ],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/frueherer-hsv-profi-soler-verstorben-1284088/artikel",
