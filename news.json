@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:53:50Z",
+ "updated": "2026-12-25T16:28:10Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,84 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/schwarz-weiss-denken-bei-karl-hilft-niemandem-1283219/artikel",
+   "title": "Schwarz-Weiß-Denken bei Karl hilft niemandem",
+   "link": "https://www.kicker.de/schwarz-weiss-denken-bei-karl-hilft-niemandem-1283219/artikel",
+   "source": "kicker",
+   "published": "2026-12-25T15:11:52Z",
+   "teaser": "Lennart Karl war der Shooting-Star der vergangenen Saison beim FC Bayern - mit bitterem Ende. Nun befindet er sich mitten in seinem schwierigen zweiten Profijahr. Das ist nichts anderes als: eine normale Entwicklung.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/imposant-aufwendig-kreativ-die-choreos-des-jahres-2026-1282093/slideshow",
+   "title": "Imposant, aufwendig, kreativ: Die Choreos des Jahres 2026",
+   "link": "https://www.kicker.de/imposant-aufwendig-kreativ-die-choreos-des-jahres-2026-1282093/slideshow",
+   "source": "kicker",
+   "published": "2026-12-25T13:51:36Z",
+   "teaser": "In diesem Jahr ließen die Fans sich lumpen und stellten ihre Kreativität und Engagement auf eindrucksvolle Art und Weise unter Beweis. Eine Auswahl der besten Choreografien 2026 - ohne Anspruch auf Vollständigkeit.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-jahresrueckblick-eintracht-frankfurt-vom-volldesaster-zur-wiedergeburt-100.html",
+   "title": "Eintracht Frankfurts turbulentes 2026 - vom Volldesaster zur Wiedergeburt",
+   "link": "https://www.sportschau.de/regional/hr/hr-jahresrueckblick-eintracht-frankfurt-vom-volldesaster-zur-wiedergeburt-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-25T11:11:04Z",
+   "teaser": "Vier Trainer, ein alter Bekannter und angeblich auch Haie: Eintracht Frankfurt hat ein Jahr voller Irrungen und Wirrungen hinter sich. Auf die Turbulenzen um Albert Riera folgte ein versöhnlicher Ausklang.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-kobel-glaenzt-ryerson-enttaeuscht-100.html",
+   "title": "Borussia Dortmund in der Einzelkritik: Kobel glänzt, Ryerson enttäuscht",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-kobel-glaenzt-ryerson-enttaeuscht-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-25T10:52:26Z",
+   "teaser": "Ein schlechtes letztes Spiel, aber ein gutes Jahr für Borussia Dortmund. Hier sind die Gewinner und Verlierer.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kritik-am-bayer-kader-rolfes-erinnert-mich-ein-wenig-an-den-herbst-2022-1282438/artikel",
+   "title": "Kritik am Bayer-Kader? Rolfes: \"Erinnert mich ein wenig an den Herbst 2022\"",
+   "link": "https://www.kicker.de/kritik-am-bayer-kader-rolfes-erinnert-mich-ein-wenig-an-den-herbst-2022-1282438/artikel",
+   "source": "kicker",
+   "published": "2026-12-25T10:45:55Z",
+   "teaser": "Zu wenige Deutsche? Zu jung? Leverkusens Geschäftsführer Simon Rolfes beantwortet diese Kritik am eigenen Kader schmunzelnd. Und wirft drei Namen für die Nationalelf der Zukunft in den Raum.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/diese-20-bundesliga-spieler-hatten-2026-den-besten-kicker-notenschnitt-1283623/slideshow",
+   "title": "Diese 20 Bundesliga-Spieler hatten 2026 den besten kicker-Notenschnitt",
+   "link": "https://www.kicker.de/diese-20-bundesliga-spieler-hatten-2026-den-besten-kicker-notenschnitt-1283623/slideshow",
+   "source": "kicker",
+   "published": "2026-12-25T10:17:35Z",
+   "teaser": "Nicht nur die üblichen Top-Stars mischen ganz vorne mit: Das Bundesliga-Ranking der Notenbesten im Kalenderjahr 2026. Voraussetzung: mindestens 17 benotete Einsätzen. Wer hat sich besonders hervorgetan?",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/vier-wechsel-moeglich-jetzt-dein-managerspiel-team-optimieren-1282259/artikel",
+   "title": "Vier Wechsel möglich: Jetzt dein Managerspiel-Team optimieren",
+   "link": "https://www.kicker.de/vier-wechsel-moeglich-jetzt-dein-managerspiel-team-optimieren-1282259/artikel",
+   "source": "kicker",
+   "published": "2026-12-25T08:52:26Z",
+   "teaser": "Bis zum 8. Januar in der Bundesliga sowie bis 15. Januar in den beiden Ligen darunter ist das Wintertransferfenster im kicker-Managerspiel geöffnet. Auf vier Positionen darfst du tauschen.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
    "id": "https://www.kicker.de/tor-geklaut-elfmeterpunkt-verschwunden-die-kuriosesten-schnee-spiele-in-deutschland-1283863/video",
    "title": "Tor geklaut, Elfmeterpunkt verschwunden: Die kuriosesten Schnee-Spiele in Deutschland",
    "link": "https://www.kicker.de/tor-geklaut-elfmeterpunkt-verschwunden-die-kuriosesten-schnee-spiele-in-deutschland-1283863/video",
@@ -27,12 +105,14 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Richarlison-Wechsel in die Türkei fix - Norwich findet Vertretung für erkrankten Coach",
+   "title": "Richarlison wechselt in die Türkei - Inter will Calhanoglu halten - Verlässt Juranovic Union?",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-25T07:27:29Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
+   "clubs": [
+    80
+   ],
    "transfer": true
   },
   {
@@ -2431,94 +2511,6 @@
     6
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/maezen-hopp-gibt-seine-anteile-an-der-tsg-hoffenheim-zurueck-1282086/artikel",
-   "title": "Mäzen Hopp gibt seine Anteile an der TSG Hoffenheim zurück",
-   "link": "https://www.kicker.de/maezen-hopp-gibt-seine-anteile-an-der-tsg-hoffenheim-zurueck-1282086/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T17:14:05Z",
-   "teaser": "Bei der TSG Hoffenheim endet eine Ära. Wie der Bundesligist bestätigte, gibt der langjährige Mäzen Dietmar Hopp alle seine verbliebenen Geschäftsanteile an den Stammverein, den TSG 1899 Hoffenheim e.V., zurück.",
-   "clubs": [
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regionalliga-reform-auf-kosten-der-fans,bundesliga-update-ausblick-spieltag-14-106.html",
-   "title": "Sportschau Fußball-Podcast: Bayer Leverkusen mittendrin im Meisterrennen",
-   "link": "https://www.sportschau.de/regionalliga-reform-auf-kosten-der-fans,bundesliga-update-ausblick-spieltag-14-106.html",
-   "source": "Sportschau",
-   "published": "2026-12-17T16:31:34Z",
-   "teaser": "Aktuell ist Bayer Leverkusen das formstärkste Team in der Bundesliga. Die letzten fünf Ligaspiele hat die Werkself alle gewonnen. Das macht sie zu einem heißen Meisterkandidaten - mit einem Manko.",
-   "clubs": [
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-meister-leverkusen-wuerde-nicht-ueberraschen-die-grosse-analyse-zum-titelkampf-1282066/video",
-   "title": "\"Ein Meister Leverkusen würde nicht überraschen\": Die große Analyse zum Titelkampf",
-   "link": "https://www.kicker.de/ein-meister-leverkusen-wuerde-nicht-ueberraschen-die-grosse-analyse-zum-titelkampf-1282066/video",
-   "source": "kicker",
-   "published": "2026-12-17T16:19:34Z",
-   "teaser": "Borussia Dortmund führt die Tabelle an, der FC Bayern ist dagegen nur Vierter und macht aktuell nicht den Eindruck, schnell eine Siegesserie starten zu können. Mit kicker-Reporter Frank Linkesch bespricht Moderator Marc Wiese im Studio …",
-   "clubs": [
-    40,
-    7,
-    6
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wagner-fuer-mich-hat-sich-das-jahr-etwas-wilder-angefuehlt-1282077/video",
-   "title": "Wagner: \"Für mich hat sich das Jahr etwas wilder angefühlt\"",
-   "link": "https://www.kicker.de/wagner-fuer-mich-hat-sich-das-jahr-etwas-wilder-angefuehlt-1282077/video",
-   "source": "kicker",
-   "published": "2026-12-17T15:53:56Z",
-   "teaser": "Vor dem letzten Spiel des Jahres blickt Köln-Coach René Wagner zurück auf sein erstes Jahr als Cheftrainer. Außerdem beantwortet er eine Kinderfrage, ob er im Training gerne öfter mitspielen möchte.",
-   "clubs": [
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-in-leverkusen-diese-statistiken-sprechen-fuer-die-sge-100.html",
-   "title": "Frankfurt in Leverkusen: Diese Statistiken sprechen für die SGE",
-   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-in-leverkusen-diese-statistiken-sprechen-fuer-die-sge-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-17T15:44:25Z",
-   "teaser": "Eintracht Frankfurt reist als Außenseiter zum Zweiten nach Leverkusen, noch dazu mit einer üblen Niederlagen-Statistik unterm Bayer-Kreuz. SGE-Trainer Adi Hütter aber findet reichlich Argumente, warum das egal ist.",
-   "clubs": [
-    6,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wir-wussten-auch-nicht-dass-er-so-gut-ist-kettemanns-loblied-auf-noll-1282048/artikel",
-   "title": "\"Wir wussten auch nicht, dass er so gut ist\": Kettemanns Loblied auf Noll",
-   "link": "https://www.kicker.de/wir-wussten-auch-nicht-dass-er-so-gut-ist-kettemanns-loblied-auf-noll-1282048/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T15:30:00Z",
-   "teaser": "Nahuel Noll durchlebt seine ersten Bundesliga-Monate - und überzeugt bei Aufsteiger Paderborn auf ganzer Linie. Das findet nicht nur sein Trainer Ralf Kettemann, sondern lässt sich auch mit einer Reihe an Zahlen untermauern.",
-   "clubs": [
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel",
-   "title": "Zum Karriereende: Gouweleeuw kehrt in Augsburg-Kader zurück - Matsima fehlt",
-   "link": "https://www.kicker.de/zum-karriereende-gouweleeuw-kehrt-in-augsburg-kader-zurueck-matsima-fehlt-1282007/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T14:16:32Z",
-   "teaser": "Beim Jahresabschluss gegen den SC Paderborn muss der FC Augsburg ohne Chrislain Matsima auskommen. Jeffrey Gouweleeuw hingegen wird im Kader stehen und könnte damit zu seinem Karriereende noch einmal auflaufen.",
-   "clubs": [
-    95,
-    31
-   ],
-   "transfer": true
   }
  ]
 }
