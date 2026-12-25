@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:42:57Z",
+ "updated": "2026-12-25T08:53:50Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,26 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/tor-geklaut-elfmeterpunkt-verschwunden-die-kuriosesten-schnee-spiele-in-deutschland-1283863/video",
+   "title": "Tor geklaut, Elfmeterpunkt verschwunden: Die kuriosesten Schnee-Spiele in Deutschland",
+   "link": "https://www.kicker.de/tor-geklaut-elfmeterpunkt-verschwunden-die-kuriosesten-schnee-spiele-in-deutschland-1283863/video",
+   "source": "kicker",
+   "published": "2026-12-25T07:54:20Z",
+   "teaser": "Wenn bei einem Fußballspiel Schnee dazu kommt, sorgt das für die wildesten Geschichten. Da muss ein Schiedsrichter schon mal auf die Suche nach dem Elfmeterpunkt gehen oder ein Spieler sich über ein vom Schnee geklautes Tor ärgern ...",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Richarlison-Wechsel in die Türkei fix - Norwich findet Vertretung für erkrankten Coach",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-25T07:27:29Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/frueherer-hsv-profi-soler-verstorben-1284088/artikel",
    "title": "Früherer HSV-Profi Soler verstorben",
@@ -136,16 +156,6 @@
     40
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Barry bleibt Tuchel-Assistent - 110-Millionen-Euro-Klausel für Prestianni",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-23T15:32:18Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/als-fink-fuer-den-ksc-die-bayern-aus-dem-pokal-schoss-1283886/video",
@@ -2509,18 +2519,6 @@
     31
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
-   "title": "Etwas mehr \"Rambo\" täte dem HSV gut",
-   "link": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
-   "source": "Sportschau",
-   "published": "2026-12-17T13:50:25Z",
-   "teaser": "Das Fehlen des verletzten Kapitäns schmerzt die Hamburger sehr. Am Samstag beim Aufsteiger müssen erneut andere Spieler seine Kämpferrolle einnehmen.",
-   "clubs": [
-    100
-   ],
-   "transfer": false
   }
  ]
 }
