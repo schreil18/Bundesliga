@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:31:13Z",
+ "updated": "2026-12-26T15:13:25Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,14 +16,38 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/fuellkrug-das-war-schon-immer-eine-meiner-grossen-staerken-1284209/artikel",
+   "title": "Füllkrug: \"Das war schon immer eine meiner großen Stärken\"",
+   "link": "https://www.kicker.de/fuellkrug-das-war-schon-immer-eine-meiner-grossen-staerken-1284209/artikel",
+   "source": "kicker",
+   "published": "2026-12-26T11:30:27Z",
+   "teaser": "Noch steht Niclas Füllkrug bei West Ham unter Vertrag, Werder Bremen arbeitet am Verbleib des Stürmers. Zu seiner Zukunft äußert sich der 33-Jährige in einem vereinsseitig geführten Interview nicht direkt, sendet aber deutliche Signale …",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Kehrt Ducksch in die Bundesliga zurück? - Richarlison wechselt in die Türkei",
+   "title": "Kehrt Ducksch in die Bundesliga zurück? - Neuer Coach bei Feyenoord",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
-   "published": "2026-12-25T19:31:27Z",
+   "published": "2026-12-26T11:15:37Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
    "clubs": [],
    "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/diese-19-partien-erhielten-2026-die-kicker-spielnote-1-1278844/artikel",
+   "title": "Diese 19 Partien erhielten 2026 die kicker-Spielnote 1",
+   "link": "https://www.kicker.de/diese-19-partien-erhielten-2026-die-kicker-spielnote-1-1278844/artikel",
+   "source": "kicker",
+   "published": "2026-12-25T21:03:58Z",
+   "teaser": "Insgesamt 19-mal hat der kicker im Kalenderjahr 2026 die Spielnote 1 vergeben - zwischen großer WM-Bühne und kleiner Provinzsportanlage. Der FC Bayern ist gleich siebenmal gelistet, ein Zweitligist verlebte bemerkenswerte Spektakel-Wochen.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/schwarz-weiss-denken-bei-karl-hilft-niemandem-1283219/artikel",
@@ -2483,30 +2507,6 @@
    "teaser": "Das Oberlandesgericht München hat im Rechtsstreit zwischen dem FC Bayern München und dem Ticketzweithändler Viagogo ein Urteil des Landgerichts gegen die Plattform aufgehoben.",
    "clubs": [
     40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/union-unter-thorup-sieglos-und-dennoch-gibt-es-einen-gewinner-1281613/artikel",
-   "title": "Union unter Thorup sieglos - und dennoch gibt es einen Gewinner",
-   "link": "https://www.kicker.de/union-unter-thorup-sieglos-und-dennoch-gibt-es-einen-gewinner-1281613/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T18:52:59Z",
-   "teaser": "Der 22-Jährige war zuletzt außen vor, spielte sich unter Chefcoach Thorup aber zurück in die Startelf. Tüfteln muss Rothe aber weiterhin noch an seinen Defensivqualitäten.",
-   "clubs": [
-    80
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/huetter-warnt-wenn-es-um-die-statistik-geht-muesste-man-gar-nicht-anreisen-1282065/artikel",
-   "title": "Hütter warnt: \"Wenn es um die Statistik geht, müsste man gar nicht anreisen\"",
-   "link": "https://www.kicker.de/huetter-warnt-wenn-es-um-die-statistik-geht-muesste-man-gar-nicht-anreisen-1282065/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T17:17:06Z",
-   "teaser": "In der jüngeren Vergangenheit weist die Eintracht eine hundsmiserable Bilanz in Leverkusen auf. Trainer Adi Hütter erlebte bei der Werkself 2019 sogar ein historisches Debakel. Chancenlos sieht er sein Team aber nicht.",
-   "clubs": [
-    6
    ],
    "transfer": false
   }
