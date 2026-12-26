@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:13:25Z",
+ "updated": "2026-12-26T19:39:18Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,30 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/gladbach-waere-im-gesicherten-mittelfeld-die-xg-tabelle-der-bundesliga-1283380/artikel",
+   "title": "Gladbach wäre im gesicherten Mittelfeld: Die xG-Tabelle der Bundesliga",
+   "link": "https://www.kicker.de/gladbach-waere-im-gesicherten-mittelfeld-die-xg-tabelle-der-bundesliga-1283380/artikel",
+   "source": "kicker",
+   "published": "2026-12-26T19:06:54Z",
+   "teaser": "Wie sähe die Bundesliga-Tabelle aus, wenn statt der tatsächlichen Tore die \"Expected Goals\" die Spiele entschieden hätten?",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Beschäftigen sich die Bayern mit Rashford? - Garnacho \"will gehen\"",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-26T19:05:33Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
    "id": "https://www.kicker.de/fuellkrug-das-war-schon-immer-eine-meiner-grossen-staerken-1284209/artikel",
    "title": "Füllkrug: \"Das war schon immer eine meiner großen Stärken\"",
    "link": "https://www.kicker.de/fuellkrug-das-war-schon-immer-eine-meiner-grossen-staerken-1284209/artikel",
@@ -26,16 +50,6 @@
     134
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Kehrt Ducksch in die Bundesliga zurück? - Neuer Coach bei Feyenoord",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-26T11:15:37Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/diese-19-partien-erhielten-2026-die-kicker-spielnote-1-1278844/artikel",
@@ -2495,18 +2509,6 @@
    "clubs": [
     87,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf-1282128/artikel",
-   "title": "OLG hebt Urteil in Causa Bayern gegen Viagogo auf",
-   "link": "https://www.kicker.de/olg-hebt-urteil-in-causa-bayern-gegen-viagogo-auf-1282128/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T21:40:08Z",
-   "teaser": "Das Oberlandesgericht München hat im Rechtsstreit zwischen dem FC Bayern München und dem Ticketzweithändler Viagogo ein Urteil des Landgerichts gegen die Plattform aufgehoben.",
-   "clubs": [
-    40
    ],
    "transfer": false
   }
