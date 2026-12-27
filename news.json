@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:04:03Z",
+ "updated": "2026-12-27T16:55:34Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,40 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-welche-spieler-schalke-helfen-koennten--und-welche-nicht-100.html",
+   "title": "Bundesliga: Welche Spieler Schalke helfen könnten und welche nicht",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-welche-spieler-schalke-helfen-koennten--und-welche-nicht-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-27T16:16:07Z",
+   "teaser": "Schalke hat etwas Geld und viel Bedarf. Wir haben mögliche Winter-Transfers unter die Lupe genommen.",
+   "clubs": [
+    9
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel",
+   "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
+   "link": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel",
+   "source": "kicker",
+   "published": "2026-12-27T11:42:09Z",
+   "teaser": "Die 18 Bundesligisten gehen ihre Winterpause unterschiedlich an. Nur ein Team hat ein Trainingslager kommuniziert, ein anderes startet spürbar früher als der Rest.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-da-muss-doch-mehr-gehen-mainz-05-und-die-gestiegene-erwartungshaltung-100.html",
+   "title": "Mainz 05 und die gestiegene Erwartungshaltung",
+   "link": "https://www.sportschau.de/regional/swr/swr-da-muss-doch-mehr-gehen-mainz-05-und-die-gestiegene-erwartungshaltung-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-27T11:05:01Z",
+   "teaser": "Der 1. FSV Mainz 05 überwintert im Mittelfeld der Bundesliga-Tabelle. Das ist besser als in den vergangenen Jahren, hält aber mit den gestiegenen Ansprüchen nicht Schritt.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/leverkusen-stellt-die-meisten-und-den-top-spieler-die-top-10-des-interactive-managerspiels-1284222/artikel",
    "title": "Leverkusen stellt die meisten und den Top-Spieler: Die Top 10 des Interactive-Managerspiels",
@@ -75,7 +109,7 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Beschäftigen sich die Bayern mit Rashford? - Garnacho \"will gehen\"",
+   "title": "Beschäftigen sich die Bayern mit Rashford? - 16-Jähriger vor Unterschrift bei Real",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-26T19:05:33Z",
@@ -94,6 +128,18 @@
    "teaser": "Noch steht Niclas Füllkrug bei West Ham unter Vertrag, Werder Bremen arbeitet am Verbleib des Stürmers. Zu seiner Zukunft äußert sich der 33-Jährige in einem vereinsseitig geführten Interview nicht direkt, sendet aber deutliche Signale …",
    "clubs": [
     134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-mohya-begeistert-itakura-enttaeuscht-100.html",
+   "title": "Mohya begeistert, Itakura enttäuscht",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-mohya-begeistert-itakura-enttaeuscht-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-26T09:57:00Z",
+   "teaser": "Die Saison läuft für Borussia Mönchengladbach mehr als enttäuschend. Trotzdem gibt es unter vielen Enttäuschungen auch Positives.",
+   "clubs": [
+    87
    ],
    "transfer": false
   },
@@ -2455,54 +2501,6 @@
     87,
     65,
     9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-vertragslaufzeiten-der-bvb-profis-769104/slideshow",
-   "title": "Die Vertragslaufzeiten der BVB-Profis",
-   "link": "https://www.kicker.de/die-vertragslaufzeiten-der-bvb-profis-769104/slideshow",
-   "source": "kicker",
-   "published": "2026-12-18T10:21:01Z",
-   "teaser": "Wie lange laufen die Verträge der BVB-Profis? Wer langfristig gebunden ist, wer nicht - die Übersicht.",
-   "clubs": [
-    7
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/anton-verlaengert-vorzeitig-beim-bvb-absolute-saeule-1281252/artikel",
-   "title": "Anton verlängert vorzeitig beim BVB: \"Absolute Säule\"",
-   "link": "https://www.kicker.de/anton-verlaengert-vorzeitig-beim-bvb-absolute-saeule-1281252/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T10:09:41Z",
-   "teaser": "Es hatte sich bereits seit längerer Zeit angebahnt, nun ist die Tinte trocken: Waldemar Anton hat seinen Vertrag bei Borussia Dortmund über den Sommer 2028 hinaus verlängert.",
-   "clubs": [
-    7
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/tah-ueber-musiala-wuensche-mir-dass-er-die-hoffnung-nicht-verliert-1282207/artikel",
-   "title": "Tah über Musiala: \"Wünsche mir, dass er die Hoffnung nicht verliert\"",
-   "link": "https://www.kicker.de/tah-ueber-musiala-wuensche-mir-dass-er-die-hoffnung-nicht-verliert-1282207/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T09:44:32Z",
-   "teaser": "Jonathan Tah hat sich in einem Interview hinter Jamal Musiala gestellt und dem erneut verletzt fehlenden Offensivkünstler Hoffnung gemacht. Auch über den Zusammenbruch von Bayern-Trainer Vincent Kompany sprach der Innenverteidiger.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/swr/swr-ende-einer-umstrittenen-aera-hat-hoffenheim-ohne-hopp-noch-zukunft-100.html",
-   "title": "Ende einer umstrittenen Ära - ist Hoffenheim ohne Hopp zukunftsfähig?",
-   "link": "https://www.sportschau.de/regional/swr/swr-ende-einer-umstrittenen-aera-hat-hoffenheim-ohne-hopp-noch-zukunft-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T09:32:24Z",
-   "teaser": "Dietmar Hopp beendet sein Engagement als Hauptgesellschafter bei der TSG Hoffenheim zum Ende der Saison. Ohne den als Fußballförderer umstrittenen SAP-Mitbegründer könnte der Bundesligist ins Wanken geraten, meint SWR-Sportredakteur …",
-   "clubs": [
-    175
    ],
    "transfer": false
   }
