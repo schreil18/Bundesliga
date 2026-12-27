@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:49:18Z",
+ "updated": "2026-12-27T10:04:03Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,52 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/leverkusen-stellt-die-meisten-und-den-top-spieler-die-top-10-des-interactive-managerspiels-1284222/artikel",
+   "title": "Leverkusen stellt die meisten und den Top-Spieler: Die Top 10 des Interactive-Managerspiels",
+   "link": "https://www.kicker.de/leverkusen-stellt-die-meisten-und-den-top-spieler-die-top-10-des-interactive-managerspiels-1284222/artikel",
+   "source": "kicker",
+   "published": "2026-12-27T09:20:03Z",
+   "teaser": "Ein paar Spieltage fehlen zwar noch, bis die Hinrunde abgeschlossen ist, zum Jahreswechsel wird beim kicker-Managerspiel aber schon mal eine erste Halbzeit-Bilanz gezogen. Wer waren die besten Spieler? Und welche Spieler brachten für wenig …",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kickhate-im-umschaltspiel-gegen-hass-und-hetze-im-fussball-netz-1283372/artikel",
+   "title": "#KickHate: Im \"Umschaltspiel\" gegen Hass und Hetze im Fußball-Netz",
+   "link": "https://www.kicker.de/kickhate-im-umschaltspiel-gegen-hass-und-hetze-im-fussball-netz-1283372/artikel",
+   "source": "kicker",
+   "published": "2026-12-27T08:50:13Z",
+   "teaser": "Die Kommunikation im Internet birgt Risiken, gerade auch für die Fußball- und Fankultur. Dass die gesellschaftliche Kraft ihres Sports am Stadiontor weder beginnt noch endet, machen sich drei Profivereine zunutze.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/co-trainer-und-schneeraeumer-als-gerland-zum-greenkeeper-wurde-1275377/video",
+   "title": "Co-Trainer und Schneeräumer: Als Gerland zum Greenkeeper wurde",
+   "link": "https://www.kicker.de/co-trainer-und-schneeraeumer-als-gerland-zum-greenkeeper-wurde-1275377/video",
+   "source": "kicker",
+   "published": "2026-12-27T08:47:19Z",
+   "teaser": "Als frisch gebackener Klub-Weltmeister ist der FC Bayern im Februar 2021 zurück im Liga-Alltag und empfängt im Schneetreiben Aufsteiger Arminia Bielefeld. Mit dem Winterwetter kommen die Gäste von der Alm aber deutlich besser zurecht - bis …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-fc-bayern-2026-auf-den-titelrausch-folgt-die-grosse-krise-108.html",
+   "title": "Auf den Titelrausch folgt die große Krise",
+   "link": "https://www.sportschau.de/regional/br/br-fc-bayern-2026-auf-den-titelrausch-folgt-die-grosse-krise-108.html",
+   "source": "Sportschau",
+   "published": "2026-12-27T08:23:57Z",
+   "teaser": "Meisterschaft, Pokalsieg, Harry Kanes Ballon d'Or und spektakuläre Europapokalabende: Der FC Bayern feierte 2026 große Erfolge. Doch zum Jahresende steht Trainer Vincent Kompany vor seiner bislang schwierigsten Aufgabe.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/gladbach-waere-im-gesicherten-mittelfeld-die-xg-tabelle-der-bundesliga-1283380/artikel",
    "title": "Gladbach wäre im gesicherten Mittelfeld: Die xG-Tabelle der Bundesliga",
@@ -2457,58 +2503,6 @@
    "teaser": "Dietmar Hopp beendet sein Engagement als Hauptgesellschafter bei der TSG Hoffenheim zum Ende der Saison. Ohne den als Fußballförderer umstrittenen SAP-Mitbegründer könnte der Bundesligist ins Wanken geraten, meint SWR-Sportredakteur …",
    "clubs": [
     175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/schalke-dreimal-abends-bundesliga-setzt-spieltage-19-bis-22-an-1280388/artikel",
-   "title": "Schalke dreimal abends: Bundesliga setzt Spieltage 19 bis 22 an",
-   "link": "https://www.kicker.de/schalke-dreimal-abends-bundesliga-setzt-spieltage-19-bis-22-an-1280388/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T09:27:15Z",
-   "teaser": "Einen Tag nach dem Weiterkommen des SC Freiburg als Zweiter der Conference League hat die Bundesliga die Planungssicherheit genutzt und vier weitere Spieltage angesetzt. Schalke und der HSV erhielten Schwerpunkte am Abend.",
-   "clubs": [
-    112,
-    100,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-bayern-muenchen-gegen-werder-bremen-live-im-free-tv-stream-1281298/artikel",
-   "title": "Wer überträgt Bayern München gegen Werder Bremen live im Free-TV & Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-bayern-muenchen-gegen-werder-bremen-live-im-free-tv-stream-1281298/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T06:00:00Z",
-   "teaser": "Der FC Bayern braucht dringend Punkte im Meisterschaftsrennen, befindet sich aber mitten in einer handfesten Krise - und trifft am Freitagabend auf Werder Bremen. Wo ihr die Partie heute live im TV und Stream verfolgen könnt, erfahrt ihr …",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-eskalation-der-bayerischen-nummer-18-1281276/video",
-   "title": "Die Eskalation der bayerischen Nummer 18",
-   "link": "https://www.kicker.de/die-eskalation-der-bayerischen-nummer-18-1281276/video",
-   "source": "kicker",
-   "published": "2026-12-17T23:01:00Z",
-   "teaser": "Als Jürgen Klinsmann 1997 gegen den Tabellen-18. aus Freiburg ausgewechselt wird, kommt es zur Eskalation. Und ein weiteres Kapitel der Bundesliga-Geschichte ist geboren.",
-   "clubs": [
-    112
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/ein-flexgeraet-und-keine-angst-gladbach-schoepft-hoffnung-vor-schalke-1281503/artikel",
-   "title": "Ein \"Flexgerät\" und \"keine Angst\": Gladbach schöpft Hoffnung vor Schalke",
-   "link": "https://www.kicker.de/ein-flexgeraet-und-keine-angst-gladbach-schoepft-hoffnung-vor-schalke-1281503/artikel",
-   "source": "kicker",
-   "published": "2026-12-17T22:41:38Z",
-   "teaser": "Tiefe Krise oder große Zuversicht? Am Sonntag entscheidet sich auf Schalke, ob Borussia Mönchengladbach abgeschlagen in die Winterpause geht, oder den Anschluss herstellt. Spieler und Verantwortliche vermitteln Optimismus, der Kapitän …",
-   "clubs": [
-    87,
-    9
    ],
    "transfer": false
   }
