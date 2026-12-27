@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:55:34Z",
+ "updated": "2026-12-27T21:23:22Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,30 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/als-der-vfb-im-schneetreiben-von-nuernberg-unterging-1283593/video",
+   "title": "Als der VfB im Schneetreiben von Nürnberg unterging",
+   "link": "https://www.kicker.de/als-der-vfb-im-schneetreiben-von-nuernberg-unterging-1283593/video",
+   "source": "kicker",
+   "published": "2026-12-27T19:56:49Z",
+   "teaser": "An das Meisterjahr 2007 denken Stuttgarter Fans gerne zurück. Bis auf die Spiele gegen den 1. FC Nürnberg.",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/titel-triumphe-dramen-warum-bayerns-jahr-okay-war-1283679/video",
+   "title": "Titel, Triumphe, Dramen: Warum Bayerns Jahr \"okay\" war",
+   "link": "https://www.kicker.de/titel-triumphe-dramen-warum-bayerns-jahr-okay-war-1283679/video",
+   "source": "kicker",
+   "published": "2026-12-27T16:54:51Z",
+   "teaser": "Das Jahr 2026 wird mit Sicherheit nicht als ein unspektakuläres in die Geschichte des FC Bayern eingehen. kicker-Reporter Mario Krischel nimmt uns mit auf eine Zeitreise durch zwölf Monate, die einer Achterbahnfahrt glichen. Große Titel …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.sportschau.de/regional/wdr/wdr-welche-spieler-schalke-helfen-koennten--und-welche-nicht-100.html",
    "title": "Bundesliga: Welche Spieler Schalke helfen könnten und welche nicht",
@@ -2474,33 +2498,6 @@
    "clubs": [
     7,
     1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/leipzig-weist-arsenal-und-psg-bei-nusa-zurueck-und-hofft-auf-100-millionen-euro-1282245/artikel",
-   "title": "Leipzig weist Arsenal und PSG bei Nusa zurück - und hofft auf 100 Millionen Euro",
-   "link": "https://www.kicker.de/leipzig-weist-arsenal-und-psg-bei-nusa-zurueck-und-hofft-auf-100-millionen-euro-1282245/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T11:11:15Z",
-   "teaser": "Antonio Nusa wird von mehreren europäischen Topklubs umworben. Im Winter wird RB Leipzig den Norweger aber nicht verkaufen. Für den Sommer hofft der Verein auf eine dreistellige Millionensumme.",
-   "clubs": [
-    1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/ro320912/spieltag/md19/spiele-und-ergebnisse",
-   "title": "Spieltage 19 bis 22 terminiert - Bayern gegen Schalke, Gladbach empfängt Köln",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/ro320912/spieltag/md19/spiele-und-ergebnisse",
-   "source": "Sportschau",
-   "published": "2026-12-18T10:53:55Z",
-   "teaser": "Spieltage 19 bis 22 terminiert - Bayern gegen Schalke, Gladbach empfängt Köln",
-   "clubs": [
-    40,
-    87,
-    65,
-    9
    ],
    "transfer": false
   }
