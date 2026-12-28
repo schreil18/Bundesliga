@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:40:20Z",
+ "updated": "2026-12-28T20:44:47Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,16 +16,168 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/brown-tore-viele-positionen-und-ein-kleiner-makel-1283159/artikel",
+   "title": "Brown: Tore, viele Positionen - und ein kleiner Makel",
+   "link": "https://www.kicker.de/brown-tore-viele-positionen-und-ein-kleiner-makel-1283159/artikel",
+   "source": "kicker",
+   "published": "2026-12-28T19:28:45Z",
+   "teaser": "Nathaniel Brown kam im Sommer für rund 50 Millionen Euro von Eintracht Frankfurt, spielte sehr häufig nicht auf seiner Lieblingsposition und war trotz eines Zwischentiefs bereits eine Stütze beim Rekordmeister. Eine Frage bleibt aber.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-dortmund-vom-vizemeister-zum-titelkandidaten-100.html",
+   "title": "Dortmund - vom Vizemeister zum Titelkandidaten",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-dortmund-vom-vizemeister-zum-titelkandidaten-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-28T16:25:03Z",
+   "teaser": "Borussia Dortmund war auch 2026 ein Leistungsgarant. Der BVB sorgte mit Höhen und Tiefen für emotionale Ausnahmesituationen.",
+   "clubs": [
+    7
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/fischers-fruehstart-und-die-risiko-abwaegung-im-fall-kohr-1284631/artikel",
+   "title": "Fischers Frühstart und die Risiko-Abwägung im Fall Kohr",
+   "link": "https://www.kicker.de/fischers-fruehstart-und-die-risiko-abwaegung-im-fall-kohr-1284631/artikel",
+   "source": "kicker",
+   "published": "2026-12-28T15:55:16Z",
+   "teaser": "Die kurze Winterpause ist für Mainz 05 beendet. Aus gutem Grund: Der Wiederbeginn 2027 wird zugleich zu einem heißen Endspurt.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/dfb-verliert-u-21-nationalspieler-ibrahimovic-an-den-kosovo-1284602/artikel",
+   "title": "DFB verliert U-21-Nationalspieler Ibrahimovic an den Kosovo",
+   "link": "https://www.kicker.de/dfb-verliert-u-21-nationalspieler-ibrahimovic-an-den-kosovo-1284602/artikel",
+   "source": "kicker",
+   "published": "2026-12-28T13:15:21Z",
+   "teaser": "Arijon Ibrahimovic hat beim DFB seit der U 16 alle Nachwuchsteams durchlaufen. Doch seine Zukunft sieht er woanders: Am Montag präsentierte sich der Mittelfeldspieler des FC Augsburg im Kosovo-Trikot.",
+   "clubs": [
+    95
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/brekalo-fuehrt-die-punkteliste-der-2-liga-an-viktoria-koeln-dominiert-in-liga-3-1284245/artikel",
+   "title": "Brekalo führt die Punkteliste der 2. Liga an - Viktoria Köln dominiert in Liga 3",
+   "link": "https://www.kicker.de/brekalo-fuehrt-die-punkteliste-der-2-liga-an-viktoria-koeln-dominiert-in-liga-3-1284245/artikel",
+   "source": "kicker",
+   "published": "2026-12-28T11:57:18Z",
+   "teaser": "Beim kicker-Managerspiel in der 2. Liga ist der punktbeste Spieler - Josip Brekalo - keine große Überraschung. In der 3. Liga gibt es einen unerwarteten Spitzenreiter, der die Top 10 dominiert.",
+   "clubs": [
+    65
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rb/rb-thiounes-werder-rueckblick-fuehlte-sich-nach-langsamem-ertrinken-an-100.html",
+   "title": "Thiounes Werder-Rückblick: \"Fühlte sich nach langsamem Ertrinken an\"",
+   "link": "https://www.sportschau.de/regional/rb/rb-thiounes-werder-rueckblick-fuehlte-sich-nach-langsamem-ertrinken-an-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-28T11:25:27Z",
+   "teaser": "Für Werder Bremen war 2026 ein aufregendes, mitreißendes, teils niederschmetterndes Jahr - und Daniel Thioune hat es fast komplett mitbestimmt. Der Werder-Coach über Höhen und Tiefen.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Beschäftigen sich die Bayern mit Rashford? - 16-Jähriger vor Unterschrift bei Real",
+   "title": "De-Bruyne-Transfer vor dem Abschluss? - PSG angeblich heiß auf Yildiz",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
-   "published": "2026-12-28T05:46:39Z",
+   "published": "2026-12-28T11:24:13Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rbb/rbb-krise-in-koepenick-union-berlin-kaempft-mit-der-eigenen-mannschaft-100.html",
+   "title": "Union Berlin kämpft mit der eigenen Mannschaft",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-krise-in-koepenick-union-berlin-kaempft-mit-der-eigenen-mannschaft-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-28T11:21:42Z",
+   "teaser": "Vier Trainer in einem Jahr, drei Niederlagen zum Start für Jess Thorup: Union Berlin kämpft um den Klassenerhalt. Parallel baut der Klub nicht nur sein Trainingsgelände komplett um.",
    "clubs": [
-    40
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-wo-der-1-fc-koeln-im-winter-nachlegen-muss-100.html",
+   "title": "Wintertransfers: Wo der 1. FC Köln im Winter nachlegen muss",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-wo-der-1-fc-koeln-im-winter-nachlegen-muss-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-28T11:19:08Z",
+   "teaser": "Die Verletzungssorgen im Sturm prägen die Transferplanung des 1. FC Köln. Nicht nur dort könnten sich im Winter Lücken auftun.",
+   "clubs": [
+    65
    ],
    "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/eine-ode-an-den-orangefarbenen-ball-zwischen-kult-und-nostalgie-1283169/video",
+   "title": "Eine Ode an den orangefarbenen Ball: Zwischen Kult und Nostalgie",
+   "link": "https://www.kicker.de/eine-ode-an-den-orangefarbenen-ball-zwischen-kult-und-nostalgie-1283169/video",
+   "source": "kicker",
+   "published": "2026-12-28T10:54:58Z",
+   "teaser": "Er ist ein Symbol des Kults und der Nostalgie. Immer wenn in der Bundesliga Schnee liegt, schlägt seine Stunde: der orangefarbene Ball. Es gab Zeiten, da ging ohne ihn nichts. Besonders beim 1. FC Nürnberg waren sie häufig auf ihn …",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/trotz-klausel-stark-auf-werder-abschiedstour-1284528/artikel",
+   "title": "Trotz Klausel: Stark auf Werder-Abschiedstour",
+   "link": "https://www.kicker.de/trotz-klausel-stark-auf-werder-abschiedstour-1284528/artikel",
+   "source": "kicker",
+   "published": "2026-12-28T10:05:11Z",
+   "teaser": "Es ist nicht so, dass Niklas Stark keine Rolle mehr beim SV Werder Bremen spielen würde. Dennoch läuft es auf eine Trennung nach der Saison hinaus.",
+   "clubs": [
+    134
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-moenchengladbachs-absturz-in-fuenf-jahren-von-100-auf-0-100.html",
+   "title": "Bundesliga: Gladbachs Absturz - in fünf Jahren von 100 auf 0",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-moenchengladbachs-absturz-in-fuenf-jahren-von-100-auf-0-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-28T09:51:00Z",
+   "teaser": "2021 feierte Borussia Mönchengladbach noch Champions-League-Feste. 2027 droht der Gang in die 2. Liga. Wie konnte das passieren?",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-from-hero-to-zero-der-vfb-stuttgart-und-die-schnelllebigkeit-des-fussballgeschaefts-100.html",
+   "title": "Der VfB Stuttgart und die Schnelllebigkeit des Fußballgeschäfts",
+   "link": "https://www.sportschau.de/regional/swr/swr-from-hero-to-zero-der-vfb-stuttgart-und-die-schnelllebigkeit-des-fussballgeschaefts-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-28T07:04:32Z",
+   "teaser": "Pokal-Viertelfinale, in der Champions League noch Chancen aufs Weiterkommen. Aber in der Bundesliga hinkt der VfB Stuttgart seinen Ansprüchen hinterher. Sind die Jubeljahre vorbei?",
+   "clubs": [
+    16
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-axel-hellmann-plant-das-stadion-der-zukunft-100.html",
+   "title": "Eintracht Frankfurt: Axel Hellmann plant das \"Stadion der Zukunft\"",
+   "link": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-axel-hellmann-plant-das-stadion-der-zukunft-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-28T06:18:06Z",
+   "teaser": "Geht es nach Axel Hellmann, soll Eintracht Frankfurt in rund zehn Jahren ein neues Stadion haben - die Pläne dafür treibt der Vorstandsvorsitzende schon jetzt voran.",
+   "clubs": [
+    91
+   ],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/als-der-vfb-im-schneetreiben-von-nuernberg-unterging-1283593/video",
@@ -2332,172 +2484,6 @@
    "clubs": [
     40,
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
-   "title": "Aufstellungen: Bayern gegen Bremen mit Olise und Gnabry",
-   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-mit-olise-und-gnabry-gegen-bremen,spielbericht-bayern-muenchen-werder-bremen-112.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T18:33:55Z",
-   "teaser": "Bayern Münchens Trainer Vincent Kompany musste bei seiner Aufstellung für das Bundesliga-Heimspiel gegen Werder Bremen erneut improvisieren.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hopps-rueckzug-kam-auch-fuer-die-tsg-bosse-ueberraschend-1282342/artikel",
-   "title": "Hopps Rückzug kam auch für die TSG-Bosse \"überraschend\"",
-   "link": "https://www.kicker.de/hopps-rueckzug-kam-auch-fuer-die-tsg-bosse-ueberraschend-1282342/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T17:01:02Z",
-   "teaser": "Nach der üblichen Spieltags-PK nahmen am Freitag auch die wichtigsten Funktionäre der TSG Hoffenheim vor der anwesenden Journalistenschar Platz, um Einblicke in Dietmar Hopps Rückzug zu geben - samt seiner Folgen.",
-   "clubs": [
-    175
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/blessins-devise-gegen-schalke-kuehler-kopf-und-heisses-herz-1282363/video",
-   "title": "Blessins Devise gegen Schalke: \"Kühler Kopf und heißes Herz\"",
-   "link": "https://www.kicker.de/blessins-devise-gegen-schalke-kuehler-kopf-und-heisses-herz-1282363/video",
-   "source": "kicker",
-   "published": "2026-12-18T16:46:59Z",
-   "teaser": "Alexander Blessin freut sich auf das Duell mit Schalke 04. Gerade bei geschlossenem Dach kann die Stimmung hitzig werden, deswegen hat der Gladbach-Coach eine klare Devise: kühler Kopf und heißes Herz.",
-   "clubs": [
-    87,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/hoeness-ueber-undav-diskussion-das-ding-muss-jetzt-ruhen-1282351/artikel",
-   "title": "Hoeneß über Undav-Diskussion: \"Das Ding muss jetzt ruhen\"",
-   "link": "https://www.kicker.de/hoeness-ueber-undav-diskussion-das-ding-muss-jetzt-ruhen-1282351/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T16:37:31Z",
-   "teaser": "Wer hat zuletzt nicht alles etwas zu Deniz Undav und dessen Schaffenskrise gesagt. VfB-Trainer Sebastian Hoeneß findet, dass dazu alles gesagt sei. Teilweise sogar zu viel.",
-   "clubs": [
-    16
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/leverkusens-trainer-posse-im-jahr-1993,video-historie-bayer-leverkusen-trainer-posse-stepanovic-saftig-100.html",
-   "title": "Leverkusens Trainer-Posse im Jahr 1993",
-   "link": "https://www.sportschau.de/fussball/leverkusens-trainer-posse-im-jahr-1993,video-historie-bayer-leverkusen-trainer-posse-stepanovic-saftig-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T16:15:58Z",
-   "teaser": "1992/93 verpflichtet Bayer Leverkusen vorzeitig Frankfurts Trainer Dragoslav Stepanović. Unter dem scheidenden Coach Reinhard Saftig wirft Leverkusen ausgerechnet Frankfurt im DFB-Pokal-Halbfinale raus - und holt den Pokal schließlich …",
-   "clubs": [
-    6,
-    91
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/stuttgart-sieg-als-blaupause-gladbach-will-die-schalke-fans-zum-granteln-bringen-1282306/artikel",
-   "title": "Stuttgart-Sieg als Blaupause: Gladbach will die Schalke-Fans zum \"Granteln\" bringen",
-   "link": "https://www.kicker.de/stuttgart-sieg-als-blaupause-gladbach-will-die-schalke-fans-zum-granteln-bringen-1282306/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T15:25:20Z",
-   "teaser": "Auf Schalke geht es für Borussia Mönchengladbach um ein versöhnliches Ende eines schwachen Halbjahrs, ein gutes Gefühl für 2027 und den Anschluss ans untere Mittelfeld. Alexander Blessin sieht in der Atmosphäre nicht nur Nachteile, der …",
-   "clubs": [
-    16,
-    87,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/muslic-sorgt-gegen-gladbach-fuer-schalker-premiere-1282329/artikel",
-   "title": "Muslic sorgt gegen Gladbach für Schalker Premiere",
-   "link": "https://www.kicker.de/muslic-sorgt-gegen-gladbach-fuer-schalker-premiere-1282329/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T15:23:11Z",
-   "teaser": "13 Bundesligaspiele, noch kein einziges Mal dieselbe Startelf in Folge - gegen Gladbach wird Schalkes Trainer Miron Muslic nun zum ersten Mal ohne personelle Veränderung in die Partie starten. Für wen das eine gute Nachricht ist und für …",
-   "clubs": [
-    87,
-    9
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/fischer-ueber-amiris-kritik-er-hat-den-nagel-auf-den-kopf-getroffen-1282330/artikel",
-   "title": "Fischer über Amiris Kritik: \"Er hat den Nagel auf den Kopf getroffen\"",
-   "link": "https://www.kicker.de/fischer-ueber-amiris-kritik-er-hat-den-nagel-auf-den-kopf-getroffen-1282330/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T15:07:30Z",
-   "teaser": "Nach zwei Siegen in Serie musste Mainz einen Rückschlag verkraften, worauf Nadiem Amiri zur Generalkritik ausholte. Trainer Urs Fischer kam am Freitag unaufgefordert auf das Thema zu sprechen.",
-   "clubs": [
-    81
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
-   "title": "Nächster Bayern-Ausfall: Pavlovic fehlt gegen Bremen",
-   "link": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T14:28:06Z",
-   "teaser": "Das Lazarett beim FC Bayern enthält einen neuen Namen. Beim letzten Spiel des Kalenderjahres kommt ein weiterer Ausfall hinzu.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-ohne-den-besten-mittelfeldspieler-der-liga-in-leipzig-100.html",
-   "title": "BVB ohne den \"besten Mittelfeldspieler der Liga\" in Leipzig",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-ohne-den-besten-mittelfeldspieler-der-liga-in-leipzig-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T12:51:00Z",
-   "teaser": "Schwere Auswärtsaufgabe für den BVB. Im Topspiel geht's bei RB Leipzig zur Sache. Ohne den \"besten Mittelfeldspieler der Liga\".",
-   "clubs": [
-    7,
-    1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/augenprellung-mainz-muss-auf-sano-verzichten-1282269/artikel",
-   "title": "Augenprellung: Mainz muss auf Sano verzichten",
-   "link": "https://www.kicker.de/augenprellung-mainz-muss-auf-sano-verzichten-1282269/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T12:18:42Z",
-   "teaser": "Kaishu Sano wird Mainz 05 im Heimspiel gegen Köln am Samstag nicht zur Verfügung stehen. Der Japaner leidet nach wie vor an den Folgen einer Augenprellung.",
-   "clubs": [
-    81,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/regional/wdr/wdr-bvb-kann-weiter-auf-waldemar-anton-bauen-100.html",
-   "title": "Bis 2030 - BVB verlängert mit Waldemar Anton",
-   "link": "https://www.sportschau.de/regional/wdr/wdr-bvb-kann-weiter-auf-waldemar-anton-bauen-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T11:34:41Z",
-   "teaser": "Starke Meldung von Borussia Dortmund: Abwehrspieler Waldemar Anton hat seinen Vertrag verlängert.",
-   "clubs": [
-    7
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/ricken-eine-abwehrkette-um-die-wir-in-europa-beneidet-werden-1282270/video",
-   "title": "Ricken: \"Eine Abwehrkette, um die wir in Europa beneidet werden\"",
-   "link": "https://www.kicker.de/ricken-eine-abwehrkette-um-die-wir-in-europa-beneidet-werden-1282270/video",
-   "source": "kicker",
-   "published": "2026-12-18T11:33:52Z",
-   "teaser": "Borussia Dortmund bindet Waldemar Anton vorzeitig bis 2030. Lars Ricken feiert die Identifikation des Nationalspielers und lobt vor dem Topspiel in Leipzig die stabilste Defensive der Bundesliga.",
-   "clubs": [
-    7,
-    1635
    ],
    "transfer": false
   }
