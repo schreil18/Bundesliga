@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:37:23Z",
+ "updated": "2026-12-28T09:40:20Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,18 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Beschäftigen sich die Bayern mit Rashford? - 16-Jähriger vor Unterschrift bei Real",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-28T05:46:39Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/als-der-vfb-im-schneetreiben-von-nuernberg-unterging-1283593/video",
    "title": "Als der VfB im Schneetreiben von Nürnberg unterging",
@@ -130,18 +142,6 @@
     87
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Beschäftigen sich die Bayern mit Rashford? - 16-Jähriger vor Unterschrift bei Real",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-26T19:05:33Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    40
-   ],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/fuellkrug-das-war-schon-immer-eine-meiner-grossen-staerken-1284209/artikel",
