@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:36:35Z",
+ "updated": "2026-12-29T11:37:59Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,41 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Schaut Everton nach Paderborn? - Möglicher Trainerwechsel in der Premier League",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-29T11:26:30Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    31
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/stage-weiser-co-wer-bei-werder-wann-zurueckerwartet-wird-1284613/artikel",
+   "title": "Stage, Weiser & Co.: Wer bei Werder wann zurückerwartet wird",
+   "link": "https://www.kicker.de/stage-weiser-co-wer-bei-werder-wann-zurueckerwartet-wird-1284613/artikel",
+   "source": "kicker",
+   "published": "2026-12-29T11:01:05Z",
+   "teaser": "Mehrere verletzte Spieler stehen im neuen Jahr beim SV Werder Bremen vor der Rückkehr auf den Platz. Während Olivier Deman bereits für den Restart gegen Union ein Kandidat ist, muss sich Keke Topp wohl am längsten gedulden. Ein Überblick.",
+   "clubs": [
+    134,
+    80
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/die-schneeschlacht-vom-millerntor-1283428/video",
+   "title": "Die Schneeschlacht vom Millerntor",
+   "link": "https://www.kicker.de/die-schneeschlacht-vom-millerntor-1283428/video",
+   "source": "kicker",
+   "published": "2026-12-29T07:50:40Z",
+   "teaser": "Als Jochen Kientz 2002 quer in der Luft steht, vergessen die rund 20.000 Zuschauer im Millerntor-Stadion zumindest kurz die Bedingungen.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/brown-tore-viele-positionen-und-ein-kleiner-makel-1283159/artikel",
    "title": "Brown: Tore, viele Positionen - und ein kleiner Makel",
@@ -86,16 +121,6 @@
     134
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "De-Bruyne-Transfer vor dem Abschluss? - PSG angeblich heiß auf Yildiz",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-28T11:24:13Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
   },
   {
    "id": "https://www.sportschau.de/regional/rbb/rbb-krise-in-koepenick-union-berlin-kaempft-mit-der-eigenen-mannschaft-100.html",
@@ -2455,32 +2480,6 @@
    "source": "Sportschau",
    "published": "2026-12-18T20:14:00Z",
    "teaser": "Bayern München ist famos in sein letztes Spiel des Jahres gestartet - nachdem das direkte zweite Tor gegen Werder Bremen verpasst wurde, ist die Partie aber etwas abgeflacht.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/live-kurz-vor-dem-halbzeitpfiff-njinmah-verpasst-den-ausgleich-1281557/artikel",
-   "title": "LIVE! Kurz vor dem Halbzeitpfiff: Njinmah verpasst den Ausgleich",
-   "link": "https://www.kicker.de/live-kurz-vor-dem-halbzeitpfiff-njinmah-verpasst-den-ausgleich-1281557/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T20:08:58Z",
-   "teaser": "Nur zwei Siege aus den jüngsten sieben Pflichtspielen: Der personell gebeutelte FC Bayern befindet sich in einer Krise. Gelingt zum Jahresabschluss noch ein Erfolgserlebnis? Zu Gast in München ist Werder Bremen.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-werder-bremen,audiostream-bayern-muenchen-gegen-werder-bremen-108.html",
-   "title": "Live hören: Bayern München gegen Werder Bremen - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-werder-bremen,audiostream-bayern-muenchen-gegen-werder-bremen-108.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T19:15:00Z",
-   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 18.12.2026 um 20:30 Uhr. Werder Bremen spielt in München. Reporter: Marcel Seufert.",
    "clubs": [
     40,
     134
