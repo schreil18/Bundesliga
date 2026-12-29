@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:37:59Z",
+ "updated": "2026-12-29T19:52:03Z",
  "sources": [
   {
    "name": "kicker",
@@ -17,15 +17,50 @@
  "items": [
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Schaut Everton nach Paderborn? - Möglicher Trainerwechsel in der Premier League",
+   "title": "Hertha bei Moerstedt vor dem Ziel - Schreuder wird MLS-Coach",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
-   "published": "2026-12-29T11:26:30Z",
+   "published": "2026-12-29T15:34:20Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    31
-   ],
+   "clubs": [],
    "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/erneuter-rueckschlag-fuer-bayerns-torwarttalent-prescott-1284815/artikel",
+   "title": "Erneuter Rückschlag für Bayerns Torwarttalent Prescott",
+   "link": "https://www.kicker.de/erneuter-rueckschlag-fuer-bayerns-torwarttalent-prescott-1284815/artikel",
+   "source": "kicker",
+   "published": "2026-12-29T14:00:42Z",
+   "teaser": "Bittere Nachricht für den FC Bayern: Torwarttalent Leonard Prescott muss nach erneuten Beschwerden am Knie ein weiteres Mal am Meniskus operiert werden.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bayern-erster-freiburg-knapp-vor-dem-vfb-die-jahrestabelle-der-bundesliga-1283467/slideshow",
+   "title": "Bayern Erster, Freiburg knapp vor dem VfB: Die Jahrestabelle der Bundesliga",
+   "link": "https://www.kicker.de/bayern-erster-freiburg-knapp-vor-dem-vfb-die-jahrestabelle-der-bundesliga-1283467/slideshow",
+   "source": "kicker",
+   "published": "2026-12-29T12:48:15Z",
+   "teaser": "21 Mannschaften haben im Jahr 2026 in der Bundesliga gespielt. Maß der Dinge war mal wieder der FC Bayern, die SV Elversberg ließ so einige Teams mit mehr Spielen hinter sich - die Jahrestabelle der Bundesliga.",
+   "clubs": [
+    40,
+    16,
+    112,
+    198
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel",
+   "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
+   "link": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel",
+   "source": "kicker",
+   "published": "2026-12-29T12:12:20Z",
+   "teaser": "Die 18 Bundesligisten gehen ihre Winterpause unterschiedlich an. Nur ein Team hat ein Trainingslager kommuniziert, ein anderes startet spürbar früher als der Rest.",
+   "clubs": [],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/stage-weiser-co-wer-bei-werder-wann-zurueckerwartet-wird-1284613/artikel",
@@ -239,16 +274,6 @@
     9
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel",
-   "title": "Kaum ein Klub fährt ins Trainingslager: Wann die Bundesligisten wieder loslegen",
-   "link": "https://www.kicker.de/kaum-ein-klub-faehrt-ins-trainingslager-wann-die-bundesligisten-wieder-loslegen-1178107/artikel",
-   "source": "kicker",
-   "published": "2026-12-27T11:42:09Z",
-   "teaser": "Die 18 Bundesligisten gehen ihre Winterpause unterschiedlich an. Nur ein Team hat ein Trainingslager kommuniziert, ein anderes startet spürbar früher als der Rest.",
-   "clubs": [],
-   "transfer": false
   },
   {
    "id": "https://www.sportschau.de/regional/swr/swr-da-muss-doch-mehr-gehen-mainz-05-und-die-gestiegene-erwartungshaltung-100.html",
@@ -2459,32 +2484,6 @@
     134
    ],
    "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/fan-protest-in-muenchen-uebernehmt-verantwortung-1282436/artikel",
-   "title": "Fan-Protest in München: \"Übernehmt Verantwortung\"",
-   "link": "https://www.kicker.de/fan-protest-in-muenchen-uebernehmt-verantwortung-1282436/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T21:43:54Z",
-   "teaser": "Bayern München und Werder Bremen eröffneten am Freitagabend den 14. Bundesliga-Spieltag - und nicht jedem gefiel das. Vor Anpfiff protestierten Anhänger beider Klubs gegen die aktuellen Anstoßzeiten.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194236/bayern-muenchen_werder-bremen/liveticker",
-   "title": "Jetzt live - Bayern verpasst das zweite Tor gegen Bremen",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194236/bayern-muenchen_werder-bremen/liveticker",
-   "source": "Sportschau",
-   "published": "2026-12-18T20:14:00Z",
-   "teaser": "Bayern München ist famos in sein letztes Spiel des Jahres gestartet - nachdem das direkte zweite Tor gegen Werder Bremen verpasst wurde, ist die Partie aber etwas abgeflacht.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
   }
  ]
 }
