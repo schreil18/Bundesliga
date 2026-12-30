@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:52:03Z",
+ "updated": "2026-12-30T01:17:33Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,18 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/warum-der-fc-bayern-in-der-winterpause-nach-kenia-reist,bayern-muenchen-testspiel-kenia-100.html",
+   "title": "Warum der FC Bayern in der Winterpause nach Kenia reist",
+   "link": "https://www.sportschau.de/fussball/bundesliga/warum-der-fc-bayern-in-der-winterpause-nach-kenia-reist,bayern-muenchen-testspiel-kenia-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-29T20:33:51Z",
+   "teaser": "Wenige Tage vor dem Bundesliga-Neustart bestreitet der FC Bayern ein Testspiel in Kenia. Hinter der ungewöhnlichen Reise nach Ostafrika stecken wirtschaftliche und politische Interessen.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
    "title": "Hertha bei Moerstedt vor dem Ziel - Schreuder wird MLS-Coach",
@@ -2471,19 +2483,6 @@
     134
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/gnabry-davies-und-co-was-die-rueckkehrer-den-bayern-bringen-1282456/video",
-   "title": "Gnabry, Davies und Co.: Was die Rückkehrer den Bayern bringen",
-   "link": "https://www.kicker.de/gnabry-davies-und-co-was-die-rueckkehrer-den-bayern-bringen-1282456/video",
-   "source": "kicker",
-   "published": "2026-12-18T22:27:01Z",
-   "teaser": "Mario Krischel berichtet aus München von einem FC Bayern, der sich nach der Verletzungsmisere Stück für Stück erholt. Gegen Bremen zeigten die personell verstärkten Bayern ein verbessertes Gesicht.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": true
   }
  ]
 }
