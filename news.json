@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:32:16Z",
+ "updated": "2026-12-30T16:28:09Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,76 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "PSG plant Angebot für Yildiz - Vitik im Anflug auf Gladbach - Lukaku nach Spanien?",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-30T13:53:00Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    87
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/bolognas-vitik-auf-dem-sprung-nach-gladbach-1285024/artikel",
+   "title": "Bolognas Vitik auf dem Sprung nach Gladbach",
+   "link": "https://www.kicker.de/bolognas-vitik-auf-dem-sprung-nach-gladbach-1285024/artikel",
+   "source": "kicker",
+   "published": "2026-12-30T13:32:18Z",
+   "teaser": "Borussia Mönchengladbach hat die gesuchte Verstärkung für die Innenverteidigung an der Angel. Der tschechische Nationalspieler Martin Vitik soll für neue Stabilität in der Fohlen-Defensive sorgen.",
+   "clubs": [
+    87
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/kein-einsatz-seit-september-union-und-juranovic-loesen-vertrag-auf-1285025/artikel",
+   "title": "Kein Einsatz seit September: Union und Juranovic lösen Vertrag auf",
+   "link": "https://www.kicker.de/kein-einsatz-seit-september-union-und-juranovic-loesen-vertrag-auf-1285025/artikel",
+   "source": "kicker",
+   "published": "2026-12-30T13:28:06Z",
+   "teaser": "Nach fast vier Jahren trennen sich die Wege von Union Berlin und Josip Juranovic. Das teilte der Bundesliga-Vorletzte am Mittwoch mit.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/wdr/wdr-schroeder-darf-sich-keinen-fehlgriff-leisten-100.html",
+   "title": "Wintertransfers: Schröder darf sich keinen Fehlgriff leisten",
+   "link": "https://www.sportschau.de/regional/wdr/wdr-schroeder-darf-sich-keinen-fehlgriff-leisten-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-30T12:42:00Z",
+   "teaser": "Bei den Zugängen vor der Saison hat Borussia Mönchengladbach nicht gut gelegen - im Winter wächst der Druck auf Rouven Schröder.",
+   "clubs": [
+    87
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/die-jahresbilanz-2026-bayern-macht-s-wieder-dreistellig-aber-stellt-nicht-den-top-torjaeger-1283568/artikel",
+   "title": "Die Jahresbilanz 2026: Bayern macht's wieder dreistellig - aber stellt nicht den Top-Torjäger",
+   "link": "https://www.kicker.de/die-jahresbilanz-2026-bayern-macht-s-wieder-dreistellig-aber-stellt-nicht-den-top-torjaeger-1283568/artikel",
+   "source": "kicker",
+   "published": "2026-12-30T11:30:49Z",
+   "teaser": "Erst im Mai wird in der Bundesliga der Meister gekürt. Was aber, wenn die Bilanz in diesem Kalenderjahr zählen würde? Wir zeigen, wer 2026 die meisten Punkte holte, wer die meisten Treffer erzielte und welches Top-Talent mehr Tore …",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/mit-einem-zehner-zu-aldi-die-sprueche-des-sportjahres-2026-1284366/slideshow",
+   "title": "\"Mit einem Zehner zu Aldi\": Die Sprüche des Sportjahres 2026",
+   "link": "https://www.kicker.de/mit-einem-zehner-zu-aldi-die-sprueche-des-sportjahres-2026-1284366/slideshow",
+   "source": "kicker",
+   "published": "2026-12-30T10:00:34Z",
+   "teaser": "Ein Spiel vor Kinder-Publikum, ein Supermarkt-Einkauf und Thomas Müllers Ankunft im Paradies: Das sind die Sprüche des Sportjahres 2026.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
    "id": "https://www.sportschau.de/fussball/bundesliga/warum-der-fc-bayern-in-der-winterpause-nach-kenia-reist,bayern-muenchen-testspiel-kenia-100.html",
    "title": "Warum der FC Bayern in der Winterpause nach Kenia reist",
    "link": "https://www.sportschau.de/fussball/bundesliga/warum-der-fc-bayern-in-der-winterpause-nach-kenia-reist,bayern-muenchen-testspiel-kenia-100.html",
@@ -26,16 +96,6 @@
     40
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Hertha bei Moerstedt vor dem Ziel - Schreuder wird MLS-Coach",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-29T15:34:20Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/erneuter-rueckschlag-fuer-bayerns-torwarttalent-prescott-1284815/artikel",
@@ -2415,69 +2475,6 @@
    "source": "Sportschau",
    "published": "2026-12-18T22:59:43Z",
    "teaser": "Nach dem Befreiungsschlag gegen Werder Bremen äußert sich Bayern-Coach Vincent Kompany zur Partie im Interview.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
-   "title": "Mit Kahns Patzer fängt alles an: Bremens Meisterstück in München",
-   "link": "https://www.kicker.de/mit-kahns-patzer-faengt-alles-an-bremens-meisterstueck-in-muenchen-1281431/video",
-   "source": "kicker",
-   "published": "2026-12-18T22:57:27Z",
-   "teaser": "Ausgerechnet in München zurrte Werder Bremen am 8. Mai 2004 vorzeitig die Meisterschaft fest. Wir blicken zurück auf den legendäre 3:1-Sieg der Werderaner.",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kein-foul-ueber-diese-szene-stritten-bayer-und-sge-fans-1281915/video",
-   "title": "Kein Foul? Über diese Szene stritten Bayer- und SGE-Fans",
-   "link": "https://www.kicker.de/kein-foul-ueber-diese-szene-stritten-bayer-und-sge-fans-1281915/video",
-   "source": "kicker",
-   "published": "2026-12-18T22:54:16Z",
-   "teaser": "Am 7. Spieltag der Saison 2024/25 verlor Eintracht Frankfurt bei Bayer Leverkusen 1:2. Vor allem eine Szene in der Nachspielzeit erhitzte dabei die Gemüter. Jonathan Tah stieß Hugo Ekitiké vor dem verwaisten Tor zu Boden. Der Pfiff des …",
-   "clubs": [
-    6,
-    91
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/bayern-boss-max-eberl-eine-sehr-intensive-abschlussphase,video-schalte-max-eberl-bayern-muenchen-100.html",
-   "title": "Bayern-Boss Max Eberl - \"2026 war ein sehr intensives Jahr\"",
-   "link": "https://www.sportschau.de/fussball/bundesliga/bayern-boss-max-eberl-eine-sehr-intensive-abschlussphase,video-schalte-max-eberl-bayern-muenchen-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T22:49:13Z",
-   "teaser": "Der FC Bayern steckt in einer unsicheren Phase, geplagt von Verletzungssorgen. Nach dem letzten Spiel vor der Winterpause äußert sich Max Eberl im Sportschau-Interview zur Situation.",
-   "clubs": [
-    40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/nach-erstmaligem-einsatz-als-sechser-brown-spricht-ueber-seine-allrounder-rolle-1282454/artikel",
-   "title": "Nach erstmaligem Einsatz als Sechser: Brown spricht über seine Allrounder-Rolle",
-   "link": "https://www.kicker.de/nach-erstmaligem-einsatz-als-sechser-brown-spricht-ueber-seine-allrounder-rolle-1282454/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T22:36:07Z",
-   "teaser": "Der FC Bayern hat sich trotz großer personeller Sorgen mit einem Heimsieg gegen Bremen in die Winterpause verabschiedet. Nathaniel Brown überzeugte gegen die Hanseaten dabei in ungewohnter Rolle - und entwickelt sich allmählich zur …",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-krise-ist-fuers-erste-beendet-deutlich-bessere-aussichten-fuer-bayern-1282456/video",
-   "title": "\"Die Krise ist fürs Erste beendet\": Deutlich bessere Aussichten für Bayern",
-   "link": "https://www.kicker.de/die-krise-ist-fuers-erste-beendet-deutlich-bessere-aussichten-fuer-bayern-1282456/video",
-   "source": "kicker",
-   "published": "2026-12-18T22:27:01Z",
-   "teaser": "Mario Krischel berichtet aus München von einem FC Bayern, der sich nach der Verletzungsmisere Stück für Stück erholt. Gegen Bremen zeigten die personell verstärkten Bayern ein verbessertes Gesicht.",
    "clubs": [
     40,
     134
