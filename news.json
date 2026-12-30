@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:28:09Z",
+ "updated": "2026-12-30T22:24:48Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,30 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/krank-verletzt-ausgebremst-der-stand-bei-leverkusens-jungprofis-1285015/artikel",
+   "title": "Krank, verletzt, ausgebremst: Der Stand bei Leverkusens Jungprofis",
+   "link": "https://www.kicker.de/krank-verletzt-ausgebremst-der-stand-bei-leverkusens-jungprofis-1285015/artikel",
+   "source": "kicker",
+   "published": "2026-12-30T19:57:57Z",
+   "teaser": "Selbst vor Spitzenreiter Bayer Leverkusen machte der eine oder andere individuelle Rückschlag im vergangenen Halbjahr kein Halt. Dabei erwischte es besonders die Jüngsten, die sich nun zurückkämpfen müssen.",
+   "clubs": [
+    6
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/nach-botafogo-abstieg-neue-situation-fuer-hoffenheims-chaves-1285078/artikel",
+   "title": "Nach Botafogo-Abstieg: Neue Situation für Hoffenheims Chaves",
+   "link": "https://www.kicker.de/nach-botafogo-abstieg-neue-situation-fuer-hoffenheims-chaves-1285078/artikel",
+   "source": "kicker",
+   "published": "2026-12-30T18:45:03Z",
+   "teaser": "Eigentlich galt die Zukunft von Arthur Chaves als geklärt, doch durch den Abstieg von Botafogo in Brasiliens 2. Liga ist die Zukunft des Innenverteidigers offen.",
+   "clubs": [
+    175
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
    "title": "PSG plant Angebot für Yildiz - Vitik im Anflug auf Gladbach - Lukaku nach Spanien?",
@@ -2452,31 +2476,6 @@
    "published": "2026-12-18T23:18:10Z",
    "teaser": "Vincent Kompany nimmt sich nach dem 2:0-Sieg gegen Werder Bremen Zeit, um Worte für die turbulente Hinrunde des Rekordmeisters zu finden. Er lobt den Zusammenhalt im Verein.",
    "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/dann-nehme-ich-es-als-ostergeschenk-werder-arbeitet-am-fuellkrug-verbleib-1282451/artikel",
-   "title": "\"Dann nehme ich es als Ostergeschenk\": Werder arbeitet am Füllkrug-Verbleib",
-   "link": "https://www.kicker.de/dann-nehme-ich-es-als-ostergeschenk-werder-arbeitet-am-fuellkrug-verbleib-1282451/artikel",
-   "source": "kicker",
-   "published": "2026-12-18T23:16:15Z",
-   "teaser": "Mit elf Toren ist Niclas Füllkrug bester Torschütze des SV Werder Bremen und damit einer der Verantwortlichen dafür, dass die Grün-Weißen tabellarisch so gut dastehen. Füllkrugs Zukunft ist aber nicht unklar, im Optimalfall liegt sie aber …",
-   "clubs": [
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/spieltag/bayerns-trainer-kompany-wir-haben-totalen-professionalismus-gesehen,interview-bundesliga-kompany-100.html",
-   "title": "Bayerns Trainer Kompany - \"Wir haben in Ruhe gearbeitet\"",
-   "link": "https://www.sportschau.de/fussball/bundesliga/spieltag/bayerns-trainer-kompany-wir-haben-totalen-professionalismus-gesehen,interview-bundesliga-kompany-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-18T22:59:43Z",
-   "teaser": "Nach dem Befreiungsschlag gegen Werder Bremen äußert sich Bayern-Coach Vincent Kompany zur Partie im Interview.",
-   "clubs": [
-    40,
     134
    ],
    "transfer": false
