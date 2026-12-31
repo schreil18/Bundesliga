@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:35:43Z",
+ "updated": "2026-12-31T18:08:17Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,53 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/fc-bayern-fuehrt-zum-jahreswechsel-zwei-uefa-rankings-an-1285229/artikel",
+   "title": "FC Bayern führt zum Jahreswechsel zwei UEFA-Rankings an",
+   "link": "https://www.kicker.de/fc-bayern-fuehrt-zum-jahreswechsel-zwei-uefa-rankings-an-1285229/artikel",
+   "source": "kicker",
+   "published": "2026-12-31T16:36:13Z",
+   "teaser": "Ein turbulentes Kalenderjahr 2026 liegt hinter dem FC Bayern. Die Münchner aber gehen den Jahreswechsel als Spitzenreiter in zwei UEFA-Rankings an.",
+   "clubs": [
+    40
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/transferticker-953155/artikel",
+   "title": "Bayern spricht mit Liverpool wegen Ngumoha - Schalke an Cerny dran",
+   "link": "https://www.kicker.de/transferticker-953155/artikel",
+   "source": "kicker",
+   "published": "2026-12-31T16:02:49Z",
+   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
+   "clubs": [
+    40,
+    9
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-benedict-hollerbach-erleidet-zweiten-achillessehnenriss-in-einem-jahr-100.html",
+   "title": "Benedict Hollerbach erleidet zweiten Achillessehnenriss in einem Jahr",
+   "link": "https://www.sportschau.de/regional/swr/swr-benedict-hollerbach-erleidet-zweiten-achillessehnenriss-in-einem-jahr-100.html",
+   "source": "Sportschau",
+   "published": "2026-12-31T13:07:53Z",
+   "teaser": "Benedict Hollerbach fällt wegen eines Achillessehnenrisses lange aus. Bereits vor elf Monaten hatte sich der Stürmer schwer verletzt.",
+   "clubs": [],
+   "transfer": false
+  },
+  {
+   "id": "https://www.kicker.de/bittere-parallele-hollerbach-fehlt-mainz-bis-saisonende-1285199/artikel",
+   "title": "Bittere Parallele: Hollerbach fehlt Mainz bis Saisonende",
+   "link": "https://www.kicker.de/bittere-parallele-hollerbach-fehlt-mainz-bis-saisonende-1285199/artikel",
+   "source": "kicker",
+   "published": "2026-12-31T12:30:00Z",
+   "teaser": "Benedict Hollerbach und der 1. FSV Mainz 05 - das passt noch nicht zusammen. Vielmehr verfolgt den Angreifer das akute Verletzungspech.",
+   "clubs": [
+    81
+   ],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/mohya-dankt-seiner-familie-und-nennt-seinen-schaerfsten-kritiker-1285175/artikel",
    "title": "Mohya dankt seiner Familie - und nennt seinen schärfsten Kritiker",
@@ -48,18 +95,6 @@
     175
    ],
    "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "PSG plant Angebot für Yildiz - Vitik im Anflug auf Gladbach - Lukaku nach Spanien?",
-   "link": "https://www.kicker.de/transferticker-953155/artikel",
-   "source": "kicker",
-   "published": "2026-12-30T13:53:00Z",
-   "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
-   "clubs": [
-    87
-   ],
-   "transfer": true
   },
   {
    "id": "https://www.kicker.de/bolognas-vitik-auf-dem-sprung-nach-gladbach-1285024/artikel",
@@ -2436,45 +2471,6 @@
    "teaser": "Im März 2014 schrieb der FC Bayern einmal mehr Bundesliga-Geschichte - mit gleich mehreren Rekorden.",
    "clubs": [
     40
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel",
-   "title": "Wer überträgt RB Leipzig gegen den BVB heute live im TV und Stream?",
-   "link": "https://www.kicker.de/wer-uebertraegt-rb-leipzig-gegen-den-bvb-heute-live-im-tv-und-stream-1281779/artikel",
-   "source": "kicker",
-   "published": "2026-12-19T06:00:00Z",
-   "teaser": "Im Samstagabendspiel der Bundesliga duellieren sich Borussia Dortmund und RB Leipzig. Wo ihr die Partie live verfolgen könnt, erfahrt ihr hier.",
-   "clubs": [
-    7,
-    1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/andere-kragenweite-werder-kann-nicht-mithalten-darf-aber-trotzdem-traeumen-1282470/video",
-   "title": "\"Andere Kragenweite\": Werder kann nicht mithalten - darf aber trotzdem träumen",
-   "link": "https://www.kicker.de/andere-kragenweite-werder-kann-nicht-mithalten-darf-aber-trotzdem-traeumen-1282470/video",
-   "source": "kicker",
-   "published": "2026-12-18T23:35:05Z",
-   "teaser": "Tim Lüddecke berichtet aus München vom Duell zwischen Bremen und dem FC Bayern. Er bemängelt den Mut der Bremer, merkt aber auch an, dass der Klassenunterschied nicht von der Hand zu weisen ist.",
-   "clubs": [
-    40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/es-wird-viel-ueber-bayern-geredet-kompanys-plaedoyer-zum-jahresabschluss-1282466/video",
-   "title": "\"Es wird viel über Bayern geredet ...\": Kompanys Plädoyer zum Jahresabschluss",
-   "link": "https://www.kicker.de/es-wird-viel-ueber-bayern-geredet-kompanys-plaedoyer-zum-jahresabschluss-1282466/video",
-   "source": "kicker",
-   "published": "2026-12-18T23:18:10Z",
-   "teaser": "Vincent Kompany nimmt sich nach dem 2:0-Sieg gegen Werder Bremen Zeit, um Worte für die turbulente Hinrunde des Rekordmeisters zu finden. Er lobt den Zusammenhalt im Verein.",
-   "clubs": [
-    40,
-    134
    ],
    "transfer": false
   }
