@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:59:44Z",
+ "updated": "2026-12-31T10:35:43Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,16 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/mohya-dankt-seiner-familie-und-nennt-seinen-schaerfsten-kritiker-1285175/artikel",
+   "title": "Mohya dankt seiner Familie - und nennt seinen schärfsten Kritiker",
+   "link": "https://www.kicker.de/mohya-dankt-seiner-familie-und-nennt-seinen-schaerfsten-kritiker-1285175/artikel",
+   "source": "kicker",
+   "published": "2026-12-31T10:03:21Z",
+   "teaser": "An Silvester wurde er 18 Jahre alt. Am Tag des \"Erwachsenwerdens\" unterstrich Wael Mohya seine Dankbarkeit vor allem gegenüber seiner Mutter.",
+   "clubs": [],
+   "transfer": false
+  },
   {
    "id": "https://www.kicker.de/krank-verletzt-ausgebremst-der-stand-bei-leverkusens-jungprofis-1285015/artikel",
    "title": "Krank, verletzt, ausgebremst: Der Stand bei Leverkusens Jungprofis",
@@ -2464,18 +2474,6 @@
    "teaser": "Vincent Kompany nimmt sich nach dem 2:0-Sieg gegen Werder Bremen Zeit, um Worte für die turbulente Hinrunde des Rekordmeisters zu finden. Er lobt den Zusammenhalt im Verein.",
    "clubs": [
     40,
-    134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/kompany-erzaehlt-von-krankenhaus-am-ersten-tag-standen-30-leute-da-1282466/video",
-   "title": "Kompany erzählt von Krankenhaus: \"Am ersten Tag standen 30 Leute da\"",
-   "link": "https://www.kicker.de/kompany-erzaehlt-von-krankenhaus-am-ersten-tag-standen-30-leute-da-1282466/video",
-   "source": "kicker",
-   "published": "2026-12-18T23:18:10Z",
-   "teaser": "Vincent Kompany nimmt sich nach dem 2:0-Sieg gegen Werder Bremen Zeit, um Worte für die turbulente Hinrunde des Rekordmeisters zu finden. Er lobt den Zusammenhalt im Verein.",
-   "clubs": [
     134
    ],
    "transfer": false
