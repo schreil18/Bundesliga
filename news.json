@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:21:51Z",
+ "updated": "2027-01-01T21:47:54Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,30 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.kicker.de/transfer-fix-union-holt-selke-zurueck-nach-deutschland-1285337/artikel",
+   "title": "Transfer fix: Union holt Selke zurück nach Deutschland",
+   "link": "https://www.kicker.de/transfer-fix-union-holt-selke-zurueck-nach-deutschland-1285337/artikel",
+   "source": "kicker",
+   "published": "2027-01-01T19:07:17Z",
+   "teaser": "Die Rückkehr von Davie Selke in die Bundesliga ist offiziell. Der Stürmer schließt sich Union Berlin an - und soll die lahmende Offensive wieder in Schwung bringen.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/union-in-finalen-verhandlungen-selke-vor-deutschland-rueckkehr-1285331/artikel",
+   "title": "Union in finalen Verhandlungen: Selke vor Deutschland-Rückkehr",
+   "link": "https://www.kicker.de/union-in-finalen-verhandlungen-selke-vor-deutschland-rueckkehr-1285331/artikel",
+   "source": "kicker",
+   "published": "2027-01-01T17:38:04Z",
+   "teaser": "2025 wagte Davie Selke erstmals den Schritt heraus aus der Bundesliga. Der Stürmer ging in die Türkei zu Istanbul Basaksehir. Nun könnte der Weg des Stürmers mit Union Berlin zurück nach Deutschland führen.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/werde-alles-dafuer-tun-werder-leihgabe-mbangula-will-in-bologna-bleiben-1285308/artikel",
    "title": "\"Werde alles dafür tun\": Werder-Leihgabe Mbangula will in Bologna bleiben",
@@ -75,13 +99,12 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "VfB bricht Arevalo-Leihe ab - Bayern spricht mit Liverpool wegen Ngumoha",
+   "title": "Wolfsburg verleiht Eigengewächs Hensel - VfB bricht Arevalo-Leihe ab",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-31T16:02:49Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
    "clubs": [
-    40,
     16
    ],
    "transfer": true
@@ -2439,34 +2462,6 @@
    "teaser": "Werder-Trainer Daniel Thioune bleibt realistisch und weiß, dass sich seine Mannschaft noch in einem Entwicklungsprozess befindet. Das erste Ziel sind 40 Punkte, träumen darf man aber trotzdem.",
    "clubs": [
     134
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/liveticker",
-   "title": "Ab 18.30 Uhr live - Leipzig fordert Spitzenreiter Dortmund",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/liveticker",
-   "source": "Sportschau",
-   "published": "2026-12-19T09:53:41Z",
-   "teaser": "Im Topspiel am Samstagabend tritt Tabellenführer Borussia Dortmund bei RB Leipzig an.",
-   "clubs": [
-    7,
-    1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4206/",
-   "title": "Jetzt live - Leverkusen führt gegen die SGE, Köln hält den Anschluss",
-   "link": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4206/",
-   "source": "Sportschau",
-   "published": "2026-12-19T09:52:46Z",
-   "teaser": "Bayer Leverkusen führt in der Bundesliga nach einer sehenswerten Kombination gegen Frankfurt. Köln kommt durch El Mala zum Anschluss in Mainz.",
-   "clubs": [
-    6,
-    91,
-    81,
-    65
    ],
    "transfer": false
   }
