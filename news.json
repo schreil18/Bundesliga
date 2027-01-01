@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:36:14Z",
+ "updated": "2027-01-01T15:21:51Z",
  "sources": [
   {
    "name": "kicker",
@@ -16,6 +16,52 @@
  ],
  "items": [
   {
+   "id": "https://www.kicker.de/werde-alles-dafuer-tun-werder-leihgabe-mbangula-will-in-bologna-bleiben-1285308/artikel",
+   "title": "\"Werde alles dafür tun\": Werder-Leihgabe Mbangula will in Bologna bleiben",
+   "link": "https://www.kicker.de/werde-alles-dafuer-tun-werder-leihgabe-mbangula-will-in-bologna-bleiben-1285308/artikel",
+   "source": "kicker",
+   "published": "2027-01-01T14:19:05Z",
+   "teaser": "Bremens Samuel Mbangula ist aktuell an den FC Bologna ausgeliehen und fühlt sich dort sehr wohl. Der Offensivmann hat sich klar positioniert und hofft auf einen Verbleib in Italien.",
+   "clubs": [
+    134
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/koeln-freut-sich-zum-jahresstart-ueber-vier-rueckkehrer-1285302/artikel",
+   "title": "Köln freut sich zum Jahresstart über vier Rückkehrer",
+   "link": "https://www.kicker.de/koeln-freut-sich-zum-jahresstart-ueber-vier-rueckkehrer-1285302/artikel",
+   "source": "kicker",
+   "published": "2027-01-01T13:27:15Z",
+   "teaser": "Am Samstag wird der 1. FC Köln die erste Trainingseinheit des neuen Jahres absolvieren. Dabei darf sich Trainer René Wagner über vier Rückkehrer freuen.",
+   "clubs": [
+    65
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.kicker.de/hoeness-verteidigt-aussagen-zu-musiala-ansprechen-war-notwendig-1285271/artikel",
+   "title": "Hoeneß verteidigt Aussagen zu Musiala: Ansprechen war \"notwendig\"",
+   "link": "https://www.kicker.de/hoeness-verteidigt-aussagen-zu-musiala-ansprechen-war-notwendig-1285271/artikel",
+   "source": "kicker",
+   "published": "2027-01-01T10:15:58Z",
+   "teaser": "Das Thema Jamal Musiala beschäftigt den FC Bayern weiterhin. Ehrenpräsident Uli Hoeneß hat sich nun erneut geäußert.",
+   "clubs": [
+    40
+   ],
+   "transfer": false
+  },
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/wintertransfers-fliessende-grenzen-zwischen-sinn-und-aktionismus,wintertransfers-sinnfrage-100.html",
+   "title": "Wintertransfers in der Bundesliga - zwischen Sinn und Aktionismus",
+   "link": "https://www.sportschau.de/fussball/bundesliga/wintertransfers-fliessende-grenzen-zwischen-sinn-und-aktionismus,wintertransfers-sinnfrage-100.html",
+   "source": "Sportschau",
+   "published": "2027-01-01T09:57:32Z",
+   "teaser": "Ab dem 1. Januar werden viele Bundesligisten versuchen, ihre Kader nachzubessern. Leicht ist das nicht, erfolgreich auch längst nicht immer - manchmal aber schon.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
    "id": "https://www.kicker.de/fc-bayern-fuehrt-zum-jahreswechsel-zwei-uefa-rankings-an-1285229/artikel",
    "title": "FC Bayern führt zum Jahreswechsel zwei UEFA-Rankings an",
    "link": "https://www.kicker.de/fc-bayern-fuehrt-zum-jahreswechsel-zwei-uefa-rankings-an-1285229/artikel",
@@ -29,14 +75,14 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Bayern spricht mit Liverpool wegen Ngumoha - Schalke an Cerny dran",
+   "title": "VfB bricht Arevalo-Leihe ab - Bayern spricht mit Liverpool wegen Ngumoha",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-31T16:02:49Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
    "clubs": [
     40,
-    9
+    16
    ],
    "transfer": true
   },
@@ -2421,56 +2467,6 @@
     91,
     81,
     65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/die-liebe-zum-spiel-vereint-da-costa-setzt-sich-zum-enttaeuschten-hector-1281999/video",
-   "title": "Die Liebe zum Spiel vereint: Da Costa setzt sich zum enttäuschten Hector",
-   "link": "https://www.kicker.de/die-liebe-zum-spiel-vereint-da-costa-setzt-sich-zum-enttaeuschten-hector-1281999/video",
-   "source": "kicker",
-   "published": "2026-12-19T08:55:20Z",
-   "teaser": "Am 28. Spieltag der Saison 2020/21 kam es in Köln zu einem Duell zweier Abstiegskandidaten. Dies entschied Mainz dank eines späten Tors für sich. Viel mehr in Erinnerung als das 3:2 blieb aber eine Szene nach Abpfiff: Danny da Costa setzte …",
-   "clubs": [
-    81,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/vorzeitige-bescherung-hsv-verlaengert-mit-costa-1282462/artikel",
-   "title": "Vorzeitige Bescherung: HSV verlängert mit Costa",
-   "link": "https://www.kicker.de/vorzeitige-bescherung-hsv-verlaengert-mit-costa-1282462/artikel",
-   "source": "kicker",
-   "published": "2026-12-19T08:00:00Z",
-   "teaser": "Am Samstagnachmittag tritt der Hamburger SV zum Jahreskehraus bei der SV Elversberg an, bereits am frühen Morgen verkündete der Vorjahres-Aufsteiger die Vertragsverlängerung mit Sportdirektor Claus Costa. Das neue Arbeitspapier ist wie das …",
-   "clubs": [
-    100,
-    198
-   ],
-   "transfer": true
-  },
-  {
-   "id": "https://www.kicker.de/luxus-und-problem-gladbachs-neue-kaderbreite-1282334/artikel",
-   "title": "Luxus und Problem: Gladbachs neue Kaderbreite",
-   "link": "https://www.kicker.de/luxus-und-problem-gladbachs-neue-kaderbreite-1282334/artikel",
-   "source": "kicker",
-   "published": "2026-12-19T07:57:21Z",
-   "teaser": "Lange Zeit war Borussia Mönchengladbach personell schwer gebeutelt, gegen Ende des Jahres ist der Trainingsplatz gut gefüllt. Alexander Blessin freut sich über die vielen Optionen - doch auf Dauer ist der Kader zu groß.",
-   "clubs": [
-    87
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/rekorde-rekorde-ein-19-sieg-fuer-die-ewigkeit-1281129/video",
-   "title": "Rekorde, Rekorde: Ein 19. Sieg für die Ewigkeit",
-   "link": "https://www.kicker.de/rekorde-rekorde-ein-19-sieg-fuer-die-ewigkeit-1281129/video",
-   "source": "kicker",
-   "published": "2026-12-19T07:02:58Z",
-   "teaser": "Im März 2014 schrieb der FC Bayern einmal mehr Bundesliga-Geschichte - mit gleich mehreren Rekorden.",
-   "clubs": [
-    40
    ],
    "transfer": false
   }
