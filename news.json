@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:37:47Z",
+ "updated": "2027-01-02T10:10:02Z",
  "sources": [
   {
    "name": "kicker",
@@ -15,6 +15,38 @@
   "Sportschau"
  ],
  "items": [
+  {
+   "id": "https://www.sportschau.de/fussball/bundesliga/wechselboerse-die-transfers-der-bundesliga,wechselboerse-fussball-bundesliga-114.html",
+   "title": "Bundesliga-Wechselbörse - die Übersicht der Wintertransfers",
+   "link": "https://www.sportschau.de/fussball/bundesliga/wechselboerse-die-transfers-der-bundesliga,wechselboerse-fussball-bundesliga-114.html",
+   "source": "Sportschau",
+   "published": "2027-01-02T08:05:04Z",
+   "teaser": "Die Wintertransfers der Fußball-Bundesliga in der Saison 2026/27: Wer kommt, wer geht? Ein Überblick über alle Transfers.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rbb/rbb-dardai-wechsel-zu-hertha-vor-30-jahren-zufall-milchreis-und-familie-100.html",
+   "title": "Dardais Wechsel zu Hertha: Zufall, Milchreis und Familie",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-dardai-wechsel-zu-hertha-vor-30-jahren-zufall-milchreis-und-familie-100.html",
+   "source": "Sportschau",
+   "published": "2027-01-01T22:36:09Z",
+   "teaser": "Vor genau 30 Jahren wechselte ein damals junger Pal Dardai zu Hertha BSC. Was folgte, ist wohl eine der intensivsten Liebesbeziehungen der letzten Bundesliga-Jahrzehnte. Doch mit Liebe kann auch Frust und Enttäuschung kommen.",
+   "clubs": [],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/rbb/rbb-union-berlin-verpflichtet-ex-herthaner-davie-selke-102.html",
+   "title": "Union Berlin verpflichtet Ex-Herthaner Davie Selke",
+   "link": "https://www.sportschau.de/regional/rbb/rbb-union-berlin-verpflichtet-ex-herthaner-davie-selke-102.html",
+   "source": "Sportschau",
+   "published": "2027-01-01T22:33:25Z",
+   "teaser": "Der 1. FC Union Berlin hat Stürmer Davie Selke zurück in die Fußball-Bundesliga geholt. Der 31-Jährige wechselt vom türkischen Erstligisten Istanbul Basaksehir nach Berlin.",
+   "clubs": [
+    80
+   ],
+   "transfer": true
+  },
   {
    "id": "https://www.kicker.de/transfer-fix-union-holt-selke-zurueck-nach-deutschland-1285337/artikel",
    "title": "Transfer fix: Union holt Selke zurück nach Deutschland",
@@ -36,6 +68,18 @@
    "teaser": "2025 wagte Davie Selke erstmals den Schritt heraus aus der Bundesliga. Der Stürmer ging in die Türkei zu Istanbul Basaksehir. Nun könnte der Weg des Stürmers mit Union Berlin zurück nach Deutschland führen.",
    "clubs": [
     80
+   ],
+   "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/swr/swr-jeremy-arvalo-und-der-vfb-stuttgart-bislang-ein-grosses-missverstaendnis-100.html",
+   "title": "Jeremy Arévalo und der VfB Stuttgart - bislang ein großes Missverständnis",
+   "link": "https://www.sportschau.de/regional/swr/swr-jeremy-arvalo-und-der-vfb-stuttgart-bislang-ein-grosses-missverstaendnis-100.html",
+   "source": "Sportschau",
+   "published": "2027-01-01T14:47:39Z",
+   "teaser": "Jeremy Arévalo kehrt früher als geplant von seiner Leihstation Estrela Amadora zum VfB Stuttgart zurück. Der ecuadorianische Angreifer hat ein Jahr zum Vergessen hinter sich. Sein Wechsel zu den Schwaben vor zwölf Monaten wirft Fragen auf.",
+   "clubs": [
+    16
    ],
    "transfer": true
   },
@@ -62,6 +106,16 @@
     65
    ],
    "transfer": true
+  },
+  {
+   "id": "https://www.sportschau.de/regional/br/br-fc-bayern-hoeness-verteidigt-aussagen-ueber-musiala-104.html",
+   "title": "Hoeneß verteidigt Aussagen über Musiala",
+   "link": "https://www.sportschau.de/regional/br/br-fc-bayern-hoeness-verteidigt-aussagen-ueber-musiala-104.html",
+   "source": "Sportschau",
+   "published": "2027-01-01T10:59:50Z",
+   "teaser": "Trotz heftiger Kritik aus den eigenen Reihen hält Uli Hoeneß seine Aussagen über die gesundheitliche Situation und sportliche Perspektive von Jamal Musiala für gerechtfertigt.",
+   "clubs": [],
+   "transfer": false
   },
   {
    "id": "https://www.kicker.de/hoeness-verteidigt-aussagen-zu-musiala-ansprechen-war-notwendig-1285271/artikel",
@@ -99,13 +153,13 @@
   },
   {
    "id": "https://www.kicker.de/transferticker-953155/artikel",
-   "title": "Wolfsburg verleiht Eigengewächs Hensel - VfB bricht Arevalo-Leihe ab",
+   "title": "Kiel stellt Alidou für Gespräche frei - Gladbachs Pereira Cardoso per Leihe in die Schweiz",
    "link": "https://www.kicker.de/transferticker-953155/artikel",
    "source": "kicker",
    "published": "2026-12-31T16:02:49Z",
    "teaser": "Wer wechselt wohin? Wer ist wo im Gespräch? Wer verlängert? In unserem Transferticker bleibst du auf dem Laufenden.",
    "clubs": [
-    16
+    87
    ],
    "transfer": true
   },
@@ -2401,67 +2455,6 @@
    "clubs": [
     100,
     198
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/1-fsv-mainz-05-gegen-1-fc-koeln,audiostream-1-fsv-mainz-05-gegen-1-fc-koeln-106.html",
-   "title": "Live hören: 1. FSV Mainz 05 gegen 1. FC Köln - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/1-fsv-mainz-05-gegen-1-fc-koeln,audiostream-1-fsv-mainz-05-gegen-1-fc-koeln-106.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T14:15:00Z",
-   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 15:30 Uhr. 1. FC Köln spielt in Mainz. Reporter: Detlev Lindner",
-   "clubs": [
-    81,
-    65
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-sc-paderborn-07,audiostream-fc-augsburg-gegen-sc-paderborn-07-100.html",
-   "title": "Live hören: FC Augsburg gegen SC Paderborn 07 - Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-sc-paderborn-07,audiostream-fc-augsburg-gegen-sc-paderborn-07-100.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T14:15:00Z",
-   "teaser": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 15:30 Uhr. SC Paderborn 07 spielt in Augsburg. Reporter: Uli Knapp",
-   "clubs": [
-    95,
-    31
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.sportschau.de/fussball/bundesliga/14-spieltag-die-konferenz,audiostream-14-spieltag-die-konferenz-140.html",
-   "title": "Live hören: Die Konferenz - 14. Spieltag | Fußball Bundesliga",
-   "link": "https://www.sportschau.de/fussball/bundesliga/14-spieltag-die-konferenz,audiostream-14-spieltag-die-konferenz-140.html",
-   "source": "Sportschau",
-   "published": "2026-12-19T14:10:00Z",
-   "teaser": "Bundesliga live - alle Spiele am 19.12.2026 um 15:30 Uhr in der Konferenz.",
-   "clubs": [],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/als-haaland-upamecano-auf-den-boden-schickte-1282331/video",
-   "title": "Als Haaland Upamecano auf den Boden schickte",
-   "link": "https://www.kicker.de/als-haaland-upamecano-auf-den-boden-schickte-1282331/video",
-   "source": "kicker",
-   "published": "2026-12-19T10:37:13Z",
-   "teaser": "Im Pokalfinale der Saison 2020/21 standen sich Borussia Dortmund und RB Leipzig gegenüber. Die BVB-Offensive rund um Erling Haaland und Jadon Sancho blühte auf und verwies RB in seine Schranken.",
-   "clubs": [
-    7,
-    1635
-   ],
-   "transfer": false
-  },
-  {
-   "id": "https://www.kicker.de/thioune-uebers-traeumen-waren-mit-einem-bein-in-der-zweiten-liga-1282504/video",
-   "title": "Thioune übers Träumen: \"Waren mit einem Bein in der zweiten Liga\"",
-   "link": "https://www.kicker.de/thioune-uebers-traeumen-waren-mit-einem-bein-in-der-zweiten-liga-1282504/video",
-   "source": "kicker",
-   "published": "2026-12-19T10:23:05Z",
-   "teaser": "Werder-Trainer Daniel Thioune bleibt realistisch und weiß, dass sich seine Mannschaft noch in einem Entwicklungsprozess befindet. Das erste Ziel sind 40 Punkte, träumen darf man aber trotzdem.",
-   "clubs": [
-    134
    ],
    "transfer": false
   }
